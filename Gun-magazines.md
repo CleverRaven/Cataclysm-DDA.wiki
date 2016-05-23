@@ -1,5 +1,3 @@
-## Magazines
-
 Guns which reload directly to an integral magazine specify their capacity via `clip_size`:
 
 ```
