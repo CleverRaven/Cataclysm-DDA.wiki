@@ -80,11 +80,12 @@ The following additional rules apply to the above example:
 
 The following types currently support inheritance:
 
-* `AMMO`
 * `GENERIC`
-* `TOOL` (but not `TOOL_ARMOR`)
-* `BOOK`
-* `COMESTIBLE`
-* `ENGINE`
+* `AMMO`
+* `GUN`
 * `GUNMOD`
 * `MAGAZINE`
+* `TOOL` (but not `TOOL_ARMOR`)
+* `COMESTIBLE`
+* `BOOK`
+* `ENGINE`
