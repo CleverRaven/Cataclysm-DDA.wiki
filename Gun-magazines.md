@@ -62,3 +62,15 @@ Some gunmods change the `ammo` type. In this case it is possible to specify opti
     [ "308", [ "g3mag", "g3bigmag" ] ]
 ]
 ```
+
+Some gunmods **replace** the compatible magazines of the base gun. For example the `beltfeed` gunmod enables use of linked ammo belts and forbids use of any other magazines:
+
+```
+"id": "beltfeed",
+"type": "GUNMOD"
+"location": "magazine"
+"magazine_adaptor": [
+    [ "223", [ "belt223" ] ],
+    [ "308", [ "belt308" ] ]
+]
+```
