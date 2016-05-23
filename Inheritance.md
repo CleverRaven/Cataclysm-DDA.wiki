@@ -75,3 +75,16 @@ The following additional rules apply to the above example:
 * Missing mandatory fields do not result in errors as the `abstract` type is discarded after JSON loading completes
 
 * Missing optional fields are set to the usual defaults for that type
+
+### Support
+
+The following types currently support inheritance:
+
+* `AMMO`
+* `GENERIC`
+* `TOOL` (but not `TOOL_ARMOR`)
+* `BOOK`
+* `COMESTIBLE`
+* `ENGINE`
+* `GUNMOD`
+* `MAGAZINE`
