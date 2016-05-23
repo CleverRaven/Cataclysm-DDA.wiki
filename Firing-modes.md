@@ -1,5 +1,3 @@
-## Firing modes
-
 By default all guns are semi-automatic and fire one round at a time.
 
 Automatic fire can be specified via the `burst` parameter. For example the `hk_mp5` can be fire single shots or bursts of (up to) 5 shots:
