@@ -58,4 +58,5 @@ The second array member is the displayed name when this mode is selected. To red
 * `single` for anything else including single-shot or break-action guns
 * `auto` for fully automatic weapons
 * `double` for shotguns or other weapons that can fire from multiple barrels simultaneously
+* `multi` for weapons firing from more than two barrels simultaneously
 * `3 rd.` only for guns that have **additional** burst modes and should not be used in place of `auto`
