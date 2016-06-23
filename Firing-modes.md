@@ -60,3 +60,21 @@ The second array member is the displayed name when this mode is selected. To red
 * `double` for shotguns or other weapons that can fire from multiple barrels simultaneously
 * `multi` for weapons firing from more than two barrels simultaneously
 * `3 rd.` only for guns that have **additional** burst modes and should not be used in place of `auto`
+
+### Flags
+
+The behavior of firing modes can be altered by extensible flags. For example `triple_launcher_simple` shouldn't be used by NPC's and for one mode all the barrels can be fired simultaneously (as opposed to sequentially):
+
+```
+"id": "triple_launcher_simple",
+"type": "GUN",
+"modes": [le
+    [ "DEFAULT", "single", 1, "NPC_AVOID" ],
+    [ "MULTI", "multi", 3, [ "NPC_AVOID", "SIMULTANEOUS" ]
+]
+```
+
+Known flags:
+* `NPC_AVOID` - prohibits use by NPC's
+* `MELEE` - melee attack with the third parameter specifying reach distance
+* `SIMULTANEOUS` - multiple rounds fired simultaneously with recoil applied at the end
