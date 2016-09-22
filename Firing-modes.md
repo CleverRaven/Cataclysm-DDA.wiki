@@ -68,7 +68,7 @@ The behavior of firing modes can be altered by extensible flags. For example `tr
 ```
 "id": "triple_launcher_simple",
 "type": "GUN",
-"modes": [le
+"modes": [
     [ "DEFAULT", "single", 1, "NPC_AVOID" ],
     [ "MULTI", "multi", 3, [ "NPC_AVOID", "SIMULTANEOUS" ]
 ]
