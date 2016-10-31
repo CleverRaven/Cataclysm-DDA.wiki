@@ -249,6 +249,5 @@ To that end, here's a list of containers with non-one volume.  If you have somet
 - gallon jug: 15
 
 # Diamond weapons
-Diamond weapons should be uniform in their CVD machine requirements.
-Coal requirements are `floor((weapon_volume+1)/2)*25`.
-Hydrogen requirements are `coal_requirements/2.5`.
+Keep in mind that steel weapon can be diamond coated (applied via CVD machine).
+```DIAMOND``` flag on steel cutting weapon gives +30% to damage_cut().
