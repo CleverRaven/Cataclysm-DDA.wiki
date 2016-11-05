@@ -1,4 +1,7 @@
 # MELEE WEAPONS:
+
+Warning: This section is outdated and should only be treated as a rough guideline. Damage per turn section takes precedence in case of all ambiguities.
+
 ## To-Hit Bonuses
 To-hit bonuses start at '-2' and are modified as follows for weapons that have the following properties:
 
@@ -134,6 +137,9 @@ Pawn shop        | Anything except milspec weighted towards unusual calibers | N
 Everywhere else   | Predominately 9mm and 223. Always with standard magazine  | Often     | Sometimes | Ruger 223 mag, M1911 mag
 
 ## Ammo stats
+
+Warning: This section is outdated and should only be treated as a rough guideline. 
+
 The damage (**Dmg**) of ammunition is the square root of a round's muzzle energy in joules (**Energy, J**) rounded to the nearest integer with an arbitrary increase or decrease to account for terminal ballistics. Damage of handloaded ammo is set to 92% (rounded down) of their factory counterparts. A similar system for calculating recoil is planned but not currently being worked on. The figures used to calculate stats and any other relevant information are presented in table below.
 
 Each cartridge also has a Base Barrel Length (**Base Brl**) listed; this determines the damage for the connected guns. A firearm has its damage modifier determined by it's real life barrel length; for every three inches between it and the listed baseline here, the gun takes a 1 point bonus or penalty, rounding to the nearest modifier. For example, a .45 ACP gun with a 7 inch barrel would get a +1 bonus (against a baseline of 5 inches).
