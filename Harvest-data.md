@@ -6,11 +6,11 @@ Unless otherwise noted, "Skill" below means:
 
 `factor` above refers to butchery factor of the best butchery tool in inventory. Low factor will negatively affect drops, positive factor will have no effect on drop quality or quantity.
 
-== Syntax ==
+## Syntax
 
 Harvest data is in the form of an array of harvest entries.
 
-=== Harvest entry ===
+### Harvest entry
 
 `"id": "zombie_harvest"` - should not be specified for inlined data (except for debugging purposes), has to be specified for by-id data.
 `"drop": "apple"` - type of the dropped item. Must be a valid item type and not an item group. Liquid harvest is currently only supported for butchery.
@@ -27,11 +27,11 @@ The actual number of dropped items is calculated according to the rules below:
 
 Note that `"base_num"` and `"scale_num"` can be both negative. This, together with `"max"`, can be used to define hard to harvest entries - by defining a negative `"base_num"`, positive `"scale_num"` and `"max": 1`, an entry will not generate anything until player has enough skill to overcome the negative `"base_num"`.
 
-=== Usage in monsters ===
+### Usage in monsters
 
 `"harvest": "some_id_here"` - harvest data with this id has to be defined elsewhere. Inlining isn't supported at the moment.
 
-=== Usage in trees/shrubs ===
+### Usage in trees/shrubs
 
 ```
 "harvest_by_season" : [
@@ -45,9 +45,9 @@ Note that `"base_num"` and `"scale_num"` can be both negative. This, together wi
 `"entries"` - a harvest data defined in-line. That is, an array of harvest entries, as described in section above.
 
 
-== Examples ==
+## Examples
 
-=== Harvest data itself ===
+### Harvest data itself
 
 ```
   {
@@ -62,7 +62,7 @@ Note that `"base_num"` and `"scale_num"` can be both negative. This, together wi
   }
 ```
 
-=== Usage for shrub/tree (inlined) ===
+### Usage for shrub/tree (inlined)
 
 ```
         "type" : "terrain",
@@ -73,7 +73,7 @@ Note that `"base_num"` and `"scale_num"` can be both negative. This, together wi
         ]
 ```
 
-=== Usage for shrub/tree (by id) ===
+### Usage for shrub/tree (by id)
 
 ```
         "id" : "t_tree_apple",
@@ -83,7 +83,7 @@ Note that `"base_num"` and `"scale_num"` can be both negative. This, together wi
         ]
 ```
 
-=== Usage for monster (by harvest id) ===
+### Usage for monster (by harvest id)
 
 ```
     "id": "mon_fish_blinky",
@@ -91,11 +91,11 @@ Note that `"base_num"` and `"scale_num"` can be both negative. This, together wi
     "harvest": "fish_small"
 ```
 
-=== Usage for monster (inlined) ===
+### Usage for monster (inlined)
 
 NOT SUPPORTED
 
-== TODO ==
+## TODO
 
 * Support nesting (item groups?)
 * Support item groups instead of just plain items
