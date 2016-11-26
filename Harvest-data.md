@@ -12,11 +12,11 @@ Harvest data is in the form of an array of harvest entries.
 
 ### Harvest entry
 
-`"id": "zombie_harvest"` - should not be specified for inlined data (except for debugging purposes), has to be specified for by-id data.
-`"drop": "apple"` - type of the dropped item. Must be a valid item type and not an item group. Liquid harvest is currently only supported for butchery.
-`"base_num": [ 1.5, 3 ]` - base number of items that will be dropped for this entry. Note: the number isn't rolled yet. If omitted, defaults to `[ 1, 1 ]`.
-`"scale_num": [ 0.5, 1 ]` - number of extra drops from this entry per skill level.
-`"max": 10` - upper cap on the number of dropped items. Applied after all rolls.
+* `"id": "zombie_harvest"` - should not be specified for inlined data (except for debugging purposes), has to be specified for by-id data.
+* `"drop": "apple"` - type of the dropped item. Must be a valid item type and not an item group. Liquid harvest is currently only supported for butchery.
+* `"base_num": [ 1.5, 3 ]` - base number of items that will be dropped for this entry. Note: the number isn't rolled yet. If omitted, defaults to `[ 1, 1 ]`.
+* `"scale_num": [ 0.5, 1 ]` - number of extra drops from this entry per skill level.
+* `"max": 10` - upper cap on the number of dropped items. Applied after all rolls.
 
 The actual number of dropped items is calculated according to the rules below:
 * `min_num = base_num[1] + (skill * scale_num[1])`
@@ -39,10 +39,10 @@ Note that `"base_num"` and `"scale_num"` can be both negative. This, together wi
     { "seasons": [ "autumn" ], "id": "twigs_and_leaves" }
 ```
 
-`"harvest_by_season"` - an array containing objects. Each object must specify `"seasons"` and either `"id"` or `"entries"`.
-`"seasons"` - an array containing entries from array `[ "spring", "summer", "autumn", "winter" ]`. Note: specifying the same season twice will overwrite the previous entries for the season.
-`"id"` - id of harvest data defined elsewhere.
-`"entries"` - a harvest data defined in-line. That is, an array of harvest entries, as described in section above.
+* `"harvest_by_season"` - an array containing objects. Each object must specify `"seasons"` and either `"id"` or `"entries"`.
+* `"seasons"` - an array containing entries from array `[ "spring", "summer", "autumn", "winter" ]`. Note: specifying the same season twice will overwrite the previous entries for the season.
+* `"id"` - id of harvest data defined elsewhere.
+* `"entries"` - a harvest data defined in-line. That is, an array of harvest entries, as described in section above.
 
 
 ## Examples
