@@ -2,7 +2,7 @@ Harvest data is a simplified item group used for tree/shrub harvest and butchery
 
 Unless otherwise noted, "Skill" below means:
 * For trees/shrubs: Survival skill
-* For butchery: `round(rng_float(0, survival - 3) + (rng_float(0, dexterity - 8 ) / 4) - max(0, factor / 5)) ~= round(rng_float(0, survival + dexterity / 4 - 5) - max(0, factor / 5))
+* For butchery: `round(rng_float(0, survival - 3) + (rng_float(0, dexterity - 8 ) / 4) - max(0, factor / 5)) ~= round(rng_float(0, survival + dexterity / 4 - 5) - max(0, factor / 5))`
 
 `factor` above refers to butchery factor of the best butchery tool in inventory. Low factor will negatively affect drops, positive factor will have no effect on drop quality or quantity.
 
