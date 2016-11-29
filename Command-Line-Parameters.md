@@ -57,4 +57,31 @@ User directories
 TBD
 
 # Dump Stats
-TBD
+```--dump-stats``` parameter allows you to dump game data (from JSON files) in format convenient for further use.
+
+Format of parameter is presented below:
+```--dump-stats <what> [mode = TSV] [opts...]```
+
+All options are described in the following sub-sections.
+
+## What?!
+- items
+- recipes
+- /TBD/
+
+## Mode
+Optional field for request exact format of output:
+
+### ```TSV``` (Tab Separated Values format)
+
+Example of output:
+/TBD/
+
+### ```HTML```(obviously,  Hyper Text Markup Language format)
+/TBD/
+
+Example of output:
+/TBD/
+
+## Opts
+/TBD/
