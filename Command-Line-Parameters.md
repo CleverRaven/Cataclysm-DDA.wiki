@@ -58,16 +58,20 @@ TBD
 
 # Dump Stats
 ```--dump-stats``` parameter allows you to dump game data (from JSON files) in format convenient for further use.
+For each report the game creates a default instance of each object (inclusive of any default ammo, contents or mods).
 
-Format of parameter is presented below:
-```--dump-stats <what> [mode = TSV] [opts...]```
+All possible options are described in the following sub-sections.
 
-All options are described in the following sub-sections.
+## What
 
-## What?!
-- items
-- recipes
-- /TBD/
+The following output reports are supported:
+* AMMO
+* EDIBLE
+* GUN
+* VEHICLE
+* VPART
+* RECIPE
+
 
 ## Mode
 Optional field for request exact format of output:
@@ -77,7 +81,7 @@ Optional field for request exact format of output:
 Example of output:
 /TBD/
 
-### ```HTML```(obviously,  Hyper Text Markup Language format)
+### ```HTML```(Hyper Text Markup Language format)
 /TBD/
 
 Example of output:
