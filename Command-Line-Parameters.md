@@ -57,10 +57,11 @@ User directories
 TBD
 
 # Dump Stats
-```--dump-stats``` parameter allows you to dump game data (from JSON files) in format convenient for further use.
+```--dump-stats``` parameter allows you to dump game data (loaded from JSON files) in format convenient for further use.
+
 For each report the game creates a default instance of each object (inclusive of any default ammo, contents or mods).
 
-All possible options are described in the following sub-sections.
+The syntax is ```--dump-stats <what> [mode]```, and all possible options are described in the following sub-sections.
 
 ## What
 
