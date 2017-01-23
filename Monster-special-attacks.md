@@ -1,4 +1,4 @@
-This page documents feature that isn't merged yet. PR: https://github.com/CleverRaven/Cataclysm-DDA/pull/19702
+Functionality added in https://github.com/CleverRaven/Cataclysm-DDA/pull/19702
 
 # Definitions
 
