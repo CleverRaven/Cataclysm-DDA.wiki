@@ -40,14 +40,14 @@ Armor stats should be balanced so that simple value fits the guidelines:
 
 Simple value range | Armor type
 ---|---
->3 | Ultra-high tech armor that consumes rare, non-replenishable resources (right now) just to work
+\>3 | Ultra-high tech armor that consumes rare, non-replenishable resources (right now) just to work
 2-3 | Ultra-high tech armor with major flaws (no acid protection etc.)
 1.5-2 | Best craftable armor focused solely on physical protection
 1-1.5 | Great craftable armor that may have some other features
 0.75-1 | Good armor (can be craftable relatively early on) or specialized armored clothing
 0.5-0.75 | Good clothing or mediocre armor
 0.3-0.5 | Thick clothing or improvised armor
-<0.3 | Clothing that isn't supposed to be used as armor
+\<0.3 | Clothing that isn't supposed to be used as armor
 
 
 Sample armors and their simple value (not necessarily fitting the table above):
