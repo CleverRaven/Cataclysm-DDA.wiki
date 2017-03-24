@@ -1,0 +1,43 @@
+Here's a list of easy jobs that don't require an extensive knowledge of the game's structure or even the ability to compile the game from sources.
+
+TODO: Link to some github tutorial
+
+# Terrain descriptions
+
+Terrain and furniture have a description field, but it is only used by underbrush (check it out for an example of how it should look). Usable terrain and furniture could use describing.
+For example:
+* Bed is a comfortable place to sleep on
+* You can't repair a broken console, it is all parts now
+* Examine the window to peek through it or tear down the curtains
+
+And so on
+Files:
+`data/json/terrain.json`
+`data/json/furniture.json`
+
+# NPC text snippets
+
+NPCs are rather stiff and repetitive. They could use more varied vocabulary.
+
+File:
+`data/json/npcs/talk_tags.json`
+
+# Json cleanup
+
+## Moving entries from broad categories to specific ones
+
+For example, moving boots from `data/json/items/armor.json` to `data/json/items/boots.json`
+This helps with organization and lookup.
+
+## Linting
+
+For files smaller than ~1kb or mostly linted already.
+TODO: Need link to web linter here
+
+## Wrapping up crafting requirements
+
+The relatively new `requirements`/`"LIST"` syntax isn't used much and it is very useful for keeping recipes tidy and easy to update.
+For example, vegetable soup lists all the vegetables. Then canned vegetable soup lists all of them again. Then jarred vegetable soup gets another copy. By wrapping it all in a requirement, we could have only one list of vegetables usable for soup, which would be cleaner and easier to manage.
+
+A good example:
+https://github.com/CleverRaven/Cataclysm-DDA/pull/20611
