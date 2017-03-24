@@ -32,7 +32,9 @@ This helps with organization and lookup.
 ## Linting
 
 For files smaller than ~1kb or mostly linted already.
-TODO: Need link to web linter here
+
+Web linter doesn't require any tools other than browser:
+http://dev.narc.ro/cataclysm/format.html
 
 ## Wrapping up crafting requirements
 
