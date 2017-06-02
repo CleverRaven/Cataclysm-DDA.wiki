@@ -1,6 +1,6 @@
-# MELEE WEAPONS:
+# Melee Weapons
 
-Warning: This section is outdated and should only be treated as a rough guideline. Damage per turn section takes precedence in case of all ambiguities.
+> *Warning:* This section is outdated and should only be treated as a rough guideline. Damage per turn section takes precedence in case of all ambiguities.
 
 ## To-Hit Bonuses
 To-hit bonuses start at '-2' and are modified as follows for weapons that have the following properties:
@@ -47,12 +47,13 @@ A measure of how well-suited the item is for being swung/thrust/etc. This factor
 
 +1 - Well-balanced for swinging or stabbing.  Baseball bat, golf club, swords, quarterstaff, knives.
 
-##Damage
+## Damage
 Weapon's relative strength is based on an approximate formula involving its damage, to-hit, techniques and few other factors.
 This strength will be expressed in "points" or dpt (damage per turn) as damage per turn is the most significant balancing factor.
 
 ### Damage per turn
-Melee weapon's relative strength is measured by damage per turn (more precisely: damage per 100 moves). The damage is sum of all damage types (average of min/max where random) from the weapon alone, without including strength in the calculation.
+Melee weapon's relative strength is measured by damage per turn (more precisely: damage per 100 moves). The damage is the sum of all damage types (average of min/max where random) from the weapon alone, without including strength in the calculation.
+
 For bashing weapons, it is assumed the character can achieve the maximum damage, but this strength isn't added to damage (or critical damage).
 
 ### To-hit
@@ -62,6 +63,7 @@ Each point of to-hit is "worth" roughly a 10% increase/decrease in damage per tu
 
 ### Techniques
 Rapid strike technique increases damage per turn by 0.66 / 0.5 = 132%
+
 Other techniques are generally too situational to be worth any points here.
 
 ### Weapon tiers
@@ -80,22 +82,30 @@ Damage per turn should put the weapon into one of those categories:
 46+ - Sci-fi stuff. Diamond katanas, monomolecular blades, lightsabers and chainswords.
 
 ## Other melee balancing factors
+
 ### Attack speed
-Out of two weapons with same dpt, the faster one is generally better.
+Out of two weapons with same DPT, the faster one is generally better.
+
 Faster weapons allow more damage granularity (less overkill), make it less likely to miss a turn (and thus dodge/block recharges) and make positioning easier.
-Slower weapons will pierce armor better, but currently most enemies are very lightly armored.
+
+Slower weapons will pierce armor better, but currently, most enemies are very lightly armored.
 
 ### Damage type
 At low skill, piercing damage suffers from scaling and bashing damage from damage limit due to low strength and skill. Cutting damage is not affected.
-At high skill, bashing damage is generally the strongest, but still suffers from the damage limit.
+
+At high skill, bashing damage is generally the strongest but still suffers from the damage limit.
+
 Exotic damage types (currently only fire) do not scale with skills or crits.
 
 ### Diamond weapons
 Keep in mind that steel weapon can be diamond coated (applied via CVD machine).
+
 ```DIAMOND``` flag on steel cutting weapon gives +30% to damage_cut().
 
-# RANGE WEAPONS
+# Range Weapons
+
 ## Magazines
+
 ### Reload times
 The overall balance is that magazines themselves are slow to reload whereas changing a magazine should be fast. For standard box magazines a default `reload_time` of 100 (per round) is appropriate with this value increasing for poor quality or extended magazines. Guns themselves should also specify `reload` of 100 (per magazine) unless their magazines are particularly awkward to reload (eg. ammo belts). The game logic intrinsically handles higher volume magazines consuming more time to attach to a gun so you need not consider this.
 
@@ -123,7 +133,11 @@ Should be specified first considering the below and then scaled against any equi
 <4 - **Poor**. Significant risk of catastrophic failure. Not applied by default to any item but can be acquired by damage or other factors.
 
 ### Rarity
-Overall balance is that pistol magazines are twice as common as rifle magazines and that for guns that spawn with magazines these are always the standard capacity versions. Consider 9mm and .223 to be the defaults with everything else more rare. Some locations have more specific balance requirements:
+Overall balance is that pistol magazines are twice as common as rifle magazines and that guns that spawn with magazines have a standard capacity.
+
+Consider 9mm and .223 to be the defaults, and everything else rarer.
+
+Some locations have more specific balance requirements:
 
 Location          | Description                                               | With guns | Damaged   | Example
 ------------------|-----------------------------------------------------------|-----------|-----------|--------------------------
@@ -138,11 +152,11 @@ Everywhere else   | Predominately 9mm and 223. Always with standard magazine  | 
 
 ## Ammo stats
 
-Warning: This section is outdated and should only be treated as a rough guideline. 
+> *Warning:* This section is outdated and should only be treated as a rough guideline. 
 
-The damage (**Dmg**) of ammunition is the square root of a round's muzzle energy in joules (**Energy, J**) rounded to the nearest integer with an arbitrary increase or decrease to account for terminal ballistics. Damage of handloaded ammo is set to 92% (rounded down) of their factory counterparts. A similar system for calculating recoil is planned but not currently being worked on. The figures used to calculate stats and any other relevant information are presented in table below.
+The damage (**Dmg**) of ammunition is the square root of a round's muzzle energy in joules (**Energy, J**) rounded to the nearest integer with an arbitrary increase or decrease to account for terminal ballistics. Damage of handloaded ammo is set to 92% (rounded down) of their factory counterparts. A similar system for calculating recoil is planned but not currently being worked on. The figures used to calculate stats and any other relevant information are presented in the table below.
 
-Each cartridge also has a Base Barrel Length (**Base Brl**) listed; this determines the damage for the connected guns. A firearm has its damage modifier determined by it's real life barrel length; for every three inches between it and the listed baseline here, the gun takes a 1 point bonus or penalty, rounding to the nearest modifier. For example, a .45 ACP gun with a 7 inch barrel would get a +1 bonus (against a baseline of 5 inches).
+Each cartridge also has a Base Barrel Length (**Base Brl**) listed. This determines the damage for the connected guns. A firearm has its damage modifier determined by its real life barrel length; for every three inches between it and the listed baseline here, the gun takes a 1 point bonus or penalty (rounding to the nearest modifier). For example, a .45 ACP gun with a 7-inch barrel would get a +1 bonus (against a baseline of 5 inches).
 
 Ammo ID            | Description                 | Energy, J | Dmg | Base Brl | Applied Modifiers / Comments |
 -------------------|-----------------------------|-----------|-----|----------|-------------------------------
