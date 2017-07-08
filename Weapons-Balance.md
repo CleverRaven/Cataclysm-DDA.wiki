@@ -209,4 +209,6 @@ Ammo ID            | Description                 | Energy, J | Dmg | Base Brl | 
 8x40mm JHP         | TODO                        |           |     | 4.5in    |                              |
 8x40mm FMJ         | TODO                        |           |     | 4.5in    |                              |
 8x40mm HVP         | TODO                        |           |     | 4.5in    |                              |
+RA119 5.50mm penetrator | TODO                        |           |     | 4.5in    |                              |
+RA110 5.50mm flechette | TODO                        |           |     | 4.5in    |                              |
 
