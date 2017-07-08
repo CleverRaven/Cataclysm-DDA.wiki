@@ -162,6 +162,7 @@ Ammo ID            | Description                 | Energy, J | Dmg | Base Brl | 
 -------------------|-----------------------------|-----------|-----|----------|-------------------------------
 .22LR              | 40gr unjacketed bullet      | 141       | 12  | 6in      |                              |
 .22LR FMJ          | 30gr FMJ bullet             | 277       | 17  | 6in      |                              |
+.22 CB             | 18gr CB bullet              | 39        | 6   | 7.8in    |                              |
 9x19mm FMJ         | 115gr FMJ bullet            | 420       | 24  | 5.9in    |                              |
 9x19mm +P          | 115gr JHP bullet            | 632       | 25  | 5.9in    |                              |
 9x19mm +P+         | 115gr JHP bullet            | 678       | 26  | 5.9in    |                              |
