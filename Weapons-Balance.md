@@ -204,3 +204,9 @@ Ammo ID            | Description                 | Energy, J | Dmg | Base Brl | 
 7.62x25mm Type P   | 120gr AP bullet             | 233       | 15  | 9.6in    | 12.12-13-03 gr ~935-1000 FPS |
 .700 NX            | 1000gr JSP bullet           | 12100     | 110 | 28in     |                              |
 .50 BMG Ball       | 750gr FMJ-BT bullet         | 17083     | 131 | 45in     |         damage reduced by 65 |
+8x40mm caseless    | TODO                        |           |     | 4.5in    |                              |
+8x40mm sporting    | TODO                        |           |     | 4.5in    |                              |
+8x40mm JHP         | TODO                        |           |     | 4.5in    |                              |
+8x40mm FMJ         | TODO                        |           |     | 4.5in    |                              |
+8x40mm HVP         | TODO                        |           |     | 4.5in    |                              |
+
