@@ -1,4 +1,5 @@
 #ADDING STUFF
+
 ##Adding a monster
 1. Edit data/json/monsters.json or create a new json file and insert the
     definition of your new monster there (probably copy an existing entry).
