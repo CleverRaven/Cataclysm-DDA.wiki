@@ -212,5 +212,9 @@ Ammo ID            | Description                 | Energy, J | Dmg | Base Brl | 
 8x40mm HVP         | TODO                        |           |     | 4.5in    |                              |
 RA119 5.50mm penetrator | TODO                        |           |     | 4.5in    |                              |
 RA110 5.50mm flechette | TODO                        |           |     | 4.5in    |                              |
-
-
+00 shot shell      | TODO                        |           |     |          |                              |
+birdshot shell     | TODO                        |           |     |          |                              |
+flechette shell    | TODO                        |           |     |          |                              |
+slug shell         | TODO                        |           |     |          |                              |
+explosive shot shell | TODO                        |           |     |          |                              |
+shotgun beanbag    | TODO                        |           |     |          |                              |
