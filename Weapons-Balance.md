@@ -164,6 +164,9 @@ Ammo ID            | Description                 | Energy, J | Dmg | Base Brl | 
 .22LR FMJ          | 30gr FMJ bullet             | 277       | 17  | 6in      |                              |
 .22 rat-shot       | TODO                        |           |     |          |                              |
 .22 CB             | 18gr CB bullet              | 39        | 6   | 7.8in    |                              |
+7.62x25mm          | 85gr JHP bullet             | 544       | 23  | 4.7in    |         +1 hollowpoint bonus |
+7.62x25mm hot load | 85gr FMJ bullet             | 760       | 28  | 4.7in    |                              |
+7.62x25mm Type P   | 120gr AP bullet             | 233       | 15  | 9.6in    | 12.12-13-03 gr ~935-1000 FPS |
 .32 ACP            | 60gr JHP bullet             | 161       | 13  | 4in      |                              |
 9x19mm FMJ         | 115gr FMJ bullet            | 420       | 24  | 5.9in    |                              |
 9x19mm +P          | 115gr JHP bullet            | 632       | 25  | 5.9in    |                              |
@@ -200,9 +203,6 @@ Ammo ID            | Description                 | Energy, J | Dmg | Base Brl | 
 .30-06 M14A1       | Incendiary ammunition       | 3894      | 62  | 24in     |         damage reduced by 10 |
 .300 Winchester Magnum | 220gr JHP bullet        | 5299      | 73  | 24in     |        damage increased by 5 |
 7.62x54mmR         | 150gr FMJ bullet            | 2677      | 52  | 28in     |                              |
-7.62x25mm          | 85gr JHP bullet             | 544       | 23  | 4.7in    |         +1 hollowpoint bonus |
-7.62x25mm hot load | 85gr FMJ bullet             | 760       | 28  | 4.7in    |                              |
-7.62x25mm Type P   | 120gr AP bullet             | 233       | 15  | 9.6in    | 12.12-13-03 gr ~935-1000 FPS |
 .700 NX            | 1000gr JSP bullet           | 12100     | 110 | 28in     |                              |
 .50 BMG Ball       | 750gr FMJ-BT bullet         | 17083     | 131 | 45in     |         damage reduced by 65 |
 8x40mm caseless    | TODO                        |           |     | 4.5in    |                              |
