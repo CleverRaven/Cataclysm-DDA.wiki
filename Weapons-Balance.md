@@ -162,6 +162,7 @@ Ammo ID            | Description                 | Energy, J | Dmg | Base Brl | 
 -------------------|-----------------------------|-----------|-----|----------|-------------------------------
 .22LR              | 40gr unjacketed bullet      | 141       | 12  | 6in      |                              |
 .22LR FMJ          | 30gr FMJ bullet             | 277       | 17  | 6in      |                              |
+.22 rat-shot       | TODO                        |           |     |          |                              |
 .22 CB             | 18gr CB bullet              | 39        | 6   | 7.8in    |                              |
 .32 ACP            | 60gr JHP bullet             | 161       | 13  | 4in      |                              |
 9x19mm FMJ         | 115gr FMJ bullet            | 420       | 24  | 5.9in    |                              |
@@ -211,4 +212,5 @@ Ammo ID            | Description                 | Energy, J | Dmg | Base Brl | 
 8x40mm HVP         | TODO                        |           |     | 4.5in    |                              |
 RA119 5.50mm penetrator | TODO                        |           |     | 4.5in    |                              |
 RA110 5.50mm flechette | TODO                        |           |     | 4.5in    |                              |
+
 
