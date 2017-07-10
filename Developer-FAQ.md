@@ -27,7 +27,7 @@
 7. If you add flags, document them in JSON_FLAGS.md, and mtype.h. Please. Or
     we will replace your blood with acid in the night.
 
-##Adding structures to the map
+## Adding structures to the map
 Most "regular" buildings are spawned in cities (large clusters of buildings which are located rather close to each other).
 In file omdata.h in the enum oter_id structure define names (code identifiers) for your building.
 If you want your building to be displayed at overmap in different orientations, you should add 4 identifiers for each orientation (south, east, west and north correspondingly).
@@ -54,14 +54,14 @@ These structures are also commented in source code. Add new identifier in enum o
 ```
   The comments given in source code to `structure struct overmap_special` explain the meaning of these constants in the example above.
 
-##Adding a bionic
+## Adding a bionic
 1. Edit data/json/bionics.json and add your bionic near similar types. See JSON_INFO for a more in-depth review of the individual fields.
 2. If you want the bionic to be available in the gameworld as an item, add it to item_groups.json, and add a bionic item to data/json/items/bionics.json
 3. Manually code in effects into the appropriate files, for activated bionics edit the player::activate_bionic function in bionics.cpp.
 4. For bionic ranged weapons add the bionic weapon counterparts to ranged.json, give them the NO_AMMO and BIO_WEAPON flags.
 5. For bionic close combat weapons add the bionic weapon to data/json/items/melee.json give them NON_STUCK", "NO_UNWIELD" at least.
 
-##How armour protection is calculated
+## How armour protection is calculated
 1. When the player is hit at a specific body part, armour coverage determines whether the armour is hit, or an uncovered part of the player is hit (roll 1d100 against coverage)
 2. If the above roll fails (ie roll value is above coverage), then the armour does not absorb any damage from the blow, neither does it become damaged
 3. If the above roll succeeds, the armour is hit, possibly absorbing some damage and possibly getting damaged in the process
@@ -70,12 +70,12 @@ These structures are also commented in source code. Add new identifier in enum o
 6. If the armour is made from 2 materials types, then it takes a weighted average of the primary material (66%) and secondary material (33%).
 7. Materials resistance factors are given relative to PAPER as a material (this probably needs some fine-tuning for balance).
 
-##Adding an iuse function.
+## Adding an iuse function.
 1. Add the new item use code to iuse.cpp and iuse.h
 2. Add the new json_flag to your item. And link it to the iuse function in item_factory.cpp
 3. Document the new flag in JSON_FLAGS.md
 
-##Acid resistance
+## Acid resistance
 This determines how items react to acid fields.  Item acid resistances are a weighted
 average of the materials acid resistance (see item::acid_resist).
 An item acid resistance of zero means it will get corroded every turn
@@ -88,13 +88,13 @@ Acid resistance values are in materials.json, and defined as such:
   2 - very resistant to acid
   3 - complete acid resistance
 
-#FAQ
+# FAQ
 
-**Q: How do I prevent an item from showing up in NPC inventory?**
+** Q: How do I prevent an item from showing up in NPC inventory?**
 
 A: Add the TRADER_AVOID flag to it.
 
-**Q: What the heck is up with the map objects?**
+** Q: What the heck is up with the map objects?**
 
 A: The pertinent map objects are submap, mapbuffer, map, and overmap.
 The submap contains the actual map data, in SEEXxSEEY chunks.
@@ -113,5 +113,5 @@ An overmap encapsulates the large-scale structure of a map
    There are an arbitrary number of overmaps
    Additional overmaps are generated as the player enters new areas.
 
-**Q: what is the relation of NPCS/Monsters vs maps. How are they stored, where are they stored? Are they stored?**
+** Q: what is the relation of NPCS/Monsters vs maps. How are they stored, where are they stored? Are they stored?**
 A: All npcs are now stored in the overmap. Active npcs only contain the currently active npcs. There is a difference between npc active npc coordinates, and overmap coordinates. So these will need to be changed when saving the npcs. Or else the npcs will be saved at the wrong location. And yes they are stored.
