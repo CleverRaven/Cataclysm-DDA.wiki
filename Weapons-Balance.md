@@ -166,7 +166,7 @@ Ammo ID            | Description                 | Energy, J | Dmg | Base Brl | 
 .22 CB             | 18gr CB bullet              | 39        | 6   | 7.8in    |                              |
 7.62x25mm          | 85gr JHP bullet             | 544       | 23  | 4.7in    |         +1 hollowpoint bonus |
 7.62x25mm hot load | 85gr FMJ bullet             | 760       | 28  | 4.7in    |                              |
-7.62x25mm Type P   | 120gr AP bullet             | 233       | 15  | 9.6in    | 12.12-13-03 gr ~935-1000 FPS |
+7.62x25mm Type P   | 120gr AP bullet             | 233       | 15  | 9.6in    | 12.12-13.03 gr ~935-1000 FPS |
 .32 ACP            | 60gr JHP bullet             | 161       | 13  | 4in      |                              |
 9x19mm FMJ         | 115gr FMJ bullet            | 420       | 24  | 5.9in    |                              |
 9x19mm +P          | 115gr JHP bullet            | 632       | 25  | 5.9in    |                              |
@@ -212,7 +212,7 @@ Ammo ID            | Description                 | Energy, J | Dmg | Base Brl | 
 8x40mm HVP         | TODO                        |           |     | 4.5in    |                              |
 RA119 5.50mm penetrator | TODO                        |           |     | 4.5in    |                              |
 RA110 5.50mm flechette | TODO                        |           |     | 4.5in    |                              |
-00 shot shell      | TODO                        |           |     |          |                              |
+00 shot shell      | TODO                        |           |     |          | Need to add choke info       |
 birdshot shell     | TODO                        |           |     |          |                              |
 flechette shell    | TODO                        |           |     |          |                              |
 slug shell         | TODO                        |           |     |          |                              |
