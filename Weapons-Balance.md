@@ -133,6 +133,9 @@ Should be specified first considering the below and then scaled against any equi
 <4 - **Poor**. Significant risk of catastrophic failure. Not applied by default to any item but can be acquired by damage or other factors.
 
 ### Rarity
+
+>Warning: Outdated.
+
 Overall balance is that pistol magazines are twice as common as rifle magazines and that guns that spawn with magazines have a standard capacity.
 
 Consider 9mm and .223 to be the defaults, and everything else rarer.
