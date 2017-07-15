@@ -179,7 +179,7 @@ Ammo ID            | Description                 | Energy, J | Dmg | Base Brl | 
 9x18mm SP-7        | 93gr bullet                 | 417       | 20  | 3.8in    |                              |
 9x18mm RG028       | 93gr hardened steel core bullet | 317   | 18  | 3.8in    |          damage reduced by 4 |
 .38 Special        | 130gr FMJ bullet            | 256       | 16  | 4in      |                              |
-.38 FMJ            | 130gr FMJ bullet            | 256       | 16  | 4in      |                              |
+.38 Special FMJ    | 130gr FMJ bullet            | 256       | 16  | 4in      |                              |
 .38 Super          | 90gr JHP bullet             | 658       | 26  | 4in      |                              |
 10mm auto          | 180gr FMJ bullet            | 575       | 24  | 4in      |                              |
 .40 S&W            | 135gr JHP bullet            | 575       | 24  | 4in      |                              |
