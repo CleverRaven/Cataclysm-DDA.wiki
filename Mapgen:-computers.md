@@ -1,4 +1,4 @@
-Feature introduced in PR #20770
+Feature introduced in [#20770](https://github.com/CleverRaven/Cataclysm-DDA/pull/20770)
 
 # Mapping
 
