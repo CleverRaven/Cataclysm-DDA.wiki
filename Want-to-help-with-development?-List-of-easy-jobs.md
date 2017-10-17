@@ -23,12 +23,6 @@ File:
 `data/json/npcs/talk_tags.json`
 
 # Json cleanup
-
-## Moving entries from broad categories to specific ones
-
-For example, moving boots from `data/json/items/armor.json` to `data/json/items/boots.json`
-This helps with organization and lookup.
-
 ## Linting
 
 For files smaller than ~1kb or mostly linted already.
