@@ -1,6 +1,6 @@
 ## Adding more NPC dialogue part 2: New NPCs
 
-In addition to normal dialogue, NPCs have mission dialogue and class information.  I'm going to start with the class information first.
+In addition to normal dialogue, NPCs have mission dialogue and class information.
 
 ### NPC classes and templates
 NPC classes are defined in data/json/npcs/classes.json.  The JSON object looks like this:
