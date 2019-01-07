@@ -59,4 +59,4 @@ All files locations below start in the game's folder.  So if your game is in C:\
 
 Also, although the game stores certain JSON objects in certain files or folders, it's the content of the objects that matter, not the location.  Even though 7.62mm rifles are normally defined in data/json/items/gun/762,json, you can define one in data/json/skills.json and it will still work.
 
-## Continued in [getting started](https://discourse.cataclysmdda.org/t/guide-to-adding-new-content-to-cdda-for-first-time-modders/17781/2)
+## Continued in [getting started](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-Getting-Started)
