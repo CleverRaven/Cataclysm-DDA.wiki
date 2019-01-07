@@ -5,7 +5,7 @@ A map location is defined across multiple files.
 * The basic map, including monsters, NPCs, vehicles, traps, and items, is defined in a file in data/json/mapgen/ .  data/json/mapgen/fire_station.json is the fire station, for instance, and it's a good reference because it's a moderately complicated, single tile design that only has one variant so you can look at the JSON and compare it to the game and make sense of it.
 * Maps can have their palettes defined in the mapgen/ JSON file, or in a separate file that is customarily stored in data/json/mapgen_palettes/
 * One or more maps can be collected into an overmap special, defined in data/json/overmap/specials.json.  The JSON objects in this file control how a map spawns, where it is relation to a city, etc.
-* data/json/overmap_connections.json and data/json/overmap_terrain.json also deal with mapgen, but frankly I don't understand how and you should not mess with them absent better information.
+* data/json/overmap_connections.json and data/json/overmap_terrain.json also deal with mapgen, but they are poorly documented so you may have to figure this out on your own.
 
 The main document for mapgen is https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/MAPGEN.md.  It's a little confusing at places, but you can basically ignore the sections on LUA and focus on the JSON sections.
 
