@@ -1,7 +1,7 @@
 ## Adding more NPC dialogue
 NPC dialogue is partially implemented in JSON and partially implemented in C++ code.  Most of the dialogue to command an NPC companion such as faction camp missions or setting combat priorities is still hardcoded.  But almost all general dialogue, including assigning missions to the player, can be done through JSON.
 
-NPC dialogue is stored in data/json/npcs/ , specifically the `TALK_*.json` files and talk_tags.json.  The dialogue system is extensively documented in https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/NPCs.md, but it's one of the things I maintain so I'll talk about it a little more.
+NPC dialogue is stored in data/json/npcs/ , specifically the `TALK_*.json` files and talk_tags.json.  The dialogue system is extensively documented in https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/NPCs.md.
 
 Dialogue consists of talk_topics, where each talk_topic has a `"dynamic_line"` that the NPC says, and then a `"responses"` list of things that the player can say in response.  This is the talk_topic object for the Old Guard Rep at the evacuee center:
 
@@ -90,7 +90,7 @@ Also, the `"text"` section of a response is a bit of dialogue, and can use snipp
 ### A friendly offer
 The existing filters for dynamic lines and responses were the ones necessary to get the game's existing dialogue out of the C++ hardcode into JSON.  They are by no means all the filters that you might want for some piece of dialogue you're working on.  Similarly for response effects.
 
-If you are working on NPC dialogue for vanilla game, or for a mod that is included in the game's CleverRaven repo at github, and find you need a filter or effect that doesn't exist, _please_  PM me (mlangsdorf) on Discourse or on reddit or on the CDDA Discord  or open a github issue and I'll try to add it in a reasonably timely manner.
+If you are working on NPC dialogue for vanilla game, or for a mod that is included in the game's CleverRaven repo at github, and find you need a filter or effect that doesn't exist, _please_  PM mlangsdorf on Discourse or on reddit or on the CDDA Discord  or open a github issue and I'll try to add it in a reasonably timely manner.
 
 ### Missions
 New missions can mostly be added in JSONs, but it's another large topic.
