@@ -9,7 +9,7 @@ This thread is meant to provide a quick, accessible overview of how to add speci
 * new [quest!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Missions)
 * new [monster!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Monsters)
 * new [morale effect!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Effects)
-* new [vehicle part!](https://discourse.cataclysmdda.org/t/guide-to-adding-new-content-to-cdda-for-first-time-modders/17781/21)
+* new [vehicle part!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Vehicle-Parts)
 * new [vehicle!](https://discourse.cataclysmdda.org/t/guide-to-adding-new-content-to-cdda-for-first-time-modders/17781/22)
 
 All of these can be added to the game by editing text files, because they're data files and most of CDDA's data is stored in a text file format called JSON.
