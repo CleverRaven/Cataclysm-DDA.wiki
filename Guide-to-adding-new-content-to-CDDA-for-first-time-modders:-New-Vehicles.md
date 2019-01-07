@@ -27,7 +27,7 @@ The JSON looks like this:
     "items": [ { "x": -1, "y": 0, "chance": 10, "items": [ "helmet_motor" ] } ]
   }
 ```
-The important bit is the `"parts"` list.  Each object in the parts list consists of an X, Y co-ordinate pair and a list of vehicle_parts in the `"parts"` value.  The X value increases to the right, the Y value increases to the bottom, and vehicle is assuming to be facing due east.  Yes, I know the vehicle interaction menu has the vehicle facing due north, it's completely confusing.
+The important bit is the `"parts"` list.  Each object in the parts list consists of an X, Y co-ordinate pair and a list of vehicle_parts in the `"parts"` value.  The X value increases to the right, the Y value increases to the bottom, and vehicle is assumed to be facing due east.  The vehicle interaction menu has the vehicle facing due north, it's completely confusing.
 
 Each object in the main "parts" list is installed before the next object, and each vehicle_part in each object's "parts" list is installed in left to right order.  The game's engine actually builds the vehicle, one part at a time, and will fail to load if you attempt an illegal installation.  So you have to be sure that all your parts lists start with a frame, and that each frame after the first frame has a frame adjacent to it.  Engines have to be installed before alternators, seats before seat belts, turret mounts before turret weapons, and so on.
 
