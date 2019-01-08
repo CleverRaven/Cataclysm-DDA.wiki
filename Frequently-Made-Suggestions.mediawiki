@@ -20,6 +20,8 @@ Broad categories are “This is already implemented”, “Someone is working on
 :Many of the core developers, myself included, are actively hostile to Steam, mostly due to their encouragement of DRM.
 :Even with that aside, it’s just a ton of work for not that much benefit from the project’s point of view. If someone wants to integrate with some packaging system, even whatever Steam uses, they can feel free to PR it, but I’m not aware of any devs being interested in anything except packaging the game for linux repositories.
 
+==Game Features ==
+=== Rogue Like ===
 ;‘Fixing’ savescumming (in either direction): no.
 :People periodically point out places where savescumming breaks some part of the game, and likewise people point out “savescumming features” they want in the game. The answer to both is no.
 :If you encounter a bug while savescumming, you need to reproduce it without the savescumming.
