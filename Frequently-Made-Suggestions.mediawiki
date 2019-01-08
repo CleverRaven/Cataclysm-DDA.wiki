@@ -1,6 +1,30 @@
 This is a list of frequently made suggestions, and the current stance on how viable they are.
 Broad categories are “This is already implemented”, “Someone is working on it now”, “This will go in as soon as someone implements it”, “This doesn’t fit the main game, but would be fine for a mod that ships with the game”, “We might add support for it to the code, but we won’t/can’t distribute it with the game”, “This isn’t reasonable to implement”, and “We’re not adding support for this to the code even for a mod”.
 
+==Project Management==
+;We should vote on this: Nope
+:The project isn’t a democracy, no number of "me too"s or votes is going to change something we’ve decided on.
+
+:The method for users to influence development is via debate. This is intentional, not due to laziness.
+:Debate sidesteps all the nasty problems around deciding who gets to vote and enforcing that everyone gets the right amount of voting power etc. and validates that people actually know what they’re asking for.
+
+:A good '''reason''' to make a change has more impact than any number of votes. A lot of the issues in this thread are good examples of this
+
+:The project is run by me (“owns” the project, final say on features), a small group of core developers who review and merge changes, and a much larger group of contributors who make pull requests on GitHub. There are also translators who are effectively independent and a handful of people other me with moderation rights on the forums. Mod authors who host their own mods are also independent.
+
+:While we (the core contributors) ask for feedback and discuss issues on the forums pretty regularly, we aren’t asking for a vote or community consensus, just feedback and discussion.
+
+:Places where votes and popular support are important are which parts of the game are in most need of bugfixes or new features, sometimes a dev (myself included) finds themselves between projects and is just looking for something to improve, that’s when making it clear what needs improvement the most can make things happen.
+
+;Steam Greenlight, other app stores: not opposed, but we aren’t doing it or endorsing it either.
+:Many of the core developers, myself included, are actively hostile to Steam, mostly due to their encouragement of DRM.
+:Even with that aside, it’s just a ton of work for not that much benefit from the project’s point of view. If someone wants to integrate with some packaging system, even whatever Steam uses, they can feel free to PR it, but I’m not aware of any devs being interested in anything except packaging the game for linux repositories.
+
+;‘Fixing’ savescumming (in either direction): no.
+:People periodically point out places where savescumming breaks some part of the game, and likewise people point out “savescumming features” they want in the game. The answer to both is no.
+:If you encounter a bug while savescumming, you need to reproduce it without the savescumming.
+:Savescumming is not a normal part of the game, and I have no intention of ever adding features that facilitate it, like auto-backup of saves, tracking multiple saves, or the like.
+
 === Player abilities ===
 ;Psychic powers: mod only
 :Not happening, it simply doesn’t fit the theme of the game.
