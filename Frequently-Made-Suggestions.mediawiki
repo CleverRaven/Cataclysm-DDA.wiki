@@ -1,7 +1,7 @@
 This is a list of frequently made suggestions, and the current stance on how viable they are.
 Broad categories are “This is already implemented”, “Someone is working on it now”, “This will go in as soon as someone implements it”, “This doesn’t fit the main game, but would be fine for a mod that ships with the game”, “We might add support for it to the code, but we won’t/can’t distribute it with the game”, “This isn’t reasonable to implement”, and “We’re not adding support for this to the code even for a mod”.
 
-Player abilities
+=== Player abilities ===
 ;Psychic powers: mod only
 :Not happening, it simply doesn’t fit the theme of the game.
 :However, we’d be happy to have support for it in the code so that a mod can have psychic powers.
@@ -54,7 +54,7 @@ Player abilities
 
 :I want to stress that when this happens (which will be a while, it’s pretty invasive and complicated), we will be VERY careful to not cause disruptions to doing things simply, with the extra actions just costing in-game time. If you’re in a hurry though and need to make every second count, it will be better to think ahead about a sequence of actions and try to minimise this sort of overhead.
 
-Electrical power transmission: varies
+=== Electrical power transmission === 
 This covers several sub-suggestions that do or do not work for various reasons.
 
 ;Bring back a municipal power grid: not feasible to implement
@@ -65,12 +65,11 @@ This covers several sub-suggestions that do or do not work for various reasons.
 :Currently you can hook up multiple vehicles with jumper cables so they can transmit power, and this even works if some of the vehicles aren’t in the immediate area.
 :The plan is to extend this by building “appliances” that you can hook into this grid, but you interact with them using the construction and menus brought up with 'e’xamine instead of going through the vehicle menus. The main thing holding this kind of thing back is generators, which for game balance should make lots of noise and attract monsters, but monsters aren’t very good at dealing with this yet (see hordes).
 
-User interface
-
+=== User interface === 
 ;Nestable container model for inventory: Will go in as soon an there’s a good implementation/someone is working on it.
 :This is a really old and good one, the problem being the most straightforward implementation of it where you manually manage all those containers is a terrible interface. (see DF adventure mode) For this to go in, it must default to the inventory system doing all the work for the player, and the player only specifies what goes where occasionally.
 
-Monsters
+=== Monsters === 
 ;Separate limbs for monsters: not useful
 :The suggestion is usually along the lines of, “add limbs to monsters so they can be crippled”. The problem with this approach is you can add crippling attacks much more easily by just applying a crippling effect to the monster, there’s no need to track per-limb HP for monsters to make it happen. Also, a limb system for monsters would be much more complicated than the one for players, since monsters have a more variable number of limbs, so we couldn’t even just use the code from the player-based system.
 
@@ -78,12 +77,12 @@ Monsters
 :A similar suggestion is to allow the player to target specific monster body parts in order to achieve specific effects such as stunning with headshots or slowing by hitting the legs. A much simpler system is to have the player declare the effect they want rather than something indirect like targeting a limb, then we can be more flexible about how the attack plays out based on the combination of player abilities, weapon used, and monster type.
 :For a better outline on what we DO want to do, see https://github.com/CleverRaven/Cataclysm-DDA/issues/1565
 
-Vehicle additions
+=== Vehicle additions ===
 ;Caterpillar tracks/tank treads: As soon as someone gets around to it.
 :The way treads would work is they’d be very tough and have a very large amount of traction, along with a somewhat incidental property of needing to take up several squares. Also if any section of a track were destroyed, it would render the entire unit non-working, and probably keep your vehicle from moving at all.
 :Things that need to be implemented before treads proper are:
-:Traction system, where there’s a tradeoff between amount of traction and amount of friction, so higher traction means you have more grip, especially on loose surfaces like mud or sand, but you have higher friction, so it reduces your top speed and fuel efficiency.
-:A way to handle installing and destroying multi-tile components in vehicles.
+::Traction system, where there’s a tradeoff between amount of traction and amount of friction, so higher traction means you have more grip, especially on loose surfaces like mud or sand, but you have higher friction, so it reduces your top speed and fuel efficiency.  This is mostly implemented.
+::A way to handle installing and destroying multi-tile components in vehicles.  This is partially implemented.
 
 ;Walker legs: mod only, if someone can figure out how to make it work
 :This doesn’t really fit in the game, vehicle sized robotics balancing and walking around is too far fantasy scifi for the game.
@@ -92,12 +91,12 @@ Vehicle additions
 ;I should be able to run my APC on solar panels
 :A modern solar/electric car that can even approach continuous locomotion is massively under weight compared to a standard car, and even then tends to only be tested in highway conditions where stops and starts are nonexistent. Even if we crank up the efficiency of cells to their theoretical maximum (by roughly 5x, which would be a reasonable thing to do with “quantum cells” from labs), we’re possibly reaching enough power to operate a small car at a reasonable duty cycle, but its not remotely reasonable to run a heavy utility vehicle from solar, much less an armored vehicle.
 
-Gun Behavior
+=== Gun Behavior ===
 ;Hit multiple targets with a shotgun: Kind of yes, but really no.
 :For some examples of 12-gague 00-shot patterns, take a look at http://www.theboxotruth.com/the-box-o-truth-20-buckshot-patterns/ 26
 :tl;dr at 45 yards, which is outside the maximum effective range of the round in the first place (I’ve seen anywhere from 25 yards to 35 yards claimed), the spread was between 27 and 33 inches. Even at this extreme range, the spread is still less than one in-game square, so you’re effectively never going to hit two targets standing side-by-side. What might happen is you get some kind of “graze” one one target, and the shot that didn’t hit the target will continue and possibly hit another target behind it.
 
-Environment
+=== Environment ===
 ;Bring back acid melting items: Grossly unrealistic
 :There’s no level of acid strength where it makes sense for it to dissolve large volumes of items on the ground, but isn’t invariably fatal on contact with a survivor. If someone has some actual facts about how acids work when in contact with large volumes of various substances, including flesh, that contradict my understanding of this, we can talk, but refering to the previous state of the game or other games isn’t going to get you anywhere.
 :The previous mechanic where it was sort of dangerous to the survivor but massively damaging to items was a game-ism, and it’s most likely not coming back. The popularity point of view seems to be a wash as well, because there seem to be at least as many people strongly in support of removing item-melting as there are who want it back.
@@ -105,9 +104,10 @@ Environment
 ;Bring back acid rain: Partially
 :The old implementation of acid rain had a massive world consistency flaw, given the lethality of acid rain when exposed to it, and its frequency, nearly every animal on the planet should be dead after about a month. This includes most of the invasive creatures, because it would kill them too. There are two options for mitigating this issue. One is to make it incapacitating instead of lethal, in which case animals would be harmed by it, but not killed, so in general populations would be unaffected. The other is to make it a highly localized or rare phenomenon, and kill any creatures (and probably plants) in the area when it occurs, whether the player is there or not. Again, if it’s rare populations would recover over time and be mostly unaffected. With the second event though, you’d get cool trails of death scattered around in your game world.
 
-Failed Rationalizations
+== Failed Rationalizations ==
+These aren’t suggestions, but arguments that comes up in support of suggestions or alterations to the game. They come up constantly so I’m putting a note about them here.
+
 ;“Seeing as we have nanobots and power armors…”, “We have teleportation, so it’s not unreasonable to have…”: :Irrelevant
-:This isn’t a suggestion, but an argument that comes up in support of suggestions or alterations to the game. It comes up constantly so I’m putting a note about it here.
 :If you make this argument, you will not only not make the intended point, since the argument is nonsensical, but you will also damage your credibility with me personally, and I suspect with the other contributors as well. I am absolutely sick of reading this, and I am even more sick of responding to it, so I’ll just refer to this post from now on.
 
 :The supposed lack of “consistency” between super-science elements of the game and mundane elements of the game is intended. The setting of the world is current-day New England (America if you don’t recognize the region name), with isolated science fiction elements, such as super-science items that generally appear in “secret research labs”* or deployed with military units. The existence of super-science items does not imply that every aspect of daily life is imbued with elements of fantastical science.
