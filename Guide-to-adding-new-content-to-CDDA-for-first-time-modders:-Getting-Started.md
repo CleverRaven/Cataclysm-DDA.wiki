@@ -13,11 +13,10 @@ There's a fair bit of documentation in the game already:
 https://github.com/CleverRaven/Cataclysm-DDA/tree/master/doc
 Start with the modding guide:
 
-https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/MANUAL_OF_STYLE.md
+https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/MODDING.md
 then the general JSON format guide:
 
 https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON_INFO.md
-then the specific guide to monster JSON:
 
 Before you contribute, make sure you read the JSON style guide and the manual of style for descriptive text:
 https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON_STYLE.md
