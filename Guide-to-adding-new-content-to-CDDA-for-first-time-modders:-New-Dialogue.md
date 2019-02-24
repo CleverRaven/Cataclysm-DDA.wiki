@@ -93,4 +93,4 @@ The existing filters for dynamic lines and responses were the ones necessary to 
 If you are working on NPC dialogue for vanilla game, or for a mod that is included in the game's CleverRaven repo at github, and find you need a filter or effect that doesn't exist, _please_  PM mlangsdorf on Discourse or on reddit or on the CDDA Discord  or open a github issue and I'll try to add it in a reasonably timely manner.
 
 ### Missions
-New missions can mostly be added in JSONs, but it's another large topic.
+New missions can mostly be added in JSONs, but it's another [large topic](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Missions).
