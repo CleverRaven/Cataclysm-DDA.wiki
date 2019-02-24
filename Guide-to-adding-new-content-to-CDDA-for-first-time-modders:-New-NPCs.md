@@ -83,7 +83,7 @@ Relevant bits:
 * `"mission_offered"` is the first mission the NPC will offer if the player asks about missions.  I'll talk about that more in the mission guide below.
 * `"faction"` is the faction `"id"` from data/json/npcs/factions.json.  Factions are mostly nonsense, but they determine how the NPC reacts to the player initially, and some factions will attack the player on sight.
 
-## How to a completely new NPC
+## How to add a completely new NPC
 1.  Optionally, create an NPC class in data/json/npcs/classes.json, and create the item groups for the class' gear in data/json/npcs/NC_CLASSNAME.json
 2.  Optionally, create the NPC template in data/json/npcs/npcs.json.  Assign it the new class or an existing class.  If you want the NPC to talk to the player and not run off, give it `"attitude": 0` and `"mission": 7`.
 3.  Optionally, create a sequence of talk_topics for the NPC's dialogue, and assign the first talk topic to the NPC template's chat.
