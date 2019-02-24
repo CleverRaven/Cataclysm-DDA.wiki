@@ -57,7 +57,7 @@ Relevant bits:
 * * `"advice"` is what the NPC will say if the player asks for advice on the quest
 * * the other values have fairly self-explanatory names
 
-Any NPC that has missions needs to either have their `"chat"` talk_topic added to the first talk_topic in data/json/npcs/TALK_COMMON_MISSION.json, or have a responses entry like this:
+Any NPC that has missions needs to either have their [`"chat"` talk_topic](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Dialogue) added to the first talk_topic in data/json/npcs/TALK_COMMON_MISSION.json, or have a responses entry like this:
 ```
       { "text": "Can I do anything for you?", "topic": "TALK_MISSION_LIST" },
 ```
