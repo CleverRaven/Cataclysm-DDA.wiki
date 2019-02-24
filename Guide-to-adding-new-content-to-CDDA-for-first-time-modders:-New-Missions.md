@@ -57,7 +57,7 @@ Relevant bits:
 * * `"advice"` is what the NPC will say if the player asks for advice on the quest
 * * the other values have fairly self-explanatory names
 
-Any NPC that has a mission should have a the mission's `id' in the `"missions_offered"` field of their [NPC template](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-NPCs).  In addition, either the template's [`"chat"` talk_topic](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Dialogue) should be added to the first talk_topic in data/json/npcs/TALK_COMMON_MISSION.json, or have the NPC should have a responses entry like this somewhere in their dialogue:
+Any NPC that has a mission should have a the mission's `id` in the `"missions_offered"` field of their [NPC template](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-NPCs).  In addition, either the template's [`"chat"` talk_topic](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Dialogue) should be added to the first talk_topic in data/json/npcs/TALK_COMMON_MISSION.json, or have the NPC should have a responses entry like this somewhere in their dialogue:
 ```
       { "text": "Can I do anything for you?", "topic": "TALK_MISSION_LIST" },
 ```
