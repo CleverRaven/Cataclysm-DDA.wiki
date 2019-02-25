@@ -1,7 +1,7 @@
 ## Adding more NPC dialogue
 NPC dialogue is almost entirely implemented in JSON with some C++ code support.  All general dialogue, including assigning missions to the player and setting NPC combat rules, can be done through JSON.
 
-NPC dialogue is stored in data/json/npcs/ , specifically the `TALK_*.json` files and talk_tags.json.  The dialogue system is extensively documented in [doc/NPCs.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/NPCs.md).
+NPC dialogue is stored in [data/json/npcs/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/npcs), specifically the `TALK_*.json` files and talk_tags.json.  The dialogue system is extensively documented in [doc/NPCs.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/NPCs.md).
 
 Dialogue consists of talk_topics, where each talk_topic has a `"dynamic_line"` that the NPC says, and then a `"responses"` list of things that the player can say in response.  This is the talk_topic object for the Old Guard Rep at the evacuee center:
 
@@ -58,7 +58,7 @@ Dynamic lines can be strings, lists, or objects, and any string can be replaced 
 }
 ```
 ### Snippets
-`"<greet>"` and `"<swear"` are examples of snippets.  Snippets are stored in data/json/npcs/talk_tags.json, and are lists of strings.  When the dialogue system gets ready to display text that includes a snippet, it randomly selects a snippet from the list and inserts it in the text.  So that `"<greet>"` would reference the greet snippet:
+`"<greet>"` and `"<swear"` are examples of snippets.  Snippets are stored in [data/json/npcs/talk_tags.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/npcs/talk_tags.json), and are lists of strings.  When the dialogue system gets ready to display text that includes a snippet, it randomly selects a snippet from the list and inserts it in the text.  So that `"<greet>"` would reference the greet snippet:
 ```
 {
   "type" : "snippet",
