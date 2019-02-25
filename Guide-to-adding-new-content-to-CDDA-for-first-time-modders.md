@@ -56,7 +56,7 @@ JSON has 5 types of things in it:
 So the sample bit of JSON above is a list with a single object in it.  that object has several keys, some of which have string values, others have number values, and one has a list value and that list is made up of string values.
 
 ##### About file locations
-All files locations referenced in these guids in the game's folder.  So if your game is in C:\Users\bob\Cataclysm\, then data/json/items/gun/50.json is at C:\Users\bob\Catacylsm\data\json\items\gun\50.json.  They use the Linux style to separate folders so if you're on Windows, you'll need to convert the guide's "/" to Windows-style "\\".
+All files locations referenced in these guides in the game's folder.  So if your game is in C:\Users\bob\Cataclysm\, then data/json/items/gun/50.json is at C:\Users\bob\Catacylsm\data\json\items\gun\50.json.  They use the Linux style to separate folders so if you're on Windows, you'll need to convert the guide's "/" to Windows-style "\\".
 
 Also, although the game stores certain JSON objects in certain files or folders, it's the content of the objects that matter, not the location.  Even though 7.62mm rifles are normally defined in data/json/items/gun/762,json, you can define one in data/json/skills.json and it will still work.
 
@@ -77,7 +77,7 @@ In general, there's very few good reasons to add content via a mod and lots of r
 The process for getting your new content merged goes like this:
 
 1. Fork and clone the repo, develop your new content, test it.
-2. Use the web linter (http://dev.narc.ro/cataclysm/format.html) to make sure your JSON content matches CDDA's JSON style (https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON_STYLE.md).
+2. Use the [web linter](http://dev.narc.ro/cataclysm/format.html) to make sure your JSON content matches CDDA's [JSON style](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON_STYLE.md).
 3. Commit your changes and push them to your repo.
 4. Go to https://github.com/CleverRaven/Cataclysm-DDA/pulls and open a new pull request.  **Read the instructions in the pull request** and format your summary line correctly.
 5. Wait an hour or so, and then review your pull request.  If there's a line toward the bottom that says "Some checks were not successful" then the automatic tests failed **_and your new content will not be added until the tests pass_**.  There's 3 lines below that, for "continuous-integration/travis-ci/pr", "continuous-integration/appveyor/pr", and "gorgon-ghprb" and all 3 have a "Details" link next to them.  Find the tests that is failing, click on the "Details" link, and read **_every single word and link_** on that page until you find out why your test is failing.  Then fix it and push a new set of changes.
