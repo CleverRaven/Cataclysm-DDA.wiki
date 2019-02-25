@@ -1,7 +1,7 @@
 ## Adding more NPC dialogue
-NPC dialogue is partially implemented in JSON and partially implemented in C++ code.  Most of the dialogue to command an NPC companion such as faction camp missions or setting combat priorities is still hardcoded.  But almost all general dialogue, including assigning missions to the player, can be done through JSON.
+NPC dialogue is almost entirely implemented in JSON with some C++ code support.  All general dialogue, including assigning missions to the player and setting NPC combat rules, can be done through JSON.
 
-NPC dialogue is stored in data/json/npcs/ , specifically the `TALK_*.json` files and talk_tags.json.  The dialogue system is extensively documented in https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/NPCs.md.
+NPC dialogue is stored in data/json/npcs/ , specifically the `TALK_*.json` files and talk_tags.json.  The dialogue system is extensively documented in [doc/NPCs.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/NPCs.md).
 
 Dialogue consists of talk_topics, where each talk_topic has a `"dynamic_line"` that the NPC says, and then a `"responses"` list of things that the player can say in response.  This is the talk_topic object for the Old Guard Rep at the evacuee center:
 
