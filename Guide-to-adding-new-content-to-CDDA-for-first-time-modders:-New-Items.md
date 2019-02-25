@@ -1,12 +1,12 @@
 ## Adding a new items
 Items are things in the game.  They're usually easy to add, but there are some subtle bits.
 
-Items are stored in data/json/items/ .  There are a lot of subfolders and subfiles, so try to pick the most appropriate one.  Some guidelines:
+Items are stored in [data/json/items/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/items).  There are a lot of subfolders and subfiles, so try to pick the most appropriate one.  Some guidelines:
 * melee weapons go in melee.json
-* guns go in the gun/ subfile for the gun's ammo, while new ammo goes in ammo/, gun magazines go in magazine/
+* guns go in the [gun/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/items/guns/) subfile for the gun's ammo, while new ammo goes in [ammo/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/items/ammo/), gun magazines go in [magazine/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/items/magazine/)
 * comestibles contains all food, drink, and medicine
-* vehicle parts go in vehicle/ but are a separate, complicated topic.
-* clothing and armor go in armor.json for the most part.
+* vehicle parts go in [vehicle/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/items/vehicle/) but are a separate, complicated topic.
+* clothing and armor go in [armor.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/items/armor.json) for the most part.
 
 items have a lot of different fields in their objects, so I'm just going to highlight the most important ones.  For everything else, read [doc/JSON_INFO.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON_INFO.md) and [doc/JSON_FLAGS.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON_FLAGS.md)
 
@@ -45,14 +45,14 @@ items have a lot of different fields in their objects, so I'm just going to high
 #### Spawning items
 Adding an item's definition just defines the item.  It doesn't make it show up in the game.  To do that, you'll need to add the item to one or more item_groups.
 
-Item_groups mostly live in data/json/itemgroups/ and data/json/item_groups.  There's an entire doc on item groups that explains it very well: [doc/ITEM_SPAWN.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/ITEM_SPAWN.md)
-Some locations have their own item groups that are defined in the location's definition in data/json/mapgen/ , so you may need to add stuff there, too.
+Item_groups mostly live in [data/json/itemgroups/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/itemgroups/) and [data/json/item_groups.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/item_groups.json).  There's an entire doc on item groups that explains it very well: [doc/ITEM_SPAWN.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/ITEM_SPAWN.md)
+Some locations have their own item groups that are defined in the location's definition in [data/json/mapgen/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/mapgen/), so you may need to add stuff there, too.
 
 #### Don't forget the recipes
 If an item should be craftable, you should also add a recipe for it.  See the [section on adding recipes](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Recipes).
 
 ### Sample process: Adding a new gun
-1.  Add the new gun to the gun's caliber JSON file in data/json/items/gun/
-2.  Add the new gun's new magazines (if any) to the gun's caliber JSON file in data/json/items/magazine/
-3.  Add the gun and magazine to one or more item groups in data/json/item_groups.json, data/json/itemgroups/, and/or data/json/mapgen/
-4.  If the gun or magazine can be crafted, add recipes for them in data/json/recipes/
+1.  Add the new gun to the gun's caliber JSON file in [data/json/items/gun/]https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/items/gun/)
+2.  Add the new gun's new magazines (if any) to the gun's caliber JSON file in [data/json/items/magazine/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/items/magazine/)
+3.  Add the gun and magazine to one or more item groups in [data/json/item_groups.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/item_groups.json), [data/json/itemgroups/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/itemgroups), and/or [data/json/mapgen/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/mapgen/)
+4.  If the gun or magazine can be crafted, add recipes for them in [data/json/recipes/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/recipes/)
