@@ -2,7 +2,7 @@
 
 New vehicle parts can be added in JSON.  Most interactions between vehicle parts and the rest of the game unfortunately have to be hardcoded, but there's still a fair bit you can do only in JSON.
 
-Vehicle parts are stored in data/json/vehicle_parts.json and data/json/vehicleparts/ .  Please try to put new things in the appropriate file inside of data/json/vehicleparts/ instead of the generic file at data/json/vehicle_parts.json.
+Vehicle parts are stored in [data/json/vehicle_parts.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/vehicle_parts.json) and [data/json/vehicleparts/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/vehicleparts/) .  Please try to put new things in the appropriate file inside of data/json/vehicleparts/ instead of the generic file at data/json/vehicle_parts.json.
 Vehicle parts are mostly documented in the general JSON document at 
 [doc/JSON_INFO.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON_INFO.md).
 
@@ -46,7 +46,7 @@ Some key bits:
 * * "armor" - on the vehicle's outer frame, protecting other components
 
 ### Spawning vehicle parts
-vehicle_parts only exist while they're on a vehicle.  If you want to a add a vehicle_part to the game and have it spawn, you need to either add it to a vehicle that spawns, or add the vehicle_part's `"item"` to an item_group.
+vehicle_parts only exist while they're on a vehicle.  If you want to a add a vehicle_part to the game and have it spawn, you need to either add it to a [vehicle that spawns](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Vehicles), or [add the vehicle_part's `"item"`](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Items) to an item_group.
 
 ### Engines and fuel
 You can add entirely new engines that consume arbitrary solid or liquid fuels.  If you want to add a super-engine that consumes water, you can do that.
