@@ -8,7 +8,7 @@ Items are stored in data/json/items/ .  There are a lot of subfolders and subfil
 * vehicle parts go in vehicle/ but are a separate, complicated topic.
 * clothing and armor go in armor.json for the most part.
 
-items have a lot of different fields in their objects, so I'm just going to highlight the most important ones.  For everything else, read https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON_INFO.md and https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON_FLAGS.md
+items have a lot of different fields in their objects, so I'm just going to highlight the most important ones.  For everything else, read [doc/JSON_INFO.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON_INFO.md) and [doc/JSON_FLAGS.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON_FLAGS.md)
 
 ```
   {
@@ -40,16 +40,16 @@ items have a lot of different fields in their objects, so I'm just going to high
 
 #### Special item considerations
 * an entirely new gun will need a new item for the gun, a new item for the ammunition, and a new item for the detachable magazine, if any.  You'll have to create all three.  In general, please don't create new ammunition until you have a solid understanding of adding items, but its more acceptable to create new guns and new magazines.
-* books with recipes don't define the recipes they contain.  Instead, the recipes reference the books.  So if you want to create a Tex-Mex cookbook, you have to create an item for the book and then go through the food recipes and references to the book in the recipe's `"book_learn"` fields.
+* books with recipes don't define the [recipes](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Recipes) they contain.  Instead, the recipes reference the books.  So if you want to create a Tex-Mex cookbook, you have to create an item for the book and then go through the food recipes and references to the book in the recipe's `"book_learn"` fields.
 
 #### Spawning items
 Adding an item's definition just defines the item.  It doesn't make it show up in the game.  To do that, you'll need to add the item to one or more item_groups.
 
-Item_groups mostly live in data/json/itemgroups/ and data/json/item_groups.  There's an entire doc on item groups that explains it very well: https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/ITEM_SPAWN.md
+Item_groups mostly live in data/json/itemgroups/ and data/json/item_groups.  There's an entire doc on item groups that explains it very well: [doc/ITEM_SPAWN.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/ITEM_SPAWN.md)
 Some locations have their own item groups that are defined in the location's definition in data/json/mapgen/ , so you may need to add stuff there, too.
 
 #### Don't forget the recipes
-If an item should be craftable, you should also add a recipe for it.  See the previous post.
+If an item should be craftable, you should also add a recipe for it.  See the [section on adding recipes](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Recipes).
 
 ### Sample process: Adding a new gun
 1.  Add the new gun to the gun's caliber JSON file in data/json/items/gun/
