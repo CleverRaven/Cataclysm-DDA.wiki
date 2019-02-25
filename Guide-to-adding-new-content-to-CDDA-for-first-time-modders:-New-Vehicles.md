@@ -34,6 +34,6 @@ Each object in the main "parts" list is installed before the next object, and ea
 There's also an `"items"` list at the very end, which is a collection of item_groups that controls what items might randomly spawn with the vehicle.
 
 ### Spawning Vehicles
-New vehicles need to be added to a vehicle group in order to spawn in the game.  The vehicle groups are stored in [data/json/road_vehicles.json]((https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/road_vehicles.json), [data/json/vehicle_groups.json]((https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/vehicle_groups.json), and in the various location's mapgen files in [data/json/mapgen/]((https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/mapgen/).
+New vehicles need to be added to a vehicle group in order to spawn in the game.  The vehicle groups are stored in [data/json/road_vehicles.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/road_vehicles.json), [data/json/vehicle_groups.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/vehicle_groups.json), and in the various location's mapgen files in [data/json/mapgen/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/mapgen/).
 
 road_vehicles.json is really complicated, but vehicle_groups.json is just lists of vehicles and the weighted spawn chance.
