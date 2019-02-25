@@ -3,7 +3,7 @@
 In addition to [normal dialogue](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Dialogue), NPCs have mission dialogue and class information.
 
 ### NPC classes and templates
-NPC classes are defined in data/json/npcs/classes.json.  The JSON object looks like this:
+NPC classes are defined in [data/json/npcs/classes.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/npcs/classes.json).  The JSON object looks like this:
 ```
   {
     "type": "npc_class",
@@ -43,12 +43,12 @@ Relevant bits:
 So 1 in 4 shopkeepers will have Perception 9 and the rest will have Perception 8.  For each skill, each shopkeeper has a 1 in 3 chance of of having a random skill value between 0 and 2 with 50% of them being 1, and 1 in 4 of those skills will actually be between 1 and 3.
 
 #### NPC Equipment
-Each NPC class can have equipment lists associated with it.  These are stored in the data/json/NC_*.json file corresponding to the NPC's class name (though this structure might change shortly).  Inside each equipment list file are a bunch of item_groups, as described in the item creation guide above.
+Each NPC class can have equipment lists associated with it.  These are stored in the [data/json/npcs/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/data/json/npcs/)NC_*.json file corresponding to the NPC's class name (though this structure might change shortly).  Inside each equipment list file are a bunch of item_groups, as described in the item creation guide above.
 
 ## NPC Templates
 NPC classes aren't super interesting.  NPC templates are more important.  They're the data structures that determine what missions an NPC can provide and what talk_topic the NPC starts talking about.  NPC templates are also what you specify in a location's mapgen to actually spawn an NPC.
 
-Templates are stored in data/json/npcs/npcs.json, and look like this:
+Templates are stored in [data/json/npcs/npcs.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/data/json/npcs/npcs.json), and look like this:
 ```
 {
   "type" : "npc",
@@ -81,7 +81,7 @@ Relevant bits:
 * * 7 = guard, NPC stays exactly where it is
 * `"chat"` is the first talk_topic that the NPC will use when the player talks to them - after that, they'll use the talk_topic based on the player's response.
 * `"mission_offered"` is the first mission the NPC will offer if the player asks about missions.  I'll talk about that more in the mission guide below.
-* `"faction"` is the faction `"id"` from data/json/npcs/factions.json.  Factions are mostly nonsense, but they determine how the NPC reacts to the player initially, and some factions will attack the player on sight.
+* `"faction"` is the faction `"id"` from [data/json/npcs/factions.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/data/json/npcs/factions.json).  Factions are mostly nonsense, but they determine how the NPC reacts to the player initially, and some factions will attack the player on sight.
 
 ## How to add a completely new NPC
 1.  Optionally, create an NPC class in data/json/npcs/classes.json, and create the item groups for the class' gear in data/json/npcs/NC_CLASSNAME.json
