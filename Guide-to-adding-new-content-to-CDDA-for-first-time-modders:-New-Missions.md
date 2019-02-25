@@ -2,7 +2,7 @@
 
 [NPCs](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-NPCs) can give the player missions.  Mission structure is fairly complicated and some parts of it aren't in JSON yet, but you can add simple fetch quests and monster kill quests in JSON.
 
-Mission data is stored in data/json/npcs/missiondef.json.  There's some documentation at https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/MISSIONS_JSON.md but I'm going to expand on it.  Each mission looks like this:
+Mission data is stored in data/json/npcs/missiondef.json.  There's some documentation at [doc/MISSION_JSON.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/MISSIONS_JSON.md) but I'm going to expand on it.  Each mission looks like this:
 ```
   {
     "id": "MISSION_RANCH_NURSE_9",
