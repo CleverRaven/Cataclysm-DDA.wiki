@@ -1,4 +1,4 @@
-Creating new professions is not that difficult. Professions should be located at `data/json/professions.json`.
+Creating new professions is not that difficult. Professions should be located at [data/json/professions.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/professions.json).
 ```
   {
     "type": "profession",
@@ -61,5 +61,5 @@ Lets go into some more detail on special cases of adding items:
 
 And lastly, `{ "item": "45_acp", "charges": 18 }` means that we start with 18 rounds of .45 ACP FMJ in our inventory.
 
-The last thing worth noting is that if you want a profession to be only available for certain scenarios you must add `"flags": [ "SCEN_ONLY" ]` to it.  This disables it from being available outside of specific scenarios.  To enable the profession for specific scenarios you must add its id to the list of professions enabled in the respective scenarios at `data/json/scenarios/scenarios.json`.
+The last thing worth noting is that if you want a profession to be only available for certain scenarios you must add `"flags": [ "SCEN_ONLY" ]` to it.  This disables it from being available outside of specific scenarios.  To enable the profession for specific scenarios you must add its id to the list of professions enabled in the respective scenarios at [data/json/scenarios/scenarios.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/scenarios.json).
 
