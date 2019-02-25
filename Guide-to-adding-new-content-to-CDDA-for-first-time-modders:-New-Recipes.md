@@ -1,7 +1,7 @@
 ## Adding a new recipe
 Recipes determine what you can craft.  They're relatively easy to add.
 
-Recipes are stored in data/json/recipes .  There are some subfolders there and subfiles like recipe_food.json.  Just pick one that seems appropriate.
+Recipes are stored in [data/json/recipes](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/recipes).  There are some subfolders there and subfiles like [recipe_food.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/recipes/recipe_food.json).  Just pick one that seems appropriate.
 
 This is the JSON object for the salt (made from boiling water) recipe:
 ```
