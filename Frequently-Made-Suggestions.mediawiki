@@ -103,6 +103,9 @@ This covers several sub-suggestions that do or do not work for various reasons.
 :A similar suggestion is to allow the player to target specific monster body parts in order to achieve specific effects such as stunning with headshots or slowing by hitting the legs. A much simpler system is to have the player declare the effect they want rather than something indirect like targeting a limb, then we can be more flexible about how the attack plays out based on the combination of player abilities, weapon used, and monster type.
 :For a better outline on what we DO want to do, see https://github.com/CleverRaven/Cataclysm-DDA/issues/1565
 
+;Using zombie parts: mod only, mostly no
+:From a game balance perspective zombies are very abundant and should only be used under limited lore-friendly circumstances in consumables, trivial early items or with lasting risks and drawbacks.
+
 === Vehicle additions ===
 ;Caterpillar tracks/tank treads: As soon as someone gets around to it.
 :The way treads would work is they’d be very tough and have a very large amount of traction, along with a somewhat incidental property of needing to take up several squares. Also if any section of a track were destroyed, it would render the entire unit non-working, and probably keep your vehicle from moving at all.
@@ -112,7 +115,7 @@ This covers several sub-suggestions that do or do not work for various reasons.
 
 ;Walker legs: mod only, if someone can figure out how to make it work
 :This doesn’t really fit in the game, vehicle sized robotics balancing and walking around is too far fantasy scifi for the game.
-:Also I can’t even see how this would work in the game, so I can’t put forth a plan for including it for mods.
+:Someone is going to have come up with physics formula to convert engine power to motive speed for walker legs before this can be implemented.  Vehicles are probably going to have multiple z-levels for most walker leg designs.
 
 ;I should be able to run my APC on solar panels
 :A modern solar/electric car that can even approach continuous locomotion is massively under weight compared to a standard car, and even then tends to only be tested in highway conditions where stops and starts are nonexistent. Even if we crank up the efficiency of cells to their theoretical maximum (by roughly 5x, which would be a reasonable thing to do with “quantum cells” from labs), we’re possibly reaching enough power to operate a small car at a reasonable duty cycle, but its not remotely reasonable to run a heavy utility vehicle from solar, much less an armored vehicle.
