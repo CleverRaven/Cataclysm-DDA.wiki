@@ -1,4 +1,4 @@
-This guide is meant to provide a quick, accessible overview of how to add specific features to CDDA.  It's intended for people who want to add a thing, but don't know where to start.
+This guide is meant to provide a quick, accessible overview of how to add specific features to CDDA.  It's intended for people who want to add a thing, but don't know where to start.  It mostly deals with changing the game's data files, aside from a [bit on C++ programming](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-C++-Code).
 
 # Hey, what if CDDA had a
 * new way to craft an item (a [recipe!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Recipes))
