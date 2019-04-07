@@ -69,7 +69,7 @@ When you have an idea for new content, you have three options for introducing it
 2.  or you can add it as an optional mod included in the CleverRaven repo in data/mods/ ,
 3.  or you can add it as an optional mod hosted by a 3rd party.
 
-This guides assum that you are going to add default content, because that's what you probably should do.
+This guides assumes that you are going to add default content, because that's what you probably should do.
 
 ### Why not a mod?
 A lot of stuff gets added to the game via mods.  Adding content through mods makes a lot of sense when dealing with a commercial, closed source, game.  But CDDA is open source, and welcomes contribution.  Content that's in a mod gets updated haphazardly at best, and sometimes mods get broken when the mainline game changes underneath them.  Default content is much more likely to get updated when the game changes.
