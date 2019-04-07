@@ -1,4 +1,4 @@
-This thread is meant to provide a quick, accessible overview of how to add specific features to CDDA.  It's intended for people who want to add a thing, but don't know where to start.
+This guide is meant to provide a quick, accessible overview of how to add specific features to CDDA.  It's intended for people who want to add a thing, but don't know where to start.
 
 # Hey, what if CDDA had a
 * new way to craft an item (a [recipe!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Recipes))
@@ -63,17 +63,29 @@ Also, although the game stores certain JSON objects in certain files or folders,
 ## Continued in [getting started](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-Getting-Started)
 Read the section on [getting started](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-Getting-Started) to learn how to make a copy of the CDDA code that you can edit.
 
-## Mod or mainline
-When you have an idea for new content, you have two options for introducing it to the game: you can either add it as an optional mod in data/mods/ , or to the mainline content in data/json .  These guides assum that you are going to add mainline content, because that's what you probably should do.
+## Vanilla, CleverRaven mod, or external mod
+When you have an idea for new content, you have three options for introducing it to the game:
+1.  You can add it to default content in data/json ,
+2.  or you can add it as an optional mod included in the CleverRaven repo in data/mods/ ,
+3.  or you can add it as an optional mod hosted by a 3rd party.
+
+This guides assum that you are going to add default content, because that's what you probably should do.
 
 ### Why not a mod?
-A lot of stuff gets added to the game via mods.  Adding content through mods makes a lot of sense when dealing with a commercial, closed source, game.  But CDDA is open source, and welcomes contribution.  Content that's in a mod gets updated haphazardly at best, and sometimes mods get broken when the mainline game changes underneath them.  Content that is in mainline is much more likely to get updated when the game changes.
+A lot of stuff gets added to the game via mods.  Adding content through mods makes a lot of sense when dealing with a commercial, closed source, game.  But CDDA is open source, and welcomes contribution.  Content that's in a mod gets updated haphazardly at best, and sometimes mods get broken when the mainline game changes underneath them.  Default content is much more likely to get updated when the game changes.
 
 You should add new content to a mod if, and only if, your new content wouldn't be the kind of thing that most players would want to see.  If you want to add a new mission chain where the Old Guard rep sends you out to assassinate rival faction leaders (_please add a mission chain like this!_), that should be in mainline.  If you want to add a total overhaul of the game around an alien invasion called Cataclysm: Enemy Unknown (_please add a total overhaul of the game like this!_), that content should be in a mod.
 
 In general, there's very few good reasons to add content via a mod and lots of reasons not to.
 
-## Getting your content merged in mainline
+### CleverRaven or 3rd Party?
+If your content isn't suitable for default content, it needs to be in a mod.  Some mods are included in the CleverRaven repo, often for historical reasons.  Other mods are not, and are hosted on some third party server.  There are benefits and drawbacks to having a mod included in the CleverRaven repo, and benefits and drawbacks to having a 3rd party mod.
+
+It is more work up front to get a mod included in CleverRaven.  You have to deal with GitHub, your mod will be reviewed, and the maintainers may require changes before they'll accept your mod.  However, mods that are included in the CleverRaven repo get more exposure, and there is slightly more effort made to make sure that changes to the CDDA C++ code don't break included mods.
+
+3rd party mods are not controlled at all by the CleverRaven maintainers.  If you have a mod that includes [content that won't be accepted into CDDA](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Frequently-Made-Suggestions), your only choice is have someone else host your mod.  3rd party mods are not reviewed by CleverRaven maintainers, which gives you more freedom.  3rd party mods are also not tested by developers, and code changes may break 3rd party mods.
+
+## Getting your content merged as part of default
 The process for getting your new content merged goes like this:
 
 1. Fork and clone the repo, develop your new content, test it.
@@ -83,11 +95,34 @@ The process for getting your new content merged goes like this:
 5. Wait an hour or so, and then review your pull request.  If there's a line toward the bottom that says "Some checks were not successful" then the automatic tests failed **_and your new content will not be added until the tests pass_**.  There's 3 lines below that, for "continuous-integration/travis-ci/pr", "continuous-integration/appveyor/pr", and "gorgon-ghprb" and all 3 have a "Details" link next to them.  Find the tests that is failing, click on the "Details" link, and read **_every single word and link_** on that page until you find out why your test is failing.  Then fix it and push a new set of changes.
 6.  Repeat step 5 until your PR has a green check mark and a "All checks have passed" line.
 7.  Wait some more.  Possibly for 3-4 days.
-8.  At some point, someone who isn't a first time modder will review your PR and request that you make changes.  **_Make them._**  There's a slight chance that the reviewer is requesting a nonsense change, and if so, defend your content, but most likely they know more than you do and you should make the requested changes.
+8.  At some point, someone who isn't a first time contributor will review your PR and request that you make changes.  **_Make them._**  There's a slight chance that the reviewer is requesting a nonsense change, and if so, defend your content, but most likely they know more than you do and you should make the requested changes.
 9.  Repeat steps 7 and 8 until no one is requesting any changes and at least a week has passed since you last updated.
 10.  At this point - when your PR passes all tests, you've made all the requested changes, and you've waited at a week - and not sooner, if your PR hasn't been merged, then you should get on the CDDA discord and ask what needs to be done to get your PR merged.
 11. At some point, your PR will be merged.  Bask in the glory of contributing to CDDA, and then get started on your next PR.
 
 I may have made the process of submitting a PR sound difficult, but the CDDA community is friendly and welcoming to new content.  There's just a process that you need to go through, because there are a lot more people who want to add new content than there are people who can review content for inclusion.  Be patient, ask for advice, and soon you'll have a "Great contributor" tag after your name on Discourse.
 
+### Contributors, developers, maintainers, and Kevin
+CDDA is an open source game with an active development community.  That means anyone can contribute, and this guide was written to encourage more people to contribute and help them do so.  But like any community, there are people with more knowledge of the community.
+
+_Developers_ are contributors who successfully contributed multiple times.  Because of their successful record of contribution, they have a little more influence on the direction of the game.  They also have a little more knowledge of the game and its internals, and can help answer questions from new contributors.  CDDA welcomes contributions, and becoming a developer is a matter of contributing successfully, being willing to help, and advertising yourself as a developer.  The author of this guide, for instance, is just a developer who decided that one of his contributions needed to be a guide for new contributors.
+
+_Maintainers_ are some selected, veteran developers who have demonstrated good judgment and can merge PRs.  They are _Members_ of the CleverRaven team.  If a maintainer replies to highlight technical issues with your submission or requests changes pay extra close attention as these concerns are very likely blocking it from being included.
+
+Please respect that the maintainers oversee all contributions so they will not always have the time to reply in full detail or provide step-by-step instructions.  Even when you want it, you may not get extensive feedback.  Please accept the feedback you get in good faith.  If you need to defend your concept or design, do it politely and be prepared to lose with good grace.  Even if you are convinced that you are right and a maintainer is wrong, excessive arguing will not get your changes accepted.  It's better to make a change that you're not fond of and move on.
+
+Kevin (aka KevinGranade or ActuallyThatKevin) is the CleverRaven project lead and CDDA maintainer.  He has final say over what does and does not go into CDDA.  He has a reputation for being hard to work with, but he also does a lot of fairly thankless work in the background to make sure that CDDA is a fun, high-quality game.  If Kevin comments on your PR or requests changes, read what he wrote and try to do it.  If you take that approach, you will rarely have too much trouble.  I am not saying that you will always agree with Kevin's decisions or the changes he wants you to make - I've had to make changes I didn't like to get a PR accepted - but it's better to contribute something that you mostly like than to contribute nothing.
+
+## Getting your content merged as mod in the CleverRaven repo
+Mods are very similar to default content, and the process of submitting them is similar.  The process of writing them is somewhat different:
+
+1. Mod files aren't in `data/json/` but in `data/mods/`.  Each mod has its own folder, and then any additional JSON is in that folder, however you want to organize it.
+2. Mods are required to have a `modinfo.json` file.
+
+## 3rd Party Mods
+1.  3rd party mods need to have a `modinfo.json` file in the mod's directory.
+2.  You can organize your mod's JSON however you like.
+3.  3rd party mods are by definition outside of CleverRaven.  I'd recommend using GitHub or GitLab for hosting, because grabbing a mod from one of those circumstances is less scary than downloading some random zipfile off a dropbox.  Beyond that, you're on your own.
+
+## Final Thoughts
 I hope this guide helps.  Please PM mlangsdorf (Mark Langsdorf) on the CDDA Discord, discourse.cataclysmdda.org, or https://www.reddit.com/r/cataclysmdda/ (I'm mlangsdorf just about everywhere) if you have questions or need some help.
