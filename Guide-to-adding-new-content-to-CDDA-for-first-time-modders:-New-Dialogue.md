@@ -47,7 +47,7 @@ Dynamic lines can be strings, lists, or objects, and any string can be replaced 
             "Sir.",
             "You look capable, I may have some work for you."
           ],
-          "u_female": [ 
+          "no": [ 
             "Ma'am",
             "Hello miss, the US government is an equal opportunity employer."
           ]
