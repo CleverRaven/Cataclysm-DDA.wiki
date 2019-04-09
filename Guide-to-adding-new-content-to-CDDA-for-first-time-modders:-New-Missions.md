@@ -44,7 +44,7 @@ Relevant bits:
 * `"monster_kill_goal"` is the number of monsters to kill
 * `"start"` can either be
 * * an optional reference to a hardcoded, C++ function that sets up the mission at its start.  "start" is optional, and existing start functions often don't have anything to do with the mission - for instance, almost all the Tacoma Commune/Refugee Ranch start functions involve building up the ranch, and the mission is still valid even if they didn't run.
-* * an object containing information on a target overmap special and target terrain.  See the doc for details.
+* * an object containing information on a target overmap special and target terrain.  See the doc for details.  This can now include an `"update_mapgen"` object or array, which is a special type of mapgen JSON that updates existing maps.  See [doc/MAPGEN.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/MAPGEN.md) for more details, but almost all the hardcoded Tacoma Commune start functions are going get moved to update_mapgen objects.
 * `"end"` is an optional reference to a hardcoded, C++ function that concludes the mission.  See above.
 * `"origins"` is a list of types of NPCs that can generate the mission.
 * *  "ORIGIN_SECONDARY" means that it comes from the `"followup"` of another mission.
