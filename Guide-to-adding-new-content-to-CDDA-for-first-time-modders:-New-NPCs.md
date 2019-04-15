@@ -1,6 +1,6 @@
 ## Adding more NPC dialogue part 2: New NPCs
 
-In addition to [normal dialogue](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Dialogue), NPCs have mission dialogue and class information.
+In addition to [normal dialogue](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Dialogue), NPCs have [mission dialogue](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Missions) and class information.
 
 ### NPC classes and templates
 NPC classes are defined in [data/json/npcs/classes.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/npcs/classes.json).  The JSON object looks like this:
@@ -21,7 +21,8 @@ NPC classes are defined in [data/json/npcs/classes.json](https://github.com/Clev
       { "skill": "speech", "bonus": { "rng": [ 1, 5 ] } },
       { "skill": "barter", "bonus": { "rng": [ 2, 4 ] } }
     ],
-    "traits": [ [ "FLEET2", 100 ] ]
+    "traits": [ [ "FLEET2", 100 ] ],
+    "bionics": [ { "id": "bio_ethanol", "chance": 10 }, { "id": "bionic_id_int_enhancer", "chance": 5 }  ]
   }
 ```
 Relevant bits:
@@ -31,7 +32,8 @@ Relevant bits:
 * `"job_description"` is what the NPCs answers with if you asking what he's doing.
 * `"bonus_per", `"bonus_str"`, `"bonus_dex"`, and `"bonus_int`" are any increases to the NPC's Perception, Strength, Dexterity, or Intelligence.  These bonuses can be negative to reduce the value.  I'll describe the format later.
 * `"skills"` is a list of bonuses to skills, with the skill ids taken from data/json/skills.json
-* `"traits"` is a list of possible traits.  Each possible trait has a trait's `"id"` from data/json/mutations.json and a value from 0 to 100 that is the percent chance that trait will appear, so this shopkeeper will always have FLEET2.
+* `"traits"` is a list of possible traits.  Each possible trait has a trait's `"id"` from [data/json/mutations.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/mutations.json) and a value from 0 to 100 that is the percent chance that trait will appear, so this shopkeeper will always have FLEET2.
+* `"bionics"` is a list of possible bionics.  Each possible bionic has a bionic's `"id"` from [data/json/bionics.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/bionics.json) and a chance that the bionic will be installed on the NPC.  Bionic chances are X in 100, just like traits.
 
 #### skill and stat bonus and level format
 * `"rng": [ X, Y ]` means a randomly determined number between X and Y
@@ -81,7 +83,7 @@ Relevant bits:
 * * 7 = guard, NPC stays exactly where it is
 * `"chat"` is the first talk_topic that the NPC will use when the player talks to them - after that, they'll use the talk_topic based on the player's response.
 * `"mission_offered"` is the first mission the NPC will offer if the player asks about missions.  I'll talk about that more in the mission guide below.
-* `"faction"` is the faction `"id"` from [data/json/npcs/factions.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/data/json/npcs/factions.json).  Factions are mostly nonsense, but they determine how the NPC reacts to the player initially, and some factions will attack the player on sight.
+* `"faction"` is the faction `"id"` from [data/json/npcs/factions.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/data/json/npcs/factions.json).  Factions determine how the NPC reacts to the player initially, and some factions will attack the player on sight.
 
 ## How to add a completely new NPC
 1.  Optionally, create an NPC class in data/json/npcs/classes.json, and create the item groups for the class' gear in data/json/npcs/NC_CLASSNAME.json
