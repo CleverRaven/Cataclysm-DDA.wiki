@@ -36,3 +36,8 @@ For example, vegetable soup lists all the vegetables. Then canned vegetable soup
 
 A good example:
 https://github.com/CleverRaven/Cataclysm-DDA/pull/20611
+
+## Improve item spawning
+This is a big and complex issue, but it can be done in small parts.  Items need to spawn at something more like real life rates, so that we can implement actual NPC looting to remove items.  The only trick is that there was a little rioting and looting before the cataclysm, so stuff like grocery stores should be comparatively empty of anything people buy in an emergency, and houses should be comparatively well stocked.  However, stuff like hardware stores and book stores should be fully stocked at pre-cataclysm levels.
+
+Currently, most item groups just choose a single item from a long list of possible items. What we really need are item groups that choose multiple items to "stock shelves" realistically. An extreme example is seen in [this PR](https://github.com/CleverRaven/Cataclysm-DDA/pull/29706), and that also shows most of the syntaxes you could use to stock a shelf. A relatively new contributor looking for a big project could pick a particular type of store and try to give it more realistic aisles stocked with things.
