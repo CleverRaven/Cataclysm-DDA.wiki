@@ -1,28 +1,13 @@
-Here's a list of easy jobs that don't require an extensive knowledge of the game's structure or even the ability to compile the game from sources.
+Here's a list of easy jobs that don't require an extensive knowledge of the game's structure or even the ability to compile the game from sources.  
 
-TODO: Link to some github tutorial
+The [Guide for First Time Contributors](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-contributors) provides some information on editing CDDA's data files for these kinds of simple changes.
 
-# Terrain descriptions
-
-Terrain and furniture have a description field, but it is only used by underbrush (check it out for an example of how it should look). Usable terrain and furniture could use describing.
-For example:
-* Bed is a comfortable place to sleep on
-* You can't repair a broken console, it is all parts now
-* Examine the window to peek through it or tear down the curtains
-
-And so on
-Files:
-`data/json/terrain.json`
-`data/json/furniture.json`
-
-# NPC text snippets
+## NPC text snippets
 
 NPCs are rather stiff and repetitive. They could use more varied vocabulary.
 
 File:
 `data/json/npcs/talk_tags.json`
-
-# JSON improvements
 
 ## Add better deconstructions to terrain and furniture
 Many older terrains yield very generic stuff when deconstructed.  Some things could be improved just by adding existing items to the deconstruction (the broken generator could yield a faulty engine for example).  Other things could be improved by adding new items that can then be used in more realistic crafting - for example, the refrigerator was changed to yield parts that can be used to make minifridges and minifreezers.
@@ -45,3 +30,8 @@ Currently, most item groups just choose a single item from a long list of possib
 ## Add chemistry stuff
 There are numerous chemicals and chemical synthesis tools in game that need crazy chemical recipes added to them. If you have a working knowledge of chemistry and want to add some recipes for things we could make, consider adding some synthesis pathways!
 [This PR](https://github.com/CleverRaven/Cataclysm-DDA/pull/27206) and [this one](https://github.com/CleverRaven/Cataclysm-DDA/pull/27212) list the different tool qualities in game for chemistry use. If you need a reagent, just add it to the [supplies_reagents_lab](https://github.com/I-am-Erk/Cataclysm-DDA/blob/master/data/json/itemgroups/supplies.json) item group, which conveniently also lists most of the chemical reagents in the game.
+
+## Add more price_postapoc values
+Items in CDDA can have two prices: `"price"` is their catalog price before the collapse, used by vending machines and other automated sellers, and `"price_postapoc"`, which is an estimate of their value after the Cataclysm.  A lot of items only have `"price"`, in which case their `"price_postapoc"` defaults to the `"price"`.  This leads to oddities like NPCs selling antiobiotics for $3/pill instead of $300+.
+
+It would be helpful if someone when through [data/json/items](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/data/json/items/) and adding `"price_postapoc"` to everything.
