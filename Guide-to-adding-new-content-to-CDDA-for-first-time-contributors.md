@@ -83,7 +83,7 @@ If your content isn't suitable for default content, it needs to be in a mod.  So
 
 It is more work up front to get a mod included in CleverRaven.  You have to deal with GitHub, your mod will be reviewed, and the maintainers may require changes before they'll accept your mod.  However, mods that are included in the CleverRaven repo get more exposure, and there is slightly more effort made to make sure that changes to the CDDA C++ code don't break included mods.
 
-3rd party mods are not controlled at all by the CleverRaven maintainers.  If you have a mod that includes [content that won't be accepted into CDDA](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Frequently-Made-Suggestions), your only choice is have someone else host your mod.  3rd party mods are not reviewed by CleverRaven maintainers, which gives you more freedom.  3rd party mods are also not tested by developers, and code changes may break 3rd party mods.
+3rd party mods are not controlled at all by the CleverRaven maintainers.  If you have a mod that includes [content that won't be accepted into CDDA](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Frequently-Made-Suggestions), your only choice is have someone else host your mod.  3rd party mods are not reviewed by CleverRaven maintainers, which gives you more freedom.  3rd party mods are also not tested by developers, and code changes may break 3rd party mods.  If there's a substantial change to the code, such as the recent change to 1 second turn, you may have to do a lot of work to get a 3rd party mod to function properly again.
 
 ## Getting your content merged as part of default
 The process for getting your new content merged goes like this:
@@ -123,6 +123,12 @@ Mods are very similar to default content, and the process of submitting them is 
 1.  3rd party mods need to have a `modinfo.json` file in the mod's directory.
 2.  You can organize your mod's JSON however you like.
 3.  3rd party mods are by definition outside of CleverRaven.  I'd recommend using GitHub or GitLab for hosting, because grabbing a mod from one of those circumstances is less scary than downloading some random zipfile off a dropbox.  Beyond that, you're on your own.
+
+## Additional Info
+The CDDA developer's wiki (the site you're reading this at) has some more files.  Some of these are old and may be of questionable utility, but they *might* answer a question you have.
+* [Developer's FAQ](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Developer-FAQ)
+* [Container information](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Containers)
+* Guidelines for [armor balance](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Armor-balance), [weapon balance](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Weapons-Balance), and [overall game balance](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Game-Balance)
 
 ## Final Thoughts
 I hope this guide helps.  Please PM mlangsdorf (Mark Langsdorf) on the CDDA Discord, discourse.cataclysmdda.org, or https://www.reddit.com/r/cataclysmdda/ (I'm mlangsdorf just about everywhere) if you have questions or need some help.
