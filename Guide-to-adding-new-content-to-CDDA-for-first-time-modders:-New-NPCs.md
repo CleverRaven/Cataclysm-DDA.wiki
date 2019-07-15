@@ -45,7 +45,8 @@ Relevant bits:
 So 1 in 4 shopkeepers will have Perception 9 and the rest will have Perception 8.  For each skill, each shopkeeper has a 1 in 3 chance of of having a random skill value between 0 and 2 with 50% of them being 1, and 1 in 4 of those skills will actually be between 1 and 3.
 
 #### NPC Equipment
-Each NPC class can have equipment lists associated with it.  These are stored in the [data/json/npcs/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/data/json/npcs/)NC_*.json file corresponding to the NPC's class name (though this structure might change shortly).  Inside each equipment list file are a bunch of item_groups, as described in the item creation guide above.
+Each NPC class can have equipment lists associated with it.  These are stored in the [data/json/npcs/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/data/json/npcs/)NC_*.json file corresponding to the NPC's class name (though this structure might change shortly).  Inside each equipment list file are a bunch of item_groups, as described in the item creation guide above.  
+At NPC creation time, items are worn in the order specified in the item_group, so start from inner layers and work your way out.
 
 ## NPC Templates
 NPC classes aren't super interesting.  NPC templates are more important.  They're the data structures that determine what missions an NPC can provide and what talk_topic the NPC starts talking about.  NPC templates are also what you specify in a location's mapgen to actually spawn an NPC.
