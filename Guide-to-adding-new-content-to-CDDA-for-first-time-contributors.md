@@ -19,7 +19,7 @@ All of these can be added to the game by editing text files, because they're dat
 ## A brief intro to JSON
 CDDA's data files are stored in a text format called JSON.  JSON looks complicated and intimidating when you first start, but it is just text.  You can learn to read it and understand it, and then it isn't mysterious.
 
-True story - the author of these guides has been a professional programmer for more than 20 years. When he first started dealing with JSON a couple of years ago, he thought it was complicated, mysterious, and intimidating.  But he learned a bit about and now he can write JSON and even write guides telling other people about JSON.
+True story - the author of this guide has been a professional programmer for more than 20 years. When he first started dealing with JSON a couple of years ago, he thought it was complicated, mysterious, and intimidating.  But he learned a bit about and now he can write JSON and even write guides telling other people about JSON.
 
 ### Why should you care about JSON?
 JSON defines that game's data.  If you add JSON to the game that matches the game's expectations about what a bit of JSON should look like, you can add new content to the game.
