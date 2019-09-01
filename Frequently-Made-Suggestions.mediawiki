@@ -34,7 +34,7 @@ Broad categories are “This is already implemented”, “Someone is working on
 
 ;Magic powers: mod only
 :Not happening, it simply doesn’t fit the theme of the game.
-:However, we’d be happy to have support for it in the code so that a mod can have psychic powers.
+:However, we’d be happy to have support for it in the code so that a mod can have magic powers.
 
 ;Poop and related bodily functions: NO
 :No, just no, not even in a mod.
