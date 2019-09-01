@@ -7,12 +7,12 @@ NPC classes are defined in [data/json/npcs/classes.json](https://github.com/Clev
 ```
   {
     "type": "npc_class",
-    "id": "NC_JUNK_SHOPKEEP",
-    "name": "Shopkeep",
-    "job_description": "I'm a local shopkeeper.",
+    "id": "NC_FENCE_BARKEEP",
+    "name": "Barkeep",
+    "job_description": "I'm a local bartender.",
     "common": false,
     "bonus_per": { "one_in": 4 },
-    "shopkeeper_item_group": "NC_JUNK_SHOPKEEP_misc",
+    "shopkeeper_item_group": "NC_FENCE_BARKEEP_misc",
     "skills": [
       {
         "skill": "ALL",
