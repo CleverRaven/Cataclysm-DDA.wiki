@@ -7,7 +7,7 @@ If you don't know anything about `git` or `github`, you should read the [brief i
 ### Setting yourself up with github
 Here's a bunch of links that contain more information about how set yourself up to make a change to CDDA:
 
-https://github.com/AMurkin/CDDA-GitHub-Start is an illustrated tutorial on setting up a github account, forking and cloning the repo, and pushing a PR.
+https://github.com/AMurkin/CDDA-GitHub-Start is an illustrated tutorial on setting up a github account, forking and cloning the repo, and pushing changes through the Github Desktop and making a PR. Alternatively, if you are using the console git command, you can checkout the [Guide to set up git locally](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-setup-git-locally).
 
 http://cddawiki.chezzo.com/cdda_wiki/index.php?title=Contributing has the same information in th middle. You can 100% ignore all the stuff about compiling, but it's the same process to share JSON and code changes, so set up a github account.
 
