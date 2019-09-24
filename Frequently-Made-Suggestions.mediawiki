@@ -34,7 +34,7 @@ Broad categories are “This is already implemented”, “Someone is working on
 
 ;Magic powers: mod only
 :Not happening, it simply doesn’t fit the theme of the game.
-:However, we’d be happy to have support for it in the code so that a mod can have magic powers.
+:However, the Magiclysm mod is distributed with the game and is very extensible in JSON to support other systems of magic.
 
 ;Poop and related bodily functions: NO
 :No, just no, not even in a mod.
@@ -59,9 +59,9 @@ Broad categories are “This is already implemented”, “Someone is working on
 :This keeps being suggested, but it’s just not reasonable to recover spilled liquids from the ground and then get any kind of use out of them, since in general they’d be so adulterated by whatever would get mixed in with them that they wouldn’t be fit for any purpose.
 
 ;Dual-wielding weapons: Not practical
-:"dual wielding" as in holding a pistol in each hand and firing both simultaneously is NOT going to be effective (I’m not saying it won’t go in, just that if it does it will be ludicrously ineffective because of pelalties). :The rationale for why this is so have been well-outlined already in the thread (http://smf.cataclysmdda.com/index.php?topic=1313.15 21) and I’m not going to get into it. This will probably be represented in a very high rate of accumulation of recoil if you try to do this, most likely paired with an accuracy penalty.
+:"dual wielding" as in holding a pistol in each hand and firing both simultaneously is NOT going to be effective (I’m not saying it won’t go in, just that if it does it will be ludicrously ineffective because of penalties). :The rationale for why this is so have been [well-outlined already](https://discourse.cataclysmdda.org/t/dual-wield/1268) and I’m not going to get into it. This will probably be represented in a very high rate of accumulation of recoil if you try to do this, most likely paired with an accuracy penalty.
 
-:Likewise, wielding and attacking with two melee weapons isn’t going to have any benefit over wielding a single melee weapon in both hands, either you’re going to be able to attack faster and deal more damage with the same weapon, or you’d be able to use a larger, more damaging weapon at the same speed and much more damage per strike. Attacking with one weapon and defending with another has a completely different set of tradeoffs, and might be overall beneficial, especially if one of the items is very good at defending, like a shield.
+:Likewise, wielding and attacking with two melee weapons isn’t going to have any benefit over wielding a single melee weapon in both hands, either you’re going to be able to attack faster and deal more damage with the same weapon, or you’d be able to use a larger, more damaging weapon at the same speed and much more damage per strike. Attacking with one weapon and defending with another has a completely different set of trade-offs, and might be overall beneficial, especially if one of the items is very good at defending, like a shield.
 
 ;“holding something in your off-hand” is something I want to support.
 :If you’re holding something in your off hand and a gun (even a small pistol) in your primary hand, you’ll have a penalty assessed due to lack of stability. Probably based on the weight/volume of the carried item, so e.g. a small flashlight or a small melee weapon might have a minimal penalty, but another pistol is relatively heavy and might cause you problems.
@@ -74,11 +74,11 @@ Broad categories are “This is already implemented”, “Someone is working on
 :::throw dynamite, draw gun
 :You may notice this sort of thing will “waste” some time by performing unnecessary actions sometimes, for example maybe you want to light and throw several sticks of dynamite in a row, in that case you’ll want to holster the gun first to avoid triggering the item swapping stuff.
 
-:On the other hand, this buffs pisols relative to rifles or shotguns, as it’s much faster to holster/draw a pistol (especially if you have a holster)
+:On the other hand, this buffs pistols relative to rifles or shotguns, as it’s much faster to holster/draw a pistol (especially if you have a holster)
 
 :Even for simple stuff, like opening a door, if you have both hands occupied, it will put up an item, open the door, take out the item again.
 
-:I want to stress that when this happens (which will be a while, it’s pretty invasive and complicated), we will be VERY careful to not cause disruptions to doing things simply, with the extra actions just costing in-game time. If you’re in a hurry though and need to make every second count, it will be better to think ahead about a sequence of actions and try to minimise this sort of overhead.
+:I want to stress that when this happens (which will be a while, it’s pretty invasive and complicated), we will be VERY careful to not cause disruptions to doing things simply, with the extra actions just costing in-game time. If you’re in a hurry though and need to make every second count, it will be better to think ahead about a sequence of actions and try to minimize this sort of overhead.
 
 === Electrical power transmission === 
 This covers several sub-suggestions that do or do not work for various reasons.
@@ -110,7 +110,7 @@ This covers several sub-suggestions that do or do not work for various reasons.
 ;Caterpillar tracks/tank treads: As soon as someone gets around to it.
 :The way treads would work is they’d be very tough and have a very large amount of traction, along with a somewhat incidental property of needing to take up several squares. Also if any section of a track were destroyed, it would render the entire unit non-working, and probably keep your vehicle from moving at all.
 :Things that need to be implemented before treads proper are:
-::Traction system, where there’s a tradeoff between amount of traction and amount of friction, so higher traction means you have more grip, especially on loose surfaces like mud or sand, but you have higher friction, so it reduces your top speed and fuel efficiency.  This is mostly implemented.
+::Traction system, where there’s a trade-off between amount of traction and amount of friction, so higher traction means you have more grip, especially on loose surfaces like mud or sand, but you have higher friction, so it reduces your top speed and fuel efficiency.  This is mostly implemented.
 ::A way to handle installing and destroying multi-tile components in vehicles.  This is partially implemented.
 
 ;Walker legs: mod only, if someone can figure out how to make it work
@@ -147,4 +147,4 @@ These aren’t suggestions, but arguments that comes up in support of suggestion
 :This kind of argument is invalid for several reasons.
 :Just because there’s a contradiction i.e. “cordless drills and gunsmithing tools are equally hard to make, but we can only make cordless drills” doesn’t imply that the correct action is allowing crafting of gunsmithing tools, it’s equally likely that craftable cordless drills were a mistake.
 :This argument generally has a tenuous or non-existent relationship between the items in question. Frequently it’s an assertion that X is “complicated” and Y is either “simple” or “also complicated”, this is not sufficient for craftability of X to imply craftability of Y.
-::Hoisted from a topic where it came up again: https://discourse.cataclysmdda.org/t/i-cant-see-the-difference-between-firearm-and-gunsmith-repair-kits 28
+::Hoisted from a topic where it came up again: https://discourse.cataclysmdda.org/t/i-cant-see-the-difference-between-firearm-and-gunsmith-repair-kits
