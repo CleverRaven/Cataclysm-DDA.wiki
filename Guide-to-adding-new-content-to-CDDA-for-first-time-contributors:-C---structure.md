@@ -1,3 +1,5 @@
+**Warning:** This is an introduction to Cataclysm: Dark Days Ahead's C++ code structure.  If you're not comfortable reading C++ code, this is probably not a page you should read and you should go back to the [Guide to contributing's front page](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-contributors).
+
 The CDDA source code lives in the [`src`](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/src) directory.
 
 I'm going to highlight some of the more important files and fundamental data structures, but again, there is a lot of CDDA code and I haven't ever touched large parts of it, so I might be missing things here.
