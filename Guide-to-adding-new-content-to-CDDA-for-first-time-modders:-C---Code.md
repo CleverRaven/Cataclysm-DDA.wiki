@@ -15,6 +15,6 @@ There is a guide to [compiling](https://github.com/CleverRaven/Cataclysm-DDA/blo
 4.  Make a PR.
 5.  Respond to reviews.
 
-The CDDA codebase is fairly large.  I probably can't answer your question about how any part of it works.  Use `git grep`, find something that looks like it might be suitable, and read out from there.  Header files are usually (but not always) well-documented.
+The CDDA codebase is fairly large.  There is a [rough overview of the code structure](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-contributors:-C++-structure) but the codebase is very large and constantly changing, so the overview is approximate and possibly outdated.  I probably can't answer your question about how any specific part of it works.  Use `git grep`, find something that looks like it might be suitable, and read out from there.  Header files are usually (but not always) well-documented.
 
 C++ contributions usually get more scrutiny that JSON contributions.  Be prepared to make changes to your code or defend your design.  People are still friendly and will try to help, but requiring good code is the only way to maintain a project the size of CDDA.
