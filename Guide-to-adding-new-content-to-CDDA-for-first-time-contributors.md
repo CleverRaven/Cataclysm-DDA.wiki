@@ -65,6 +65,9 @@ Also, although the game stores certain JSON objects in certain files or folders,
 ## Continued in [getting started](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-Getting-Started)
 Read the section on [getting started](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-Getting-Started) to learn how to make a copy of the CDDA code that you can edit.
 
+## [What to do when you're stuck](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-Troubleshooting)
+I wrote this guide to be a overview and introduction to adding content to CDDA.  It's not exhaustive and sometimes it's incomplete or out of date.  Sometimes you're going to want to do something that this guide doesn't cover and you're not going to know what to do.  Here are some [suggestions for what to do when you're stuck](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-Troubleshooting).
+
 ## Vanilla, CleverRaven mod, or external mod
 When you have an idea for new content, you have three options for introducing it to the game:
 1.  You can add it to default content in data/json ,
