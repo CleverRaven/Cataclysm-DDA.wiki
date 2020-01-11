@@ -1,3 +1,5 @@
+> *Warning:* This section is outdated. It does not reflect current content inclusion policy and may not accurately represent how armor is implemented. When real armor performance data is available (eg military standards) for an item it should be used.
+
 Approximating armor value is hard, but a rough algorithm helps with finding outliers - armor pieces too weak to matter or too strong not to be used.
 
 The formulas presented are rather calculator-unfriendly, but simpler versions will be provided to help with balancing new items.
