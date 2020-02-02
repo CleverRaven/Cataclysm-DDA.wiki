@@ -12,6 +12,12 @@ File:
 ## Add better deconstructions to terrain and furniture
 Many older terrains yield very generic stuff when deconstructed.  Some things could be improved just by adding existing items to the deconstruction (the broken generator could yield a faulty engine for example).  Other things could be improved by adding new items that can then be used in more realistic crafting - for example, the refrigerator was changed to yield parts that can be used to make minifridges and minifreezers.
 
+## Migrate terrain items to furniture
+Many old terrain items should really be furniture. Anything where the underlying terrain is important and shouldn't be generic, really: some egregious examples at the time of this writing include fences, consoles, and a bunch of machinery things. This requires obsoleting a terrain object and editing a bunch of map palettes, which is mostly a git grep or notepad++ 'find in files' function, but still takes some finesse.
+
+## Add common household clutter items
+While they seem boring, these kind of items can have unexpected uses, or can be a source of valuable scrap.  When adding them you don't have to cover all possible uses, just put it in and let other contributors be the ones to add the recipe for a toothbrush shiv.  Or not, maybe add them in and add the niche uses yourself.  Either is cool.  Look at the SUS item groups for places for them to spawn.
+
 ## Add snippet descriptions to items that have multiple types
 Collectors books, as seen in [book/misc.json](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/data/json/items/book/misc.json), are an example of an item with multiple descriptions. Most books in that file should have similar multiple descriptions, and the same effect could be used to add interesting flavour to nearly any item in the game. 
 
