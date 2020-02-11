@@ -91,7 +91,6 @@ Engines look (more or less, the in game engines use a lot of copy-from to simpli
     "durability": 200,
     "fuel_type": "coal_lump",
     "fuel_options": [ "coal_lump", "charcoal" ],
-    "cold_affects_start": true,
     "backfire_threshold": 0.25,
     "backfire_freq": 20,
     "noise_factor": 15,
