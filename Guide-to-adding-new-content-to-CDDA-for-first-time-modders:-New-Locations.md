@@ -1,5 +1,5 @@
 ## Adding a new map locations
-Map locations can be added to the game in JSON.  The process is reasonably well documented in [doc/MAPGEN.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/MAPGEN.md) and there is a [mapgen tutorial](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON%20Mapping%20Guides/Guide%20for%20beginning%20mapgen.md).
+Map locations can be added to the game in JSON.  The process is reasonably well documented in [doc/MAPGEN.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/MAPGEN.md) and there is a [mapgen tutorial](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON%20Mapping%20Guides/Guide%20for%20beginning%20mapgen.md) that goes into more detail than this page.
 
 A map location is defined across multiple files.
 * The basic map, including monsters, NPCs, vehicles, traps, and items, is defined in a file in [data/json/mapgen/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/mapgen/).  The fire station is at [data/json/mapgen/fire_station.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/fire_station.json), for instance, and it's a good reference because it's a moderately complicated, single tile design that only has one variant so you can look at the JSON and compare it to the game and make sense of it.
