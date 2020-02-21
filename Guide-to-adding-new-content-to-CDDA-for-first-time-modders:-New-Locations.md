@@ -7,7 +7,7 @@ A map location is defined across multiple files.
 * One or more maps can be collected into an overmap special, defined in [data/json/overmap/specials.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/overmap/specials.json).  The JSON objects in this file control how a map spawns, where it is relation to a city, etc.
 * [data/json/overmap_connections.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/overmap_connections.json) and [data/json/overmap_terrain.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/overmap_terrain.json) also deal with mapgen, but they are poorly documented so you may have to figure this out on your own.
 
-The main document for mapgen is [doc/MAPGEN.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/MAPGEN.md).  It's a little confusing at places, but you can basically ignore the sections on LUA and focus on the JSON sections.
+The main document for mapgen is [doc/MAPGEN.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/MAPGEN.md).  It's a little confusing at places, but you between this guide and the beginner guide to mapgen you should be able to figure it out.
 
 #### More on [data/json/overmap/specials.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/overmap/specials.json)
 
