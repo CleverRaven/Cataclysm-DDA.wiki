@@ -1,5 +1,6 @@
 #A Technical and Conceptual Development Guide for the CDDA Martial Arts System
-__written by Hymore246, not mlangsdorf__
+
+___written by Hymore246, not mlangsdorf___
 
 ##Intro
 
