@@ -1,15 +1,15 @@
-#A Technical and Conceptual Development Guide for the CDDA Martial Arts System
+# A Technical and Conceptual Development Guide for the CDDA Martial Arts System
 
-___written by Hymore246, not mlangsdorf___
+_written by Hymore246, not mlangsdorf_
 
-##Intro
+## Intro
 
 During the time between the release of Cataclysm: Dark Days Ahead (CDDA) 0.D and 0.E, I did a complete rebalance of the martial arts system which included updates to every martial style, fixing numerous bugs, adding new technique, new buff properties, and lots of quality of life improvements. I learned a lot about the martial arts system in the months I spent working on the rebalance and I decided to write a guide to help others that want to contribute to the martial arts system.
 
 This guide is accurate as of the stable version of CDDA 0.E. A lot the information here should be useful regardless of future changes but some stuff may not apply depending on what changes happen from 0.E onward.
 
-##Technical Development
-###Two styles of developing for CDDA: JSON and C++
+## Technical Development
+### Two styles of developing for CDDA: JSON and C++
 Just like all development in CDDA, JSON and C++ are the two ways to develop in the martial arts system.
 
 Some of the things JSON lets you do:
