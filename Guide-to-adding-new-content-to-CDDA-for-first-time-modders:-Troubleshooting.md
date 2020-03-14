@@ -13,10 +13,10 @@ I wrote the guide to be an overview and introduction.  It doesn't cover every ty
 
 ## Frequent JSON problems
 Here's some frequently occurring JSON issues to watch out for.  A text editor with JSON syntax highlighting such as notepad++ can help a lot here, as a lot of these are very subtle.
-* missing `}`, `]`, or `"`" : every object is enclosed by `{ }`, every list by `[ ]`, and every string by `" "`.  Always make sure that if you start with a `{` you end with a `}`, if you start with a `[`, you end with a `]`, and if you start a `"` you end with a `"`.
+* missing `}`, `]`, or `"` : every object is enclosed by `{ }`, every list by `[ ]`, and every string by `" "`.  Always make sure that if you start with a `{` you end with a `}`, if you start with a `[`, you end with a `]`, and if you start a `"` you end with a `"`.
 * * This can be especially difficult when you have a list inside a list, or a list inside a list inside a list, so look closely to make sure you have `[ [ [ "catfood", 1 ], [ "can", 1 ] ] ]` and not `[ [ [ "catfood", 1 ], [ "can", 1 ] ]` or `[ [ [ "catfood", 1, [ "can", 1 ] ] ]`.
 * * special characters like `{ }` or `[ ]` are ignored inside of strings, so forgetting to end a string with a `"` will make all the JSON after that become invalid in very weird ways.  `{ "id": "new_thing", "type": "talk_topic" }` is very different from `{ "id": "new_thing, "type": "talk_topic" }` and only the first version is correct.
-* * strings end at the next `"`, so you can't use `"` inside a string. `{ "description": "When I say "jump", you say "how high!" }` will cause all kinds of problems, so do `{ "description": "When I say 'jump', you say 'how high!' }` instead.
+* * strings end at the next `"`, so you can't use `"` inside a string. `{ "description": "When I say "jump", you say "how high!" }` will cause all kinds of problems, so do `{ "description": "When I say 'jump', you say 'how high!'" }` instead.
 * missing `:` : inside an object, every key-value pair needs to be a key and a value separated by `:`.  You want `{ "id": "new_thing" }` and not `{ "id" "new_thing" }`
 * missing `,` : inside an object or a list, every element needs to be separated by `,`.  You want `{ "id": "new_thing", "type": "talk_topic" }` and not `{ "id": "new_thing" "type": "talk_topic" }`
 
