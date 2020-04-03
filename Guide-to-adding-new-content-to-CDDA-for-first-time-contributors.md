@@ -27,7 +27,7 @@ True story - the author of this guide has been a professional programmer for mor
 ### Why should you care about JSON?
 JSON defines that game's data.  If you add JSON to the game that matches the game's expectations about what a bit of JSON should look like, you can add new content to the game.
 
-You can edit JSON with a text editor, like notepad++ on Windows.  Notepad++ has a syntax highlighting mode that understands JSON, so it will help highlight possible mistakes.  On Linux, you can use any text editor that you prefer and most of them have JSON syntax modes.
+You can edit JSON with a text editor, like [notepad++](https://notepad-plus-plus.org/downloads/) on Windows.  Notepad++ has a syntax highlighting mode that understands JSON, so it will help highlight possible mistakes.  On Linux, you can use any text editor that you prefer and most of them have JSON syntax modes.
 
 ### JSON Overview
 CDDA's data files are stored in data/json inside the game's folder.  Each JSON file has content that looks something like this:
