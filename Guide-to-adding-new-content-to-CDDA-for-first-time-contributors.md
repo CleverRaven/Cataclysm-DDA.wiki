@@ -80,7 +80,7 @@ This guides assumes that you are going to add default content, because that's wh
 ### Why not a mod?
 A lot of stuff gets added to the game via mods.  Adding content through mods makes a lot of sense when dealing with a commercial, closed source, game.  But CDDA is open source, and welcomes contribution.  Content that's in a mod gets updated haphazardly at best, and sometimes mods get broken when the mainline game changes underneath them.  Default content is much more likely to get updated when the game changes.
 
-You should add new content to a mod if, and only if, your new content wouldn't be the kind of thing that most players would want to see.  If you want to add a new mission chain where the Old Guard rep sends you out to assassinate rival faction leaders (_please add a mission chain like this!_), that should be in mainline.  If you want to add a total overhaul of the game around an alien invasion called Cataclysm: Enemy Unknown (_please add a total overhaul of the game like this!_), that content should be in a mod.
+You should add new content to a mod if, and only if, your new content wouldn't be the kind of thing that most players would want to see.  If you want to add a new mission chain where the Old Guard rep sends you out to assassinate rival faction leaders (_please add a mission chain like this!_), that should be in mainline.  If you want to add a total overhaul of the game around an alien invasion called Cataclysm: Dark Skies Above (_please add a total overhaul of the game like this!_), that content should be in a mod.
 
 In general, there's very few good reasons to add content via a mod and lots of reasons not to.
 
@@ -155,7 +155,7 @@ Mods are very similar to default content, and the process of submitting them is 
 ### Mod Maintainers
 Mod maintainers are contributors who make an effort to maintain a mod.  That means that they commit to making an effort to keep the mod up to date and fix any bugs introduced by changes in other parts of the game.  For mods that are under active development, the maintainer is also usually the lead contributor.
 
-Mod maintainers are usually not *members* of the CleverRaven team, and usually do not have merge permissions.  Acknowledged mod maintainers usually get a great deal of leeway in their decisions regarding the content of their mods, and as long as their content changes do not cause the game to fail to compile or run, those content changes are accepted for the mod, even if similar content would be rejected for the vanilla game.
+Mod maintainers are usually not _members_ of the CleverRaven team, and usually do not have merge permissions.  Acknowledged mod maintainers usually get a great deal of leeway in their decisions regarding the content of their mods, and as long as their content changes do not cause the game to fail to compile or run, those content changes are accepted for the mod, even if similar content would be rejected for the vanilla game.
 
 ## Additional Info
 The CDDA developer's wiki (the site you're reading this at) has some more files.  Some of these are old and may be of questionable utility, but they *might* answer a question you have.
