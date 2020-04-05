@@ -152,6 +152,11 @@ Mods are very similar to default content, and the process of submitting them is 
 2.  You can organize your mod's JSON however you like.
 3.  3rd party mods are by definition outside of CleverRaven.  I'd recommend using GitHub or GitLab for hosting, because grabbing a mod from one of those circumstances is less scary than downloading some random zipfile off a dropbox.  Beyond that, you're on your own.
 
+### Mod Maintainers
+Mod maintainers are contributors who make an effort to maintain a mod.  That means that they commit to making an effort to keep the mod up to date and fix any bugs introduced by changes in other parts of the game.  For mods that are under active development, the maintainer is also usually the lead contributor.
+
+Mod maintainers are usually not *members* of the CleverRaven team, and usually do not have merge permissions.  Acknowledged mod maintainers usually get a great deal of leeway in their decisions regarding the content of their mods, and as long as their content changes do not cause the game to fail to compile or run, those content changes are accepted for the mod, even if similar content would be rejected for the vanilla game.
+
 ## Additional Info
 The CDDA developer's wiki (the site you're reading this at) has some more files.  Some of these are old and may be of questionable utility, but they *might* answer a question you have.
 * [Developer's FAQ](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Developer-FAQ)
