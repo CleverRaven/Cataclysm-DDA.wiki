@@ -103,14 +103,14 @@ If you do `git branch --all` you should now see this:
 So now you are well set up. Your fork is clean and you have a master locally that you can keep up to date with the games main repo:
 
  - `git checkout master` (Makes sure you are "in" the local master, for example after having worked on a feature)
- - `git pull origin master` (Downloads changes in the main repo and merges it into your local master).
+ - `git pull upstream master` (Downloads changes in the main repo and merges it into your local master).
 
 ## How to make a Pull Request
 
 So you have seen an [issue with the "Good First Issue" tag](https://github.com/CleverRaven/Cataclysm-DDA/issues?q=is%3Aopen+is%3Aissue+label%3A%22Good+First+Issue%22) and now you want to make a go at it. Here is what you do:
 
  - `git checkout master` (Makes sure you are "in" the local master, for example after having worked on a feature)
- - `git pull origin master` (Downloads changes in the main repo and merges it into your local master).
+ - `git pull upstream master` (Downloads changes in the main repo and merges it into your local master).
  - `git checkout -b <branch-name>` (with `<branch-name>` being replaced with something describing your change, short and with letters and `-`, for example `git checkout -b feature-flight`)
  - Edit files and have fun.
  - Compile and test. Look at [how to compile](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/COMPILING.md) for help on that.
@@ -132,7 +132,7 @@ After your PR is accepted, you can delete this branch and get ready for more. If
  - `git checkout master`
  - `git branch -d <branch-name>`
  - `git push origin -d <branc-name>`
- - `git pull origin master`
+ - `git pull upstream master`
 
 Now you are ready to start from the step above where you create your next feature branch.
 
