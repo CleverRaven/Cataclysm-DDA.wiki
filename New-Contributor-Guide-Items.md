@@ -49,7 +49,7 @@ Item_groups mostly live in [data/json/itemgroups/](https://github.com/CleverRave
 Some locations have their own item groups that are defined in the location's definition in [data/json/mapgen/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/mapgen/), so you may need to add stuff there, too.
 
 #### Don't forget the recipes
-If an item should be craftable, you should also add a recipe for it.  See the [section on adding recipes](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Recipes).
+If an item should be craftable, you should also add a recipe for it.  See the [section on adding recipes](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide---Recipes).
 
 ### Sample process: Adding a new gun
 1.  Add the new gun to the gun's caliber JSON file in [data/json/items/gun/]https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/items/gun/)
