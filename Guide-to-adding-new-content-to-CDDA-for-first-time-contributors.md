@@ -3,7 +3,7 @@ This guide is meant to provide a quick, accessible overview of how to add specif
 If you're the kind of person who prefers videos to text, contributor TheMurderUnicorn has a [short series of videos on contributing](https://youtu.be/ONemWvBQE7c).
 
 # Hey, what if CDDA had a
-* new way to craft an item (a [recipe!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Recipes))
+* new way to craft an item (a [recipe!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide---Recipes))
 * new [item!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Items)
 * new [location!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Locations)
 * better [NPC dialogue!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Dialogue)
