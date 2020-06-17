@@ -46,7 +46,7 @@ Some key bits:
 * * "armor" - on the vehicle's outer frame, protecting other components
 
 ### Spawning vehicle parts
-vehicle_parts only exist while they're on a vehicle.  If you want to a add a vehicle_part to the game and have it spawn, you need to either add it to a [vehicle that spawns](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Vehicles), or [add the vehicle_part's `"item"`](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Items) to an item_group.
+vehicle_parts only exist while they're on a vehicle.  If you want to a add a vehicle_part to the game and have it spawn, you need to either add it to a [vehicle that spawns](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Vehicles), or [add the vehicle_part's `"item"`](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Items) to an item_group.
 
 ### Engines and fuel
 You can add entirely new engines that consume arbitrary solid or liquid fuels.  If you want to add a super-engine that consumes water, you can do that.
