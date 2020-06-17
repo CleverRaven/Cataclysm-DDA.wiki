@@ -1,17 +1,12 @@
 # Local Git setup
 
-This guide is intended for beginner and intermediate git users on how to set up git locally to make submitting or testing
-pull requests easily with less clutter and minimizing issues (like having an outdated local copy). It may also have a tip
-or two for advanced suers.
+This guide is intended for beginner and intermediate git users on how to set up git locally to make submitting or testing pull requests easily with less clutter and minimizing issues (like having an outdated local copy). It may also have a tip or two for advanced suers.
 
 ## Installing the requirments
 
-Git is a terminal tool. Yes UI tools exist, but they can be traps because even using them, it will be important to understand
-what git is doing under the hood. This guide will only talk about how to use a cli git. It will give you all the commands you
-need, so no need to be afraid.
+Git is a terminal tool. Yes UI tools exist, but they can be traps because even using them, it will be important to understand what git is doing under the hood. This guide will only talk about how to use a cli git. It will give you all the commands you need, so no need to be afraid.
 
-Depending on your OS, install or ensure you have already git: `git --version` in your terminal. OSX or linux will most likely
-already have it, but for windows users I suggest grabbing a "Git Bash" rather than using the default Command Prompt.
+Depending on your OS, install or ensure you have already git: `git --version` in your terminal. OSX or linux will most likely already have it, but for windows users I suggest grabbing a "Git Bash" rather than using the default Command Prompt.
 
 ## Github.com
 
@@ -19,9 +14,7 @@ You will need a Github account. Use [Github tutorial](https://help.github.com/en
 
 ### Prep your fork
 
-You do not want a `master` branch in your fork (i.e. your personal copy). You will never commit to it, it is not useful and
-keeping it constantly up to date is a chore. So lets look at how to get rid of it. Github requires there to be a default
-branch, but we have no need of it, so lets create a placeholder branch to be your default. 
+You do not want a `master` branch in your fork (i.e. your personal copy). You will never commit to it, it is not useful and keeping it constantly up to date is a chore. So lets look at how to get rid of it. Github requires there to be a default branch, but we have no need of it, so lets create a placeholder branch to be your default. 
 
 1. Go to cata repo and click "fork".
 2. Click the `Branch: master \/` button and write `placeholder` in the textbox.
@@ -39,15 +32,13 @@ folder where you want the code to be and type either:
  - `git clone <git address> .` (if you are in your cataclysm folder)
  - `git clone <git address> cdda` (if you havent made a dedicated folder yet for where to have the game files, it will make the `cdda` folder)
 
-You know have the code from your fork locally. It is time to do some cleanup of more things that you wont need. First lets get
-ridd of your `master` completely (to avoid any confusion):
+You know have the code from your fork locally. It is time to do some cleanup of more things that you won't need. First lets get rid of your `master` completely (to avoid any confusion):
 
  - `git push origin :master` (deletes the master branch from your Github fork).
 
 ### [Optional] More cleanup tags
 
-This step is optional, but recommended and something I do because it makes things even more clean and clear. Let's remove all the tags
-and branches that exist in the original game repo.
+This step is optional, but recommended and something I do because it makes things even more clean and clear. Let's remove all the tags and branches that exist in the original game repo.
 
  - `git push origin --delete $(git tag -l)` (Removes all tags from your Github fork)
  - `git tag -l | xargs git tag -d` (Removes all tags locally)
@@ -58,9 +49,7 @@ If there is a problem with these scripts that does all in one go, the commands t
 
 ### [Optional] More cleanup branches
 
-If you do `git branch --all` now, you should see that you have one local branch called `placeholder` and that your remote have a lot of
-branches for previous releases and current features that Kevin is working on. These aren't useful for you, so it may be nice to remove them.
-You want to end up with something like this:
+If you do `git branch --all` now, you should see that you have one local branch called `placeholder` and that your remote have a lot of branches for previous releases and current features that Kevin is working on. These aren't useful for you, so it may be nice to remove them.  You want to end up with something like this:
 
 ```
 * placeholder
@@ -80,8 +69,7 @@ If this command throws and error or doesnt produce the result above when you rep
 
 ## Add the "UPSTREAM"
 
-So the word "origin" you see all over these commands refers to your copy (the fork). This is where you will upload (push) changes. But to get changes
-down from the original game repository (which we will call "upstream"), you need to add a second source (called "remote").
+So the word "origin" you see all over these commands refers to your copy (the fork). This is where you will upload (push) changes. But to get changes down from the original game repository (which we will call "upstream"), you need to add a second source (called "remote").
 
 To do this, call this command:
 
@@ -115,23 +103,18 @@ So you have seen an [issue with the "Good First Issue" tag](https://github.com/C
  - Edit files and have fun.
  - Compile and test. Look at [how to compile](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/COMPILING.md) for help on that.
  - `git add -p` (asks you for each change it discovers in your local files if it should be included)
- - `git commit -m "<a description of this changeset>"` (Makse the commit message describing the issue)
- - `git push origin <branch-name>` (Pushes your commits to Github, to your fork. replace `<branch-name>` ofc.)
+ - `git commit -m "<a description of this changeset>"` (Make the commit message describe the issue)
+ - `git push origin <branch-name>` (Pushes your commits to Github, to your fork. replace `<branch-name>` of course.)
 
-Now you can go to [https://github.com/CleverRaven/Cataclysm-DDA](https://github.com/CleverRaven/Cataclysm-DDA) and it 
-should detect your new branch in a yellow notice there and ask you if you want to create a PR. There is also a a "new pull
-request" button on your github fork page.
+Now you can go to [https://github.com/CleverRaven/Cataclysm-DDA](https://github.com/CleverRaven/Cataclysm-DDA) and it should detect your new branch in a yellow notice there and ask you if you want to create a PR. There is also a a "new pullrequest" button on your github fork page.
 
-You will probably get some feedback on your Pull request. The first thing to remember is that this is not critisism, this is 
-people helping you out, making sure that your PR will work well and be of good quality. They are your ad hoc team! Sometimes
-you can accept changes they suggest directly in the web interface, but other times you want to go back to your local files.
-This is no problem, you can make more edits and more commits and push again (last 3 steps above). Until your PR is accepted.
+You will probably get some feedback on your pull request. The first thing to remember is that this is not mindless critisism, this is people helping you out, making sure that your PR will work well and is high quality. They are your ad hoc team! Sometimes you can accept changes they suggest directly in the web interface, but other times you want to go back to your local files. This is no problem, you can make more edits and more commits and push again (last 3 steps above) until your PR is accepted.
 
 After your PR is accepted, you can delete this branch and get ready for more. If you delete the branch using the button on the PR, skip the 3rd step.
 
  - `git checkout master`
  - `git branch -d <branch-name>`
- - `git push origin -d <branc-name>`
+ - `git push origin -d <branch-name>`
  - `git pull upstream master`
 
 Now you are ready to start from the step above where you create your next feature branch.
@@ -142,19 +125,3 @@ Now you are ready to start from the step above where you create your next featur
  - [List of easy jobs](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Want-to-help-with-development%3F-List-of-easy-jobs).
  - [Code Style Guide](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/CODE_STYLE.md)
  - [Manual of style](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/MANUAL_OF_STYLE.md)
-
-### And specifics on adding:
-
-* a new [recipe!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Recipes)
-* a new [item!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Items)
-* a new [location!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Locations)
-* better [NPC dialogue!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Dialogue)
-* a new [NPC](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-NPCs)
-* a new [quest!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Missions)
-* a new [monster!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Monsters)
-* a new [morale effect!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Effects)
-* a new [vehicle part!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Vehicle-Parts)
-* a new [vehicle!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Vehicles)
-* a new [starting profession!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Professions)
-* a new [anything else!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Editing-Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-Miscellaneous)
-
