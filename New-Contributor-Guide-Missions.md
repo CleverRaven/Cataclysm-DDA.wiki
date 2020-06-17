@@ -1,6 +1,6 @@
 ## Adding more NPC dialogue part 3: New Missions
 
-[NPCs](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-NPCs can give the player missions.  Mission structure is fairly complicated and some parts of it aren't in JSON yet, but you can add simple fetch quests and monster kill quests in JSON.
+[NPCs](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-NPCs) can give the player missions.  Mission structure is fairly complicated and some parts of it aren't in JSON yet, but you can add simple fetch quests and monster kill quests in JSON.
 
 Mission data is stored in [data/json/npcs/missiondef.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/npcs/missiondef.json).  There's a lot of documentation at [doc/MISSION_JSON.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/MISSIONS_JSON.md) but I'm going to expand on it.  Each mission looks like this:
 ```
