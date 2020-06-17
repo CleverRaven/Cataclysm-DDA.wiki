@@ -4,18 +4,18 @@ If you're the kind of person who prefers videos to text, contributor TheMurderUn
 
 # Hey, what if CDDA had a
 * new way to craft an item (a [recipe!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide---Recipes))
-* new [item!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Items)
-* new [location!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Locations)
-* better [NPC dialogue!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Dialogue)
-* new [NPC](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-NPCs)
-* new [mission or quest!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Missions)
-* new [monster!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Monsters)
-* new [morale effect!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Effects)
-* new [vehicle part!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Vehicle-Parts)
-* new [vehicle!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Vehicles)
-* new [starting profession!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Professions)
-* new [martial art!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-Martial-Arts)
-* new [anything else!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-Miscellaneous)
+* new [item!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Items)
+* new [location!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Locations)
+* better [NPC dialogue!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Dialogue)
+* new [NPC](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-NPCs)
+* new [mission or quest!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Missions)
+* new [monster!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Monsters)
+* new [morale effect!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Effects)
+* new [vehicle part!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Vehicle-Parts)
+* new [vehicle!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Vehicles)
+* new [starting profession!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Professions)
+* new [martial art!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Martial-Arts)
+* new [anything else!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Miscellaneous)
 
 All of these can be added to the game by editing text files, because they're data files and most of CDDA's data is stored in a text file format called JSON.
 
