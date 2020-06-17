@@ -89,7 +89,7 @@ Relevant bits:
 ## How to add a completely new NPC
 1.  Optionally, create an NPC class in data/json/npcs/classes.json, and create the item groups for the class' gear in data/json/npcs/NC_CLASSNAME.json
 2.  Optionally, create the NPC template in data/json/npcs/npcs.json.  Assign it the new class or an existing class.  If you want the NPC to talk to the player and not run off, give it `"attitude": 0` and `"mission": 7`.
-3.  Optionally, create a [sequence of talk_topics for the NPC's dialogue](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Dialogue), and assign the first talk topic to the NPC template's chat.
+3.  Optionally, create a [sequence of talk_topics for the NPC's dialogue](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Dialogue), and assign the first talk topic to the NPC template's chat.
 4.  Optionally, create a [mission quest chain](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Missions), and assign the first mission to the NPC template's mission_offered.
 5.  Really optionally, add a new faction to data/json/npcs/factions.npc and assign the new faction to the NPC template's faction.
 5.  Put the NPC on some overmap terrain definition using `"place_npcs"` and specifying the template in the `"class"` entry.
