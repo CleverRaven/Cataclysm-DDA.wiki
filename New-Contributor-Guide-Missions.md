@@ -1,6 +1,6 @@
 ## Adding more NPC dialogue part 3: New Missions
 
-[NPCs](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-NPCs) can give the player missions.  Mission structure is fairly complicated and some parts of it aren't in JSON yet, but you can add simple fetch quests and monster kill quests in JSON.
+[NPCs](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-NPCs can give the player missions.  Mission structure is fairly complicated and some parts of it aren't in JSON yet, but you can add simple fetch quests and monster kill quests in JSON.
 
 Mission data is stored in [data/json/npcs/missiondef.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/npcs/missiondef.json).  There's a lot of documentation at [doc/MISSION_JSON.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/MISSIONS_JSON.md) but I'm going to expand on it.  Each mission looks like this:
 ```
@@ -72,7 +72,7 @@ Relevant bits:
 * * `"advice"` is what the NPC will say if the player asks for advice on the quest
 * * the other values have fairly self-explanatory names
 
-Any NPC that has a mission should have a the mission's `id` in the `"missions_offered"` field of their [NPC template](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-NPCs).  In addition, either the template's [`"chat"` talk_topic](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-Dialogue) should be added to the first talk_topic in [(https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/npcs/TALK_COMMON_MISSION.json](data/json/npcs/TALK_COMMON_MISSION.json)), or have the NPC should have a responses entry like this somewhere in their dialogue:
+Any NPC that has a mission should have a the mission's `id` in the `"missions_offered"` field of their [NPC template](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-modders:-New-NPCs).  In addition, either the template's [`"chat"` talk_topic](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Dialogue) should be added to the first talk_topic in [(https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/npcs/TALK_COMMON_MISSION.json](data/json/npcs/TALK_COMMON_MISSION.json)), or have the NPC should have a responses entry like this somewhere in their dialogue:
 ```
       { "text": "Can I do anything for you?", "topic": "TALK_MISSION_LIST" },
 ```
