@@ -18,3 +18,5 @@ The main document for mapgen is [doc/MAPGEN.md](https://github.com/CleverRaven/C
 * `"flags"` are special tags that have particular effects. For example, the flag "SIDEWALK" will attempt to attach your location to a sidewalk. So if you’re making a house or readily accessible building, you want that flag.
 * **_Important Note!_** There is an `"occurrences"` field in each object in specials.json, which is a list of two numbers like this `[ 0, 4 ]`.  The first number is the minimum number of times your special will appear on an overmap, _and the correct value for that number is always **0**_.  Not 1, not 2, not 4, it should be **0**.  Yes, your overmap special is extra special and you want to see it on every map, but nevertheless, the minimum number of occurrences is **0**.
 * The second number is the maximum number of occurrences, which can be any number greater than 0.
+
+[Computers](New-Contributor-Guide-Computers) have a special and complicated syntax.
