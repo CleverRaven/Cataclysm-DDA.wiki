@@ -41,3 +41,7 @@ There are numerous chemicals and chemical synthesis tools in game that need craz
 Items in CDDA can have two prices: `"price"` is their catalog price before the collapse, used by vending machines and other automated sellers, and `"price_postapoc"`, which is an estimate of their value after the Cataclysm.  A lot of items only have `"price"`, in which case their `"price_postapoc"` defaults to the `"price"`.  This leads to oddities like NPCs selling antiobiotics for $3/pill instead of $300+.
 
 It would be helpful if someone when through [data/json/items](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/data/json/items/) and adding `"price_postapoc"` to everything.
+
+## Confirm / Unconfirm old bugs
+
+Anyone who can run the game can do this - there are numerous issues on the issue tracker, and some of them have gotten old.  It is quite possible that the bug has been fixed without linking the issue due to various reasons, such as the fix not actually being aimed as a fix, or the report being unknown or not well documented enough.  If the issue does not have very detailed reproduction steps, it is even helpful to post a comment with better ones and even a save, if the bug still persists, or simply saying you cannot confirm the bug with the information given. This will help the other maintainers of the repo when browsing through issues to easily close them without further input.
