@@ -2,7 +2,7 @@
 Before you can create a mod or change, you need to set up a github account and make a copy of the CDDA code.
 
 ### A brief introduction to `git` and `github`
-If you don't know anything about `git` or `github`, you should read the [brief introduction to git and github](https://github.com/CleverRaven/Cataclysm-DDA/wik/New-Contributors-Guide-Git-Overview).  If you know how `git` works, move on to the next section.
+If you don't know anything about `git` or `github`, you should read the [brief introduction to git and github](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributors-Guide-Git-Overview).  If you know how `git` works, move on to the next section.
 
 ### Setting yourself up with github
 Here's a bunch of links that contain more information about how set yourself up to make a change to CDDA:
