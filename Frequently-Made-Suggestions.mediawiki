@@ -10,22 +10,22 @@ Broad categories are “This is already implemented”, “Someone is working on
 
 :A good '''reason''' to make a change has more impact than any number of votes. A lot of the issues in this thread are good examples of this
 
-:The project is run by me (“owns” the project, final say on features), a small group of core developers who review and merge changes, and a much larger group of contributors who make pull requests on GitHub. There are also translators who are effectively independent and a handful of people other me with moderation rights on the forums. Mod authors who host their own mods are also independent.
+:The project is run by Kevin Granade (“owns” the project, final say on features), a small group of core developers who review and merge changes, and a much larger group of contributors who make pull requests on GitHub. There are also translators who are effectively independent and a handful of people with moderation rights on the forums and Discord. Mod authors who host their own mods are also independent.
 
 :While we (the core contributors) ask for feedback and discuss issues on the forums pretty regularly, we aren’t asking for a vote or community consensus, just feedback and discussion.
 
-:Places where votes and popular support are important are which parts of the game are in most need of bugfixes or new features, sometimes a dev (myself included) finds themselves between projects and is just looking for something to improve, that’s when making it clear what needs improvement the most can make things happen.
+:Places where votes and popular support are important are which parts of the game are in most need of bugfixes or new features, sometimes a dev (Kevin included) finds themselves between projects and is just looking for something to improve, that’s when making it clear what needs improvement the most can make things happen.
 
 ;Steam Greenlight, other app stores: not opposed, but we aren’t doing it or endorsing it either.
-:Many of the core developers, myself included, are actively hostile to Steam, mostly due to their encouragement of DRM.
-:Even with that aside, it’s just a ton of work for not that much benefit from the project’s point of view. If someone wants to integrate with some packaging system, even whatever Steam uses, they can feel free to PR it, but I’m not aware of any devs being interested in anything except packaging the game for linux repositories.
+:Many of the core developers, Kevin included, are actively hostile to Steam, mostly due to their encouragement of DRM.
+:Even with that aside, it’s just a ton of work for not that much benefit from the project’s point of view. If someone wants to integrate with some packaging system, even whatever Steam uses, they can feel free to PR it, but we're not aware of any devs being interested in anything except packaging the game for linux repositories.
 
 ==Game Features ==
 === Rogue Like ===
 ;‘Fixing’ savescumming (in either direction): no.
 :People periodically point out places where savescumming breaks some part of the game, and likewise people point out “savescumming features” they want in the game. The answer to both is no.
 :If you encounter a bug while savescumming, you need to reproduce it without the savescumming.
-:Savescumming is not a normal part of the game, and I have no intention of ever adding features that facilitate it, like auto-backup of saves, tracking multiple saves, or the like.
+:Savescumming is not a normal part of the game, and there is no intention of ever adding features that facilitate it, like auto-backup of saves, tracking multiple saves, or the like.
 
 === Player abilities ===
 ;Psychic powers: mod only
@@ -48,22 +48,22 @@ Broad categories are “This is already implemented”, “Someone is working on
 :The absolute closest thing to an automatic weapon I’ve been able to come up with that would be reasonable to craft is an old-school Gatling gun, and a motor for same to up the rounds per minute.
 :At some point in the future we might build up tooling to the point where automatic weapons manufacture becomes feasible, at that point we can revisit this.
 :For further discussion on the subject, see https://github.com/CleverRaven/Cataclysm-DDA/issues/10787
-::Addendum, I ran across wat is called the Luty-pattern SMG, which should be craftable in dda: https://github.com/CleverRaven/Cataclysm-DDA/issues/22688
+::Addendum, the Luty-pattern SMG, which should be craftable in dda: https://github.com/CleverRaven/Cataclysm-DDA/issues/22688
 
 ;“Enhancing” or “modding” melee weapons: ok for a mod
-:People frequently suggest that we add a system where melee weapons can have mods attached to them like guns can. There are two problems with this. First I’ve never seen a sensical suggestion of what these mods would be outside of fantasy type things. Second, the mod system for guns is TERRIBLE and I don’t want to just duplicate it, someone would have to come up with something much better before it would get added.
+:People frequently suggest that we add a system where melee weapons can have mods attached to them like guns can. There are two problems with this. First no one has seen a sensical suggestion of what these mods would be outside of fantasy type things. Second, the mod system for guns is TERRIBLE and shouldn't be duplicated. Someone would have to come up with something much better before it would get added.
 :The damage melee weapons cause is a complex combination of dynamic leverage as they are swung, weight distribution, and the interaction of the striking surface(s) with the target, and that doesn’t even get into the complexities of maneuvering past a targets defenses without opening your own guard.
-:I’m strongly against “moddable melee weapons”, because I don’t believe you can come up with a simple system for determining the resulting parameters of said weapons that makes sense enough to be worthwhile, and a system complex enough to do so would be more trouble to maintain than simply enumerating the weapons you can make.
 
 ;Recover liquids from the ground: No interest/wouldn’t work well
 :This keeps being suggested, but it’s just not reasonable to recover spilled liquids from the ground and then get any kind of use out of them, since in general they’d be so adulterated by whatever would get mixed in with them that they wouldn’t be fit for any purpose.
+:Recovering specific liquids with specific properties might be acceptable, if there is some ultra-valuable liquid that gets spilled and had some special method of recovery and filtering.
 
 ;Dual-wielding weapons: Not practical
-:"dual wielding" as in holding a pistol in each hand and firing both simultaneously is NOT going to be effective (I’m not saying it won’t go in, just that if it does it will be ludicrously ineffective because of penalties). :The rationale for why this is so have been [well-outlined already](https://discourse.cataclysmdda.org/t/dual-wield/1268) and I’m not going to get into it. This will probably be represented in a very high rate of accumulation of recoil if you try to do this, most likely paired with an accuracy penalty.
+:"dual wielding" as in holding a pistol in each hand and firing both simultaneously is NOT going to be effective.  It will hopefully be added, but when it does it will be ludicrously ineffective because of penalties. :The rationale for why this is so have been (well-outlined already)[https://discourse.cataclysmdda.org/t/dual-wield/1268)] and there's no need or desire for further discussion. This will probably be represented in a very high rate of accumulation of recoil if you try to do this, most likely paired with an accuracy penalty.
 
 :Likewise, wielding and attacking with two melee weapons isn’t going to have any benefit over wielding a single melee weapon in both hands, either you’re going to be able to attack faster and deal more damage with the same weapon, or you’d be able to use a larger, more damaging weapon at the same speed and much more damage per strike. Attacking with one weapon and defending with another has a completely different set of trade-offs, and might be overall beneficial, especially if one of the items is very good at defending, like a shield.
 
-;“holding something in your off-hand” is something I want to support.
+;“holding something in your off-hand” is something that will be supported
 :If you’re holding something in your off hand and a gun (even a small pistol) in your primary hand, you’ll have a penalty assessed due to lack of stability. Probably based on the weight/volume of the carried item, so e.g. a small flashlight or a small melee weapon might have a minimal penalty, but another pistol is relatively heavy and might cause you problems.
 
 :Along with adding support for holding items in the off-hand, we’ll get stricter about tracking how many free hands you have to perform actions, and automatically perform the actions needed E.g. if you want to light a stick of dynamite and throw it while you are wielding a gun, the actual actions performed will be:
@@ -78,7 +78,7 @@ Broad categories are “This is already implemented”, “Someone is working on
 
 :Even for simple stuff, like opening a door, if you have both hands occupied, it will put up an item, open the door, take out the item again.
 
-:I want to stress that when this happens (which will be a while, it’s pretty invasive and complicated), we will be VERY careful to not cause disruptions to doing things simply, with the extra actions just costing in-game time. If you’re in a hurry though and need to make every second count, it will be better to think ahead about a sequence of actions and try to minimize this sort of overhead.
+:When this happens (which will be a while, it’s pretty invasive and complicated), we will be VERY careful to not cause disruptions to doing things simply, with the extra actions just costing in-game time. If you’re in a hurry though and need to make every second count, it will be better to think ahead about a sequence of actions and try to minimize this sort of overhead.
 
 === Electrical power transmission === 
 This covers several sub-suggestions that do or do not work for various reasons.
@@ -93,7 +93,8 @@ This covers several sub-suggestions that do or do not work for various reasons.
 
 === User interface === 
 ;Nestable container model for inventory: Will go in as soon an there’s a good implementation/someone is working on it.
-:This is a really old and good one, the problem being the most straightforward implementation of it where you manually manage all those containers is a terrible interface. (see DF adventure mode) For this to go in, it must default to the inventory system doing all the work for the player, and the player only specifies what goes where occasionally.
+:KorGgenT implemented this in spring 2020 and although there are still some teething issues, it's working fairly well and will be a headline feature for the 0.F release.
+~~:This is a really old and good one, the problem being the most straightforward implementation of it where you manually manage all those containers is a terrible interface. (see DF adventure mode) For this to go in, it must default to the inventory system doing all the work for the player, and the player only specifies what goes where occasionally.~~
 
 === Monsters === 
 ;Separate limbs for monsters: not useful
