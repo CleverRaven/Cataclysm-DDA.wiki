@@ -94,7 +94,7 @@ This covers several sub-suggestions that do or do not work for various reasons.
 === User interface === 
 ;Nestable container model for inventory: Will go in as soon an there’s a good implementation/someone is working on it.
 :KorGgenT implemented this in spring 2020 and although there are still some teething issues, it's working fairly well and will be a headline feature for the 0.F release.
-~~:This is a really old and good one, the problem being the most straightforward implementation of it where you manually manage all those containers is a terrible interface. (see DF adventure mode) For this to go in, it must default to the inventory system doing all the work for the player, and the player only specifies what goes where occasionally.~~
+~~This is a really old and good one, the problem being the most straightforward implementation of it where you manually manage all those containers is a terrible interface. (see DF adventure mode) For this to go in, it must default to the inventory system doing all the work for the player, and the player only specifies what goes where occasionally.~~
 
 === Monsters === 
 ;Separate limbs for monsters: not useful
