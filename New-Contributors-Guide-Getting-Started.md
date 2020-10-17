@@ -15,14 +15,12 @@ Technically, you can just edit the files in your game's data/json folder, but if
 
 This is mostly about the mod manager app, but it gives the basics of setting up a new mod: http://cddawiki.chezzo.com/cdda_wiki/index.php?title=Mod_manager
 
-There's a fair bit of documentation in the game already:
-https://github.com/CleverRaven/Cataclysm-DDA/tree/master/doc
-Start with the modding guide:
+There's a fair bit of documentation in the game already: https://github.com/CleverRaven/Cataclysm-DDA/tree/master/doc
 
-https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/MODDING.md
-then the general JSON format guide:
+Start with the modding guide: https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/MODDING.md
 
-https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON_INFO.md
+
+then the general JSON format guide: https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON_INFO.md
 
 Before you contribute, make sure you read the JSON style guide and the manual of style for descriptive text:
 https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON_STYLE.md
