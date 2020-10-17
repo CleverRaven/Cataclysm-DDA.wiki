@@ -59,7 +59,7 @@ JSON has 5 types of things in it:
 So the sample bit of JSON above is a list with a single object in it.  that object has several keys, some of which have string values, others have number values, and one has a list value and that list is made up of string values.
 
 ##### About file locations
-All files locations referenced in these guides in the game's folder.  So if your game is in `C:\Users\bob\Cataclysm\`, then `data/json/items/gun/50.json` is at `C:\Users\bob\Catacylsm\data\json\items\gun\50.jso`n.  They use the Linux style to separate folders so if you're on Windows, you'll need to convert the guide's `"/"` to Windows-style `"\\"`.
+All files locations referenced in these guides in the game's folder.  So if your game is in `C:\Users\bob\Cataclysm\`, then `data/json/items/gun/50.json` is at `C:\Users\bob\Catacylsm\data\json\items\gun\50.jso`n.  They use the Linux style to separate folders so if you're on Windows, you'll need to convert the guide's `"/"` to Windows-style `"\"`.
 
 Also, although the game stores certain JSON objects in certain files or folders, it's the content of the objects that matter, not the location.  Even though 7.62mm rifles are normally defined in `data/json/items/gun/762.json`, you can define one in `data/json/skills.json` and it will still work.
 
