@@ -30,7 +30,7 @@ JSON defines that game's data.  If you add JSON to the game that matches the gam
 You can edit JSON with a text editor, like [notepad++](https://notepad-plus-plus.org/downloads/) on Windows.  Notepad++ has a syntax highlighting mode that understands JSON, so it will help highlight possible mistakes.  Using notepad is *not recommended* because it can add hidden characters to your file that will cause CDDA to fail to load but are extremely hard for people to diagnose because they won't be able to see the hidden characters.  On Linux, you can use any text editor that you prefer and most of them have JSON syntax modes.
 
 ### JSON Overview
-CDDA's data files are stored in data/json inside the game's folder.  Each JSON file has content that looks something like this:
+CDDA's data files are stored in `data/json` inside the game's folder.  Each JSON file has content that looks something like this:
 ```
 [
   {
@@ -59,9 +59,9 @@ JSON has 5 types of things in it:
 So the sample bit of JSON above is a list with a single object in it.  that object has several keys, some of which have string values, others have number values, and one has a list value and that list is made up of string values.
 
 ##### About file locations
-All files locations referenced in these guides in the game's folder.  So if your game is in C:\Users\bob\Cataclysm\, then data/json/items/gun/50.json is at C:\Users\bob\Catacylsm\data\json\items\gun\50.json.  They use the Linux style to separate folders so if you're on Windows, you'll need to convert the guide's "/" to Windows-style "\\".
+All files locations referenced in these guides in the game's folder.  So if your game is in `C:\Users\bob\Cataclysm\`, then `data/json/items/gun/50.json` is at `C:\Users\bob\Catacylsm\data\json\items\gun\50.jso`n.  They use the Linux style to separate folders so if you're on Windows, you'll need to convert the guide's `"/"` to Windows-style `"\\"`.
 
-Also, although the game stores certain JSON objects in certain files or folders, it's the content of the objects that matter, not the location.  Even though 7.62mm rifles are normally defined in data/json/items/gun/762,json, you can define one in data/json/skills.json and it will still work.
+Also, although the game stores certain JSON objects in certain files or folders, it's the content of the objects that matter, not the location.  Even though 7.62mm rifles are normally defined in `data/json/items/gun/762.json`, you can define one in `data/json/skills.json` and it will still work.
 
 ## Continued in [getting started](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributors-Guide-Getting-Started)
 Read the section on [getting started](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributors-Guide-Getting-Started) to learn how to make a copy of the CDDA code that you can edit.
@@ -71,8 +71,8 @@ I wrote this guide to be a overview and introduction to adding content to CDDA. 
 
 ## Vanilla, CleverRaven mod, or external mod
 When you have an idea for new content, you have three options for introducing it to the game:
-1.  You can add it to default content in data/json ,
-2.  or you can add it as an optional mod included in the CleverRaven repo in data/mods/ ,
+1.  You can add it to default content in `data/json`,
+2.  or you can add it as an optional mod included in the CleverRaven repo in `data/mods/`,
 3.  or you can add it as an optional mod hosted by a 3rd party.
 
 This guides assumes that you are going to add default content, because that's what you probably should do.
@@ -80,7 +80,7 @@ This guides assumes that you are going to add default content, because that's wh
 ### Why not a mod?
 A lot of stuff gets added to the game via mods.  Adding content through mods makes a lot of sense when dealing with a commercial, closed source, game.  But CDDA is open source, and welcomes contribution.  Content that's in a mod gets updated haphazardly at best, and sometimes mods get broken when the mainline game changes underneath them.  Default content is much more likely to get updated when the game changes.
 
-You should add new content to a mod if, and only if, your new content wouldn't be the kind of thing that most players would want to see.  If you want to add a new mission chain where the Old Guard rep sends you out to assassinate rival faction leaders (_please add a mission chain like this!_), that should be in mainline.  If you want to add a total overhaul of the game around an alien invasion called Cataclysm: Dark Skies Above (_please add a total overhaul of the game like this!_), that content should be in a mod.
+You should add new content to a mod if, and only if, your new content wouldn't be the kind of thing that most players would want to see.  If you want to add a new mission chain where the Old Guard rep sends you out to assassinate rival faction leaders (_please add a mission chain like this!_), that should be in mainline.  If you want to add a total overhaul of the game around an alien invasion called Cataclysm: Dark Skies Above (_please add another total overhaul of the game like this!_), that content should be in a mod.
 
 In general, there's very few good reasons to add content via a mod and lots of reasons not to.
 
@@ -112,7 +112,7 @@ I may have made the process of submitting a PR sound difficult, but the CDDA com
 linting is a programmer's term for checking a program for syntax and format errors.  Basically, in order to make it easier to review JSON changes to C:DDA, the developers require that all JSON submissions conform to a specific standard format, and then provide a tool (the linter) so that you can easily reformat your submissions to that standard format.
 
 After you've tested your changes and are happy with them, you need to run them the linter to get all the tabs and spaces in correct places.  There are two ways to do this:
-1.  if you're modestly familiar with compilers and have a command line, you can run `make style-json` in the C:DDA root directory of your local repo and that will lint all the JSON files.
+1.  if you're modestly familiar with compilers and have a command line, you can run `make style-json` in the CDDA root directory of your local repo and that will lint all the JSON files.
 2.  Otherwise, you can copy the text of any JSON files you changed, one at a time, into the [web linter](http://dev.narc.ro/cataclysm/format.html), hit the lint button, and copy the changed text back into the file.  Then commit and submit the file after it has been linted.
 
 As a trivial example, this is working JSON
@@ -128,7 +128,7 @@ but it isn't formatted correctly, and after running it through the linter, it lo
 ]
 ```
 
-It's functionally the same JSON, but the linted version looks like all the other JSON in C:DDA's data files, and the first version does not.
+It's functionally the same JSON, but the linted version looks like all the other JSON in CDDA's data files, and the first version does not.
 
 ### Contributors, developers, maintainers, and Kevin
 CDDA is an open source game with an active development community.  That means anyone can contribute, and this guide was written to encourage more people to contribute and help them do so.  But like any community, there are people with more knowledge of the community.
