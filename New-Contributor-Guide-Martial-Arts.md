@@ -94,7 +94,7 @@ Brawling is learned automatically at Melee skill level 1. "autolearn" is a marti
 
 Bionic Combatives can only be learned through the Close Quarters Battle CBM by attacking with the style while the CBM is active. This behavior is hardcoded as part of the melee_attack method in melee.cpp.
 
-##System Limitations
+## System Limitations
 Here is a small list of some of the limitations of the martial arts system:
 
 * Techniques are chosen at random
@@ -107,9 +107,9 @@ This mod adds additional martial arts styles from other fictional works to the t
 
 The mod is found in the Cataclysm-DDA/data/mods directory with the name "MMA". The file structure for how the styles, techniques, buffs, etc. are roughly the same as the base game.
 
-##Conceptual Development
+## Conceptual Development
 
-###Before you begin. Ask Yourself...
+### Before you begin. Ask Yourself...
 
 #### How will your change affect the martial arts system and entire game as a whole?
 It doesn't matter if you are adding, removing, or editing JSON or C++, your change will affect the game. As all programmers know, even the smallest change can have a huge impact and you have to be responsible when deciding to make changes. Your change could introduce a bug into the system that makes certain martial arts unusable or you might add or remove something that upsets the delicate balance of the martial arts system. Think ahead and research before you make changes. A poorly thought out change or addition can be a huge problem for the game as a whole and no one wants to have to clean up that mess.
@@ -261,7 +261,7 @@ Now does that mean Judo should just have "Throw" and nothing else? Of course not
 
 * **Not avoiding "Dead Levels".** In Dungeons and Dragons 3rd edition, character advancement is done through increasing levels in a class such as Fighter or Wizard and players can pick which class they level up freely. Because of this, players often search for ways to get the most out of their character by avoiding what they have termed "dead levels". A "dead level" is a specific level in a class which gives the bare minimum in character improvement like hit point increase, skill points, and improved saving throws but does not give any new class abilities or advance any existing class abilities such as spellcasting or sneak attack. Aside from power gaming there are other reasons why players dislike dead levels: they are boring and feel unrewarding. Leveling up is a big deal and having that level up feel pointless isn't fun. So how does this relate to the martial arts system in CDDA? Part of designing a style is figuring out when to give the player access to techniques and buffs. You need to make sure your style feels rewarding to use by making sure the player is learning new techniques and buffs at a decent rate. Avoid using too many dead levels in a style. This doesn't mean you can never have dead levels but the less you have, the better. In fact, if your style only has a small number of buffs or techniques you might end up giving the player full access before level 5. Lastly, the learning order of techniques and buffs matters too because the style needs to be usable without all its parts even if its less effective.
 
-##Game Balance
+## Game Balance
 ### Types of Martial Art Styles
 Martial arts in CDDA fall into one of three types: Unarmed, Weapon, and Hybrid.
 * Unarmed Styles can only be used unarmed or with unarmed weapons. These styles are the most variety in techniques and buffs and will usually give some sort of damage boost, have defense bonuses, or give utility to the player.
