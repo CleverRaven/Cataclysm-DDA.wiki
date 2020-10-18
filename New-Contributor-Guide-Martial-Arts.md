@@ -108,7 +108,9 @@ This mod adds additional martial arts styles from other fictional works to the t
 The mod is found in the Cataclysm-DDA/data/mods directory with the name "MMA". The file structure for how the styles, techniques, buffs, etc. are roughly the same as the base game.
 
 ##Conceptual Development
+
 ###Before you begin. Ask Yourself...
+
 #### How will your change affect the martial arts system and entire game as a whole?
 It doesn't matter if you are adding, removing, or editing JSON or C++, your change will affect the game. As all programmers know, even the smallest change can have a huge impact and you have to be responsible when deciding to make changes. Your change could introduce a bug into the system that makes certain martial arts unusable or you might add or remove something that upsets the delicate balance of the martial arts system. Think ahead and research before you make changes. A poorly thought out change or addition can be a huge problem for the game as a whole and no one wants to have to clean up that mess.
 
