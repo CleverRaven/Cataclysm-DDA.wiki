@@ -136,6 +136,10 @@ This covers several sub-suggestions that do or do not work for various reasons.
 :There is an extensive and sophisticated system for talking with NPCs, but you can't have a conversation with your genetically modified, super-intelligent dog, nor with your intelligent sword from Magiclysm, nor with your car.
 :Work is being done to enable all these conversations.  It's not hard work at this point, it's just tedious bits that need to get done.
 
+;Multi-tile monsters: desired but difficult
+:There are substantial technical challenges to a monster that exists on more than 1 tile at the same time, mostly dealing with pathfinding.  As people come up with solutions to these challenges, multi-tile monsters will become more likely.
+:Some multi-tile monsters, such as giant snakes, have fewer technical challenges and might arrive sooner.
+
 === Vehicle additions ===
 ;Caterpillar tracks/tank treads: As soon as someone gets around to it.
 :The way treads would work is they’d be very tough and have a very large amount of traction, along with a somewhat incidental property of needing to take up several squares. Also if any section of a track were destroyed, it would render the entire unit non-working, and probably keep your vehicle from moving at all.
