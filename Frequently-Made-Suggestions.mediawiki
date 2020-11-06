@@ -96,6 +96,9 @@ Broad categories are “This is already implemented”, “Someone is working on
 
 :When this happens (which will be a while, it’s pretty invasive and complicated), we will be VERY careful to not cause disruptions to doing things simply, with the extra actions just costing in-game time. If you’re in a hurry though and need to make every second count, it will be better to think ahead about a sequence of actions and try to minimize this sort of overhead.
 
+;Playing as a robot/playing as an intelligent dog: Planned, no release set
+:Some people want to play as a robot, or an android, or a brain in a jar piloting a robotic body, or as a dog.  The developers want to allow people to do all of that.  Unfortunately, there's a lot of changes that need to be made to get from the current state of the code to that highly desirable end-point.  Some changes have already been made, but there's nothing really visible yet.
+
 === Electrical power transmission === 
 This covers several sub-suggestions that do or do not work for various reasons.
 
@@ -123,6 +126,10 @@ This covers several sub-suggestions that do or do not work for various reasons.
 
 ;Using zombie parts: mod only, mostly no
 :From a game balance perspective zombies are very abundant and should only be used under limited lore-friendly circumstances in consumables, trivial early items or with lasting risks and drawbacks.
+
+;Conversations with monsters and other things: yes, planned for 0.G
+:There is an extensive and sophisticated system for talking with NPCs, but you can't have a conversation with your genetically modified, super-intelligent dog, nor with your intelligent sword from Magiclysm, nor with your car.
+:Work is being done to enable all these conversations.  It's not hard work at this point, it's just tedious bits that need to get done.
 
 === Vehicle additions ===
 ;Caterpillar tracks/tank treads: As soon as someone gets around to it.
