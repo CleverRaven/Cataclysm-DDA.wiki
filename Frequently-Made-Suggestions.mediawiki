@@ -20,6 +20,10 @@ Broad categories are “This is already implemented”, “Someone is working on
 :Many of the core developers, Kevin included, are actively hostile to Steam, mostly due to their encouragement of DRM.
 :Even with that aside, it’s just a ton of work for not that much benefit from the project’s point of view. If someone wants to integrate with some packaging system, even whatever Steam uses, they can feel free to PR it, but we're not aware of any devs being interested in anything except packaging the game for linux repositories.
 
+;You should add a: Yes, in general, if someone is willing to do the work
+:This game is open-source, welcomes contributors, and is highly customizable.  Aside from certain items on the list below, most suggestions for additions are going to get approved, either in the vanilla game, or in a mod.  The tricky part is finding a contributor to add the item.
+:The FMS list is here because some ideas have complicated reasons why they're not going to be accepted, or why they'll be accepted but not anytime soon.  For most other ideas, they'll get accepted as soon as someone puts forth a contribution of sufficient quality and there's no need to put anything on this list.
+
 ==Game Features ==
 === Performance ===
 ;Improving Performance via Multithreading: Not just no, but hell no.
@@ -54,6 +58,7 @@ Broad categories are “This is already implemented”, “Someone is working on
 
 ;Poop and related bodily functions: NO
 :No, just no, not even in a mod.
+:Hygiene facilities may become an issue with larger faction bases, and there may be some kind of <i>optional</i> furniture to allow collecting urine and manure for use in crafting and farming.
 
 ;Bathing/accumulating scent: mostly no
 :Every way we look at it, this seems like it would mostly be a pain to deal with for the player and not fun if it simply accumulated over time.
@@ -75,7 +80,7 @@ Broad categories are “This is already implemented”, “Someone is working on
 :Recovering specific liquids with specific properties might be acceptable, if there is some ultra-valuable liquid that gets spilled and had some special method of recovery and filtering.
 
 ;Dual-wielding weapons: Not practical
-:"dual wielding" as in holding a pistol in each hand and firing both simultaneously is NOT going to be effective.  It will hopefully be added, but when it does it will be ludicrously ineffective because of penalties. :The rationale for why this is so have been (well-outlined already)[https://discourse.cataclysmdda.org/t/dual-wield/1268)] and there's no need or desire for further discussion. This will probably be represented in a very high rate of accumulation of recoil if you try to do this, most likely paired with an accuracy penalty.
+:"dual wielding" as in holding a pistol in each hand and firing both simultaneously is NOT going to be effective.  It will hopefully be added, but when it does it will be ludicrously ineffective because of penalties. :The rationale for why this is so have been well-outlined already at https://discourse.cataclysmdda.org/t/dual-wield/1268 and there's no need or desire for further discussion. This will probably be represented in a very high rate of accumulation of recoil if you try to do this, most likely paired with an accuracy penalty.
 
 :Likewise, wielding and attacking with two melee weapons isn’t going to have any benefit over wielding a single melee weapon in both hands, either you’re going to be able to attack faster and deal more damage with the same weapon, or you’d be able to use a larger, more damaging weapon at the same speed and much more damage per strike. Attacking with one weapon and defending with another has a completely different set of trade-offs, and might be overall beneficial, especially if one of the items is very good at defending, like a shield.
 
@@ -154,7 +159,7 @@ This covers several sub-suggestions that do or do not work for various reasons.
 :Small modifications of aircraft would be fine, but significant changes (adding frames, changing the engine, etc) basically mean that you have a new aircraft design and you need to run some test flights to make sure that your new design is airworthy.
 :For this to happen, we need code to detect significant changes in aircraft, code to simulate the chance that your new design isn't airworthy, and code to make you fall out of the sky during your test flights.  None of that is hard, but the current vehicles maintainer has other tasks to work on and no one else is offering to step up to the plate.
 
-;We should be able to make airplanes/autogyros/hot air balloons/blimps: Yes
+;We should be able to make airplanes/autogyros/hot air balloons/blimps/submarines: Yes
 :All of these have been suggested.  All of them would be possible if someone wrote a bunch of code to enable them.  
 
 ;Vehicles should be able to span multiple z-levels: planned for 0.G
@@ -167,7 +172,7 @@ This covers several sub-suggestions that do or do not work for various reasons.
 
 === Environment ===
 ;Bring back acid melting items: Grossly unrealistic
-:There’s no level of acid strength where it makes sense for it to dissolve large volumes of items on the ground, but isn’t invariably fatal on contact with a survivor. If someone has some actual facts about how acids work when in contact with large volumes of various substances, including flesh, that contradict my understanding of this, we can talk, but refering to the previous state of the game or other games isn’t going to get you anywhere.
+:There’s no level of acid strength where it makes sense for it to dissolve large volumes of items on the ground, but isn’t invariably fatal on contact with a survivor. If someone has some actual facts about how acids work when in contact with large volumes of various substances, including flesh, that contradict my understanding of this, we can talk, but referring to the previous state of the game or other games isn’t going to get you anywhere.
 :The previous mechanic where it was sort of dangerous to the survivor but massively damaging to items was a game-ism, and it’s most likely not coming back. The popularity point of view seems to be a wash as well, because there seem to be at least as many people strongly in support of removing item-melting as there are who want it back.
 
 ;Bring back acid rain: Partially
