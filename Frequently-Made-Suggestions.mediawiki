@@ -21,7 +21,7 @@ Broad categories are “This is already implemented”, “Someone is working on
 :Even with that aside, it’s just a ton of work for not that much benefit from the project’s point of view. If someone wants to integrate with some packaging system, even whatever Steam uses, they can feel free to PR it, but we're not aware of any devs being interested in anything except packaging the game for linux repositories.
 
 ==Game Features ==
-=== Multithreading ===
+=== Performance ===
 ;Improving Performance via Multithreading: Not just no, but hell no.
 :several key developers (including Kevin) already have horror stories about debugging threadlock races that have a 3+ hour run time to reproduce for their day jobs and are extremely insistent that they do not want take on that kind of debugging for their free time hobby.  So adding multithreading is a non-starter, because it will substantially shrink the pool of talented developers who will contribute code changes.
 :multithreading massively increases the overhead of maintaining the game.  that's an ongoing overhead that just never goes away, it worms its way into every part of the system.  for example, if anything but thread #1 wants to touch a data structure, that data structure must now be threading-safe and/or protected by locks
@@ -32,6 +32,10 @@ Broad categories are “This is already implemented”, “Someone is working on
 :keeping dda single threaded helps keep me (and the other developers) honest, because it narrows the gap between the best and worst systems available.  it also narrows the gap within the userbase, including extreme cases where people are still on single or dual core CPUs
 :finally there's the opportunity cost issue.  for the effort of multithreading key parts of the game, we can put a hell of a lot of investment into more generally applicable optimization.  there's a hell of a lot of cache coherency and algorithmic optimization we have planned that we haven't gotten around to yet.  Optimizing the code would result in some sophisticated and finely tuned code we have to maintain, but we don't have to worry about the rest of the code being hard to maintain
 :that's the worst thing about multithreading IMO, as soon as you have multiple threads, you have to start worrying about thread safety throughout your code
+
+;We should be able to turn off z-levels: No.
+:Z-levels became a mandatory feature in 0.E experimental in order to support ground vehicles moving up and down ramps.  Having z-levels be optional was a large maintenance burden on the developers, and turning off z-levels breaks vehicle ramps.
+:There has been an extensive optimization effort in the fall of 2020 to bring back performance, and it's been mostly successful.  Current experimentals should run faster with z-levels on than 0.E runs with z-levels off.
 
 === Rogue Like ===
 ;‘Fixing’ savescumming (in either direction): no.
@@ -124,8 +128,8 @@ This covers several sub-suggestions that do or do not work for various reasons.
 ;Caterpillar tracks/tank treads: As soon as someone gets around to it.
 :The way treads would work is they’d be very tough and have a very large amount of traction, along with a somewhat incidental property of needing to take up several squares. Also if any section of a track were destroyed, it would render the entire unit non-working, and probably keep your vehicle from moving at all.
 :Things that need to be implemented before treads proper are:
-::Traction system, where there’s a trade-off between amount of traction and amount of friction, so higher traction means you have more grip, especially on loose surfaces like mud or sand, but you have higher friction, so it reduces your top speed and fuel efficiency.  This is mostly implemented.
-::A way to handle installing and destroying multi-tile components in vehicles.  This is partially implemented.
+* Traction system, where there’s a trade-off between amount of traction and amount of friction, so higher traction means you have more grip, especially on loose surfaces like mud or sand, but you have higher friction, so it reduces your top speed and fuel efficiency.  This is mostly implemented.
+* A way to handle installing and destroying multi-tile components in vehicles.  This is partially implemented.
 
 ;Walker legs: mod only, if someone can figure out how to make it work
 :This doesn’t really fit in the game, vehicle sized robotics balancing and walking around is too far fantasy scifi for the game.
@@ -133,6 +137,21 @@ This covers several sub-suggestions that do or do not work for various reasons.
 
 ;I should be able to run my APC on solar panels
 :A modern solar/electric car that can even approach continuous locomotion is massively under weight compared to a standard car, and even then tends to only be tested in highway conditions where stops and starts are nonexistent. Even if we crank up the efficiency of cells to their theoretical maximum (by roughly 5x, which would be a reasonable thing to do with “quantum cells” from labs), we’re possibly reaching enough power to operate a small car at a reasonable duty cycle, but its not remotely reasonable to run a heavy utility vehicle from solar, much less an armored vehicle.
+
+;There should be helicopter flight simulators in military bases so we can learn to fly helicopters: No but yes
+:With the introduction of helicopters, people are upset that they can't learn to fly them but have to start the game with the appropriate trait.  I've done research on the early aircraft pioneers, and teaching yourself to fly involves crashing, a lot, and hopefully non-fatally.
+:As a work-around for that, people have proposed that military bases have flight simulators.  This is kind of reasonable, in that room-sized flight simulators with haptic feedback are a thing in the real world, but it's not happening because those things require a level of power and maintenance infrastructure that just isn't present after the Cataclysm, plus they have cryptic user interfaces that mean some random survivor can't just walk up to them and start the "Flight Training 101" simulation.
+:What would be more reasonable and possible would be finding a high end personal computer with a flight controller rig and a high end flight simulator like MS Flight Simulator 8.   I've known a dozen or more private pilots in my life, and every one of them had a system like this so they could practice flying even when they couldn't afford to take their private plane up.  A high end PC is certainly something that your average survivor can set up, and you can run them off a scavenged gasoline engine set up as a small electrical generator.  So this is definitely a solution, as soon as someone gets around to writing it.
+
+;We should be able to modify helicopters and other aircraft: Qualified yes
+:Small modifications of aircraft would be fine, but significant changes (adding frames, changing the engine, etc) basically mean that you have a new aircraft design and you need to run some test flights to make sure that your new design is airworthy.
+:For this to happen, we need code to detect significant changes in aircraft, code to simulate the chance that your new design isn't airworthy, and code to make you fall out of the sky during your test flights.  None of that is hard, but the current vehicles maintainer has other tasks to work on and no one else is offering to step up to the plate.
+
+;We should be able to make airplanes/autogyros/hot air balloons/blimps: Yes
+:All of these have been suggested.  All of them would be possible if someone wrote a bunch of code to enable them.  
+
+;Vehicles should be able to span multiple z-levels: planned for 0.G
+:Vehicles can already span multiple z-levels in the experimentals leading to 0.F, with a ground vehicle moving along a ramp from z0 to z+1 being an example.  What they can't do is have two vehicle frames with the same (x,y) co-ordinates but different z co-ordinates.  This will hopefully get fixed for 0.G (it's a huge amount of work inside the vehicle code), and people will be able to build double-decker bus deathmobiles.
 
 === Gun Behavior ===
 ;Hit multiple targets with a shotgun: Kind of yes, but really no.
