@@ -2,7 +2,7 @@ Creating new professions is not that difficult. Professions should be located at
 ```
   {
     "type": "profession",
-    "ident": "skaterkid",
+    "id": "skaterkid",
     "name": { "male": "Skater Boy", "female": "Skater Girl" },
     "description": "You love to skate!  At least now the grown-ups aren't telling you where you can't roll.",
     "points": 1,
@@ -31,7 +31,7 @@ Things to remember:
 
 `"type"` must be set to "profession" as we intend to make a new profession.
 
-`"ident"` is the id of the profession. Must be a single word, use underscores if necessary.
+`"id"` is the id of the profession. Must be a single word, use underscores if necessary.
 
 `"name"` defines the name of the profession. Accepts either a single gender neutral noun or, as in the example above, an object with the keys `"male"` and `"female"` for different names determined by the player’s gender.
 
