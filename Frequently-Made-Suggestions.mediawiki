@@ -71,6 +71,14 @@ Broad categories are “This is already implemented”, “Someone is working on
 :For further discussion on the subject, see https://github.com/CleverRaven/Cataclysm-DDA/issues/10787
 ::Addendum, the Luty-pattern SMG, which should be craftable in dda: https://github.com/CleverRaven/Cataclysm-DDA/issues/22688
 
+;Disassemble guns into components for repair or reassembly into new guns: mod only
+:This is not an issue with how things could or should work and more of an issue with extremely poor return on investment.
+:Enumerating all the parts of every gun would be a huge amount of data overhead, the code overhead isn't actually that high.
+:The situation where you have enough guns that you'd have a stock of swappable parts that you could make a really good gun out of, but don't just have a good gun would be vanishingly rare.
+:We don't have and aren't interested in having any scenarios where guns wear out in ways that you need a stock of replacement parts.
+:If you want to make a game that's about collecting parts and swapping them around, you streamline the parts and exaggerate the benefits of :The few cases where you can do something meaningful like a calibre swap or a full auto conversion can be handled in a more targeted way with gun mods.
+:An extraordinarily dedicated modder could hack some of this kind of thing in with crafting recipes and gunmods, if they wanted to work with us on that process we could consider limited code support to help out.
+
 ;“Enhancing” or “modding” melee weapons: ok for a mod
 :People frequently suggest that we add a system where melee weapons can have mods attached to them like guns can. There are two problems with this. First no one has seen a sensical suggestion of what these mods would be outside of fantasy type things. Second, the mod system for guns is TERRIBLE and shouldn't be duplicated. Someone would have to come up with something much better before it would get added.
 :The damage melee weapons cause is a complex combination of dynamic leverage as they are swung, weight distribution, and the interaction of the striking surface(s) with the target, and that doesn’t even get into the complexities of maneuvering past a targets defenses without opening your own guard.
