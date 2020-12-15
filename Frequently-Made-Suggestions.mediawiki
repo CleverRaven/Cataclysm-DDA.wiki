@@ -40,6 +40,13 @@ Broad categories are “This is already implemented”, “Someone is working on
 ;We should be able to turn off z-levels: No.
 :Z-levels became a mandatory feature in 0.E experimental in order to support ground vehicles moving up and down ramps.  Having z-levels be optional was a large maintenance burden on the developers, and turning off z-levels breaks vehicle ramps.
 :There has been an extensive optimization effort in the fall of 2020 to bring back performance, and it's been mostly successful.  Current experimentals should run faster with z-levels on than 0.E runs with z-levels off.
+=== Multiplayer ===
+; This has come up many times https://discourse.cataclysmdda.org/search?q=multiplayer, and it simply can not be added to DDA.
+: The game loop of DDA includes a large number of activities that pass a large amount of time with no or minimal player input.
+: Some have proposed requiring coop mode, but that doesn't change the fact that there are huge number of scenarios where a player gets stuck with nothing to do for an extended amount of time.
+: This isn't just the obvious things like crafting and sleeping, but simply moving around tactically and examining the inventory and examining surroundings and menu interaction are not streamlined for short turn times.  This has implications for every part of the game, and I am not interested in making those adjustments.
+: The synchronization issues go much deeper than you seem to think they do, and resolving them would require overhauling most of the core game code.
+: I'm not interested in dealing with the security issues inherent in multiplayer network support.
 
 === Rogue Like ===
 ;‘Fixing’ savescumming (in either direction): no.
