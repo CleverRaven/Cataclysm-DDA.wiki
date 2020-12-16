@@ -103,7 +103,7 @@ The process for getting your new content merged goes like this:
 7.  Wait some more.  Possibly for 3-4 days.
 8.  At some point, someone who isn't a first time contributor will review your PR and request that you make changes.  **_Make them._**  There's a slight chance that the reviewer is requesting a nonsense change, and if so, defend your content, but most likely they know more than you do and you should make the requested changes.
 9.  Repeat steps 7 and 8 until no one is requesting any changes and at least a week has passed since you last updated.
-10.  At this point - when your PR passes all tests, you've made all the requested changes, and you've waited at a week - and not sooner, if your PR hasn't been merged, then you should get on the CDDA discord and ask what needs to be done to get your PR merged.
+10. At this point - when your PR passes all tests, you've made all the requested changes, and you've waited at a week - and not sooner, if your PR hasn't been merged yet, don't worry! Someone will eventually get to it. If it hasn't been merged for awhile and no one has gotten to it, and you are worried, you can join the discord and ask about it.
 11. At some point, your PR will be merged.  Bask in the glory of contributing to CDDA, and then get started on your next PR.
 
 I may have made the process of submitting a PR sound difficult, but the CDDA community is friendly and welcoming to new content.  There's just a process that you need to go through, because there are a lot more people who want to add new content than there are people who can review content for inclusion.  Be patient, ask for advice, and soon you'll have a "Great contributor" tag after your name on Discourse.
