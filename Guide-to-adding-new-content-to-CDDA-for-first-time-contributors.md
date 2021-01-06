@@ -69,6 +69,8 @@ Also, although the game stores certain JSON objects in certain files or folders,
 ## Continued in [getting started](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributors-Guide-Getting-Started)
 Read the section on [getting started](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributors-Guide-Getting-Started) to learn how to make a copy of the CDDA code that you can edit.
 
+The short version is that you need to set up a github account and create your own copy of the CDDA data files.  [AMurkin's illustrated guide](https://github.com/AMurkin/CDDA-GitHub-Start) will tell you how to do that using Github Desktop, but you should still read the rest of the [getting started](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributors-Guide-Getting-Started) page for more information.
+
 ## [What to do when you're stuck](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributors-Guide-Troubleshooting)
 I wrote this guide to be a overview and introduction to adding content to CDDA.  It's not exhaustive and sometimes it's incomplete or out of date.  Sometimes you're going to want to do something that this guide doesn't cover and you're not going to know what to do.  Here are some [suggestions for what to do when you're stuck](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributors-Guide-Troubleshooting).
 
