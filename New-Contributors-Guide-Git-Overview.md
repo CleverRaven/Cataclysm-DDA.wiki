@@ -17,5 +17,12 @@ When you are happy with all the commits you want to make for a branch in your lo
 
 There is a whole lot more to know about `git`: literally entire books worth of information.  This is a quick overview to get you started.  If you want to know more, just google some git tutorials.
 
+### git clients
+The program you use to interact with a repo is called a git client.  Browsing github.com through the web interface provides a minimal git client, but for serious work, that isn't recommend and you should download and install a better client on your local computer.
+
+Command line `git` is available on Linux, and there is a `git bash for Windows` that provides similar functionality on Windows.  Command line `git` can be intimidating for new users, but it's fast and powerful after you get minimally proficient in it.
+
+`github desktop` or `gitkraken` are GUI driven git clients that have gotten good reviews.  There are many others; a quick web search will find many of them.  You may need to experiment a bit to find a git client that you find easy to understand and that works foryou.
+
 ## Getting Started
 You'll need to set up a `github.com` account and fork the CleverRaven repo before you start making any changes.  Return to [Getting Started](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributors-Guide-Getting-Started) for instructions on how to do that.
