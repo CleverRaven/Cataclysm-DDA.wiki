@@ -18,3 +18,20 @@ There is a guide to [compiling](https://github.com/CleverRaven/Cataclysm-DDA/blo
 The CDDA codebase is fairly large.  There is a [rough overview of the code structure](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributors-Guide-C-structure) but the codebase is very large and constantly changing, so the overview is approximate and possibly outdated.  I probably can't answer your question about how any specific part of it works.  Use `git grep`, find something that looks like it might be suitable, and read out from there.  Header files are usually (but not always) well-documented.
 
 C++ contributions usually get more scrutiny that JSON contributions.  Be prepared to make changes to your code or defend your design.  People are still friendly and will try to help, but requiring good code is the only way to maintain a project the size of CDDA.
+
+## Advice on C++ Contributions
+
+### Adding new data from JSON
+When writing new code that adds new data, if at all possible, try to make that data accessible from JSON instead of hardcoding the values into the source code.  This will speed up your programming, since you'll be able to make minor adjustments without recompiling, and makes other contributors and modders happy, since they can also adjust things without needing to understand the C++ code.
+
+CDDA provides standard APIs for reading JSON data.  These are normally called "factories".  Various entities in the game already have their own factories (such as monster factory or item factory), but there is also a generic factory API in [src/generic_factory.h](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/src/generic_factory.h) that is preferred for new JSON data.
+
+Implementing a generic factory is pretty simple:
+* include "generic_factory.h" and "json.h" in the file defining your class or strucuture
+* declare a `void load( const JsonObject &jo, const std::string &src );` member function
+** define the load() function to read the JSON into your class of structure
+** use the standard `mandatory()` or `optional()` functions for mandatory or optional fields, respectively
+* declare a `void check() const;` member function
+** define the check() function to do any post-loading sanity checks on your class or structure
+
+[src/magic.cpp](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/src/magic.cpp) has an excellent example of how this works in `spell_type::load()`
