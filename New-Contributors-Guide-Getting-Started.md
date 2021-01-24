@@ -41,4 +41,5 @@ Here's information on adding:
 * new [vehicle!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Vehicles)
 * new [starting profession!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Professions)
 * new [martial art!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Martial-Arts)
+* new [sprite!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Sprite)
 * new [anything else!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Miscellaneous)
