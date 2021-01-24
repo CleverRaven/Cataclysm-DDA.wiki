@@ -8,7 +8,7 @@ To add a new sprite to a `decomposed` tileset you need the sprite as a `.png` an
 
 **Exemple**
 To add a new monster to `BrownLikeBears` for exemple you would make a 20x20 (because that's the sprite size the tileset uses) sprite of your new monster `new_montser.png` and a json file with the approriate information.
-```json
+```
 {
     "id": "mon_cat",                        // the `id` of the game entity represented by this sprite
     "fg": "new_monster",                    // the name of the sprite file taht will be displayed at the foreground
