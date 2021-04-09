@@ -29,9 +29,9 @@ CDDA provides standard APIs for reading JSON data.  These are normally called "f
 Implementing a generic factory is pretty simple:
 * include "generic_factory.h" and "json.h" in the file defining your class or strucuture
 * declare a `void load( const JsonObject &jo, const std::string &src );` member function
-** define the load() function to read the JSON into your class of structure
-** use the standard `mandatory()` or `optional()` functions for mandatory or optional fields, respectively
+* * define the load() function to read the JSON into your class of structure
+* * use the standard `mandatory()` or `optional()` functions for mandatory or optional fields, respectively
 * declare a `void check() const;` member function
-** define the check() function to do any post-loading sanity checks on your class or structure
+* * define the check() function to do any post-loading sanity checks on your class or structure
 
 [src/magic.cpp](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/src/magic.cpp) has an excellent example of how this works in `spell_type::load()`
