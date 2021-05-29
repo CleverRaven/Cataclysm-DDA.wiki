@@ -4,7 +4,7 @@ This is a page of frequently asked questions (FAQs) from the Discord Development
 ### Discord Servers ###
 *Question*: What's with all the CDDA themed Discord servers?  Which ones are official and how do they differ?
 
-*Answers*
+*Answers* (by Kevin Granade, project lead)
 
 The first "CDDA discord" was not afiliated with the project in any way, and was only tenuously CDDA oriented, it was more of a random social club type chat server that happened to have some CDDA themed channels.  Over time it became steadily less friendly to the project, culminating in a bizarre incident where one of the mods screwed with the role settings for the CDDA developers for no apparent reason.  At that point we made the "Cataclysm: Dark Days Ahead" development server and development talk moved there.
 
@@ -18,7 +18,7 @@ The new head mod for the old discord server is a notorious troll in the roguelik
 ### Mods and Mod Packs ###
 *Question*: Is there any mod you recommend from Kenan's mod-pack?
 
-*Answers*
+*Answers* (by Uplifted Mom Bun and Crow)
 
 The popular ‘modpacks’ in CDDA have issues.  Their original purpose of having many 3rd party mods hosted in the same place, to be easily accessed and archived, and to be at least partially maintained to the point they can at least load was a great idea!  Having stuff preserved is always good, and the above reasoning is sound.  But issues arose:
 1. ‘Modpack’ itself is misleading.  They are repositories of mods you can pick from, but the way they’re advertised encourages visitors to enable everything and mod their game to death.  That's fine if that’s what they want to do, but ‘to death’ is not an exaggeration here and encouraging people to mod the game to instability isn’t great practice.  Some mods are flatly incompatible with another mod, and putting both of them in a modpack and implying that they should both be loaded at the same time only causes problems.
