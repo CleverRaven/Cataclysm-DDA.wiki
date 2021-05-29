@@ -94,6 +94,15 @@ So the zombie gets a few more strikes than you do over 10 seconds.
 Now at this point, something like half the player community doesn't like the arrow solution that Kevin came up with. 
 But telling the rest of the senior devs isn't helpful.  You need to review Kevin's research and convince him that things need to changed.  Otherwise, "[Kevin] will take great pleasure in only ever changing minor issues around the periphery of those complaints."  (that's a direct quote from a DM discussing this FAQ answer.)
 
+### Mutations ###
+*Question*: My mutant has wings.  Why can't he fly?
+
+*Answers*
+
+Lots of animals (such as ostriches) have wings, but do not have the limb strength and wing span to generate sufficient aerodynamic lift to get their weight above ground.  The largest flying birds weigh maybe 40 lbs and have huge wings.  Your mutant weighs at least 3 times as much and does not have have enormously huge wings, so you can't fly.
+
+Separately, Kevin has not been satisfied with the proposed user interface for personal flight, and doesn't like the proposed costs for personal flight.  Being able to fly, in the current game, gives a mutant an amazing ability to avoid obstacles.  Until Kevin is satisfied with the UI and trade-offs and challenges of being able to fly, mutants will not be allowed to fly.
+
 ### CBMs ###
 *Question*: Why was CBM power storage capped at 2,300 battery charges?
 
@@ -104,6 +113,32 @@ The new code limit for CBM power storage is influenced by a few things:
 2. We don't want to invoke 64-bit arithmetic unnecessarily, because CDDA does run on some 32-bit machines that are slow to start and get slower when they have to do 64-bit arithmetic.
 3. 32-bit MAX_INT is 2^31-1, and MAX_INT mJ is ~2.2 kJ
 4. 2.2 kJ is a reasonable approximation of the power you could store if you did stick reasonably efficient batteries just about everywhere in your body
+
+# Items #
+### Books ###
+*Question*: What do the book colors mean?
+
+*Answers* (by LaSagnyanFerret)
+
+Book colors:
+* Red = You haven't read it at all.
+* Blue = You can read to increase your skills from it (or learn & level spells in the case of Magiclysm spellbooks).
+* Pink = You do not have the necessary skills to read to increase your skills from it.
+* Yellow = The book cannot be read to increase your skills, but has unlearned recipes.
+* Grey = You cannot read to increase skills (or spells for Magiclysm spellbooks), and no unmemorized recipes(or spells) remain.
+
+Book recipe colors:
+* Brown = You do not have the primary skill requirement to craft that item using the book.
+* Grey = You can craft the item using the book. The book must be close by or in your inventory to do this.
+* White = You already know the recipe, and do not need the book to craft it.
+
+### Guns ###
+*Question*: What do the gun colors mean?
+
+*Answers* (by XygenSS_)
+
+
+
 
 # Maps and the Reality Bubble #
 ### Map Terms ###
@@ -147,6 +182,47 @@ Note: This is not how the senior devs want hordes to work, it's just an old lega
 
 Not at this time.  Future horde logic will let lieutenant tier enemies (such as zombie masters) organize and command zombies, but it is not currently implemented.
 
+# Monsters *
+### Zombie Evolution ###
+*Question*: How does zombie evolution work?
+
+*Answers*
+
+Each zombies has half_life field that influences when they evolve, and a list of possible new zombies they can evolve into.  50% of zombies will change to their first upgrade within evolution scaling factor * half_life days, but each zombie type has a separate evolution timer.  When a monster is created and it can upgrade, it flips a coin to see if it will upgrade within the first cycle.  If it does, it uses a linear random number generator to pick a day within that cycle and records that day.  If not, it flips another coin to see if it will upgrade in the second cycle and repeats the process.  After 5 coin flips, the monster gives up and will never upgrade.  When a monster is loaded onto a map, it checks if the current day is greater than its upgrade day, and if it is, it upgrades (and becomes a newly created monster than repeats the process of checking if it can upgrade).
+
+If you're playing at the default evolution rate of 4, half of the skeletons will become skeletal brutes within 60 days, but it's a linear chance within that range.  So of a population of 100 skeletons on day 1, you'd expect to see maybe 1 skeletal brute, but you could get 0 or 3. But zombies and tough zombies have a half-life of 14, and would get 50% evolution within 56 days, and zombie firemen don't evolve at all.
+
+As a further example of how monster evolution works, say there are 4 types of monsters: squires, knights, lords, and paladins.  (These are hypothetical monsters for this example and don't exist in game.)  Squires upgrade into knights on a 28 day halflife, and knights involve lords on a 42 day halflife or paladins on a 42 day halflife with a 14 day spacer.  This is the population density of the various types over time:
+```
+Day    squires      knights      lords        paladins
+0      100.0%       0.0%         0.0%         0.0%
+14     75.45%       24.55%       0.0%         0.0%
+28     50.85%       49.15%       0.0%         0.0%
+42     37.82%       62.18%       0.0%         0.0%
+56     24.67%       73.78%       1.55%        0.0%
+70     18.59%       74.22%       6.95%        0.24%
+84     12.74%       70.43%       15.88%       0.95%
+98     9.45%        61.81%       26.83%       1.91%
+112    6.28%        52.62%       37.68%       3.42%
+126    4.66%        42.78%       47.92%       4.64%
+140    3.09%        34.79%       56.25%       5.87%
+154    3.09%        26.96%       63.06%       6.89%
+168    3.09%        20.33%       68.9%        7.68%
+182    3.09%        14.82%       73.64%       8.45%
+196    3.09%        10.92%       77.07%       8.92%
+210    3.09%        7.87%        79.7%        9.34%
+224    3.09%        5.92%        81.34%       9.65%
+238    3.09%        4.78%        82.29%       9.84%
+252    3.09%        3.92%        82.98%       10.01%
+266    3.09%        3.44%        83.42%       10.05%
+280    3.09%        3.14%        83.67%       10.1%
+```
+This assumes no deaths, of course.
+
+As an example of how evolution works in the game, these are the monsters I saw after spawning on a new world with default evolution (4), advancing time by 200 days, and then teleporting into a random city block:
+* basic zombie types: 1 zombie child, 3 zombies, 1 skeleton, 1 tough zombie, 2 crawling zombies
+* evolved zombie types: 1 hulking horror, 4 zombie hunters, 1 slavering biter, 1 shady zombie, 1 smoker zombie, 2 grappler zombies, 1 kevlar zombie, 1 shriekling, 1 corrosive zombies, 2 listener zombies, 1 skull zombie, 1 bloated zombie, 1 incandescent husk
+
 # Buildings #
 ### Powered Buildings ###
 *Question*": Why doesn't CDDA have powered buildings like Bright Nights does?
@@ -166,7 +242,7 @@ It's trivially easy to set up a situation where the power source for a building 
 ```
 Each character represents 1 overmap terrain tile.  As the avatar (@) approaches his mansion/home base, the spotlight (S) enters the reality bubble and tries to draw power from the storage battery/generator (G) - which isn't in the reality bubble yet and doesn't exist.
 
-This is not great and something the senior developers would like to avoid.
+This is not great and something the senior developers would like to avoid.  Bright Night's solution doesn't solve this problem and has other limitations, so the senior developers want a better solution.
 
 Vehicles, unlike buildings, are entirely loaded into the reality bubble when any map square of the vehicle is in the reality bubble.  There is a long term plan to use the same logic to create powered buildings, but this is going to require a substantial overhaul of the map code and the vehicle code so it probably won't happen soon.
 
