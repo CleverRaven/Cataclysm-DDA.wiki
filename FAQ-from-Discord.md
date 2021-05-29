@@ -30,15 +30,15 @@ If you're using the 'CDDA Game Launcher' and it's generating errors (which it of
 
 Some Windows anti-virus programs will incorrectly report the launcher as a virus or trojan.  As far as the senior developers can tell, those reports are completely incorrect and it's safe to run the launcher.
 
-*Question*: I used the launcher to update my mods, but now I'm getting errors when I run the game and people are telling me it's because my mods aren't up to date.  What gives?
+**Question**: I used the launcher to update my mods, but now I'm getting errors when I run the game and people are telling me it's because my mods aren't up to date.  What gives?
 
-*Answers*
+**Answers**
 
 You really should complain at https://github.com/remyroy/CDDA-Game-Launcher/issues.  I don't use the launcher.  But as I understand it, the launcher keeps a cache of 3rd-party mods that is irregularly updated at best.  When you update your 3rd-party mods with the launcher, it grabs the updates from that cache, even if the mod's author has updated it more recently.
 
-*Question*: So if the launcher isn't well supported, how can I update my game without using it?
+**Question**: So if the launcher isn't well supported, how can I update my game without using it?
 
-*Answers*
+**Answers**
 
 To manually update your game while preserving saves and settings, download and install the latest experimental version, then copy your saves and settings folders to the new directory.  If you have mods installed, also copy (without overwriting) your mods folder.
 
@@ -106,9 +106,9 @@ So if you're using a murdersaw with 180 move cost, and fighting a zombie that at
 So the zombie gets a few more strikes than you do over 10 seconds.
 
 ### Bows and Arrows ###
-*Question*: Why do bows and arrows suck so much?  Everyone knows a bow can propel an arrow through steel plate and kill a buffalo!
+**Question**: Why do bows and arrows suck so much?  Everyone knows a bow can propel an arrow through steel plate and kill a buffalo!
 
-*Answers*
+**Answers**
 1. Historically, CDDA has based ranged weapon damage on the square root of energy in Joules.  This is fine and gives us an acceptable curve with pistols clustering nicely around 20-25 damage, a jump to low caliber rifles around 40-50 and then some clustering as power goes up, and finally topping out at .50 BMG and other big rounds.
 2. After the last 4 arrow reworks that failed for various reasons, Kevin got pissed and decided to whip them into something resembling shape.  The senior devs did some research, looked up draw weights and delivered energy for a bunch of bows, checked hunting regulations to see the expectations for what an arrow fired from a hunting bow could be reasonably expected to kill, and such.
 3. Arrows sucked because a high end bow is delivering maybe 200 J and that meant a base damage of 14.
@@ -119,19 +119,21 @@ So the zombie gets a few more strikes than you do over 10 seconds.
 Now at this point, something like half the player community doesn't like the arrow solution that Kevin came up with. 
 But telling the rest of the senior devs isn't helpful.  You need to review Kevin's research and convince him that things need to changed.  Otherwise, "[Kevin] will take great pleasure in only ever changing minor issues around the periphery of those complaints."  (that's a direct quote from a DM discussing this FAQ answer.)
 
-### Mutations ###
-*Question*: My mutant has wings.  Why can't he fly?
+Furthermore, the senior developers have talked to people who are obsessives on the subject of historical armor and done some research.  Actual English war bows with 150+ lb draw weights and 150+ Joules of delivered energy couldn't reliably pierce military grade chain mail armor, much less actual steel plate.  A hobbyist bow made from random pieces of unseasoned wood and drawn out to maybe 80 lbs is going to do worse.  The way that arrows completely fail in the presence of even mild amounts of armor is intentional.  It may be possible to convince the developers that they're wrong about this, but it's going to be difficult and require a lot of research and reliable sources.
 
-*Answers*
+### Mutations ###
+**Question**: My mutant has wings.  Why can't he fly?
+
+**Answers**
 
 Lots of animals (such as ostriches) have wings, but do not have the limb strength and wing span to generate sufficient aerodynamic lift to get their weight above ground.  The largest flying birds weigh maybe 40 lbs and have huge wings.  Your mutant weighs at least 3 times as much and does not have have enormously huge wings, so you can't fly.
 
 Separately, Kevin has not been satisfied with the proposed user interface for personal flight, and doesn't like the proposed costs for personal flight.  Being able to fly, in the current game, gives a mutant an amazing ability to avoid obstacles.  Until Kevin is satisfied with the UI and trade-offs and challenges of being able to fly, mutants will not be allowed to fly.
 
 ### CBMs ###
-*Question*: Why was CBM power storage capped at 2,300 battery charges?
+**Question**: Why was CBM power storage capped at 2,300 battery charges?
 
-*Answers*
+**Answers**
 
 The new code limit for CBM power storage is influenced by a few things:
 1. We want mJ accuracy on CBM power usage because a lot of CBMs would draw mW of power
@@ -141,9 +143,9 @@ The new code limit for CBM power storage is influenced by a few things:
 
 # Items #
 ### Books ###
-*Question*: What do the book colors mean?
+**Question**: What do the book colors mean?
 
-*Answers* (by LaSagnyanFerret)
+**Answers** (by LaSagnyanFerret)
 
 Book colors:
 * Red = You haven't read it at all.
@@ -158,9 +160,9 @@ Book recipe colors:
 * White = You already know the recipe, and do not need the book to craft it.
 
 ### Guns ###
-*Question*: What do the gun colors mean?
+**Question**: What do the gun colors mean?
 
-*Answers* (by XygenSS_)
+**Answers** (by XygenSS_)
 
 Gun colors
 * Green = the gun has available loose ammo, or a filled external magazine, in your avatar's inventory
@@ -179,9 +181,9 @@ Ammunition colors
 
 # Maps and the Reality Bubble #
 ### Map Terms ###
-*Question*: What's an overmap terrain tile and overmap buffer?
+**Question**: What's an overmap terrain tile and overmap buffer?
 
-*Answers*
+**Answers**
 1. The local map is main map that your avatar moves around.  Each square of movement is called a "map square" and that's the smallest unit of map terrain that CDDA currently supports.
 2. The area map that comes up when you hit `M` by default is the "overmap".
 3. Each square of movement on the over is an "overmap terrain tile" and covers an area of 24x24 map squares.
@@ -189,18 +191,18 @@ Ammunition colors
 5. All of the overmap buffers in a single game world are stored in the "overmap", which is currently the largest unit of map terrain that CDDA supports.  There are some plans to create a larger storage unit (possibly the "universe") to allow swapping between two different overmaps to allow for dimensional travel.
 
 ### The Reality Bubble ###
-*Question*: What's the reality bubble?  How big is it?  How can I make it bigger?
+**Question**: What's the reality bubble?  How big is it?  How can I make it bigger?
 
-*Answers*
+**Answers**
 1. At any time, the CDDA game engine only loads and simulates the overmap terrain tile that your avatar is currently at, as well as two additional overmap terrain tiles in every direction for a 5x5 square of overmap terrain tiles or 120 map squares.  This is the "reality bubble".  Things outside the reality bubble generally don't exist and can't move or interact with the game.  As your avatar moves around the local map, overamp terrain tiles are unloaded from the reality bubble and saved behind you, and new overmap terrain tiles are loaded or created into the reality bubble.
 2. The size of the reality bubble is fixed when CDDA is created.  If you can [compile the game yourself](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/COMPILING/COMPILING.md), you can change the [MAPSIZE constant](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/src/game_constants.h#L32) to get a larger reality bubble.  The current size of the reality bubble was chosen because there is a huge amount of data associated with the reality bubble and the size of that data increases with the square of MAPSIZE.  CDDA intentionally supports some fairly old and low memory systems, but if you have a new and fast computer with a lot of memory, you can try increasing that number.  This is not well tested.
 3. A few things are simulated outside of reality bubble, such as horde movement.  Many things, including vehicle power production and drain, food rot, plant growth, and animal reproduction, are "caught up" for elapsed time when loaded into the reality bubble.
 4. Long term, there is a plan to increase the size of the reality bubble for everyone.  Unfortunately, this is a complicated technical question that is going to require the attention of many senior developers working together over an extended period.
 
 ### Z-levels ###
-*Question*: What's a z-level?  Why did the option to disable z-levels get removed?
+**Question**: What's a z-level?  Why did the option to disable z-levels get removed?
 
-*Answers*
+***Answers**
 
 The reality bubble is divided into vertical levels called z-levels.  Each z-level is the floor of a building (roughly 14 ft or 4 m tall).  There are 21 z-levels in the reality bubble, 11 above ground (including the ground level or z-level 0) and 10 below ground.  The many z-levels contribute to the large size of the memory associated with reality bubble.
 
@@ -209,9 +211,9 @@ In versions 0.E and earlier, it was possible to disable z-levels.  With z-levels
 A new feature for 0.F is ground vehicle ramps, which allow ground vehicles to move from one z-level to another by driving up or down a ramp.  The design of ground vehicle ramps requires that z-levels be enabled, and does or is going to enable other gameplay changes like boats that can pass under ramps, vehicles with 2 z-levels such as double-decker busses, and elevated terrain such as hills.  Extensive performance tuning was done by expert developers before the release of 0.F, and in general 0.F should perform faster with z-levels enabled than 0.E does without z-levels.
 
 ### Zombie Hordes ###
-*Question*: What is the wandering hordes setting and how does it work?  What happened to the "wander spawns" setting?
+**Question**: What is the wandering hordes setting and how does it work?  What happened to the "wander spawns" setting?
 
-*Answers* (from esoterist)
+**Answers** (from esoterist)
 
 The "Wander Spawns" setting was renamed "Wandering Hordes"
 
@@ -225,47 +227,48 @@ Hordes can be attracted to sound, but sound only impacts hordes very briefly bef
 
 Note: This is not how the senior devs want hordes to work, it's just an old legacy 'works for now' system.  The plan is for something more nuanced that does in fact properly understand obstacles, barriers, and sometimes does things that can be mistaken for active intelligence. The gap in desired behavior vs current behavior (and the fact zombies will happily teleport through walls in the current incarnation) is why the setting defaults to "off".
 
-*Question*: Do zombie masters have any effect on how hordes move?
+**Question**: Do zombie masters have any effect on how hordes move?
 
-*Answers*
+**Answers**
 
 Not at this time.  Future horde logic will let lieutenant tier enemies (such as zombie masters) organize and command zombies, but it is not currently implemented.
 
-# Monsters *
+# Monsters #
 ### Zombie Evolution ###
-*Question*: How does zombie evolution work?
+**Question**: How does zombie evolution work?
 
-*Answers*
+**Answers**
 
 Each zombies has half_life field that influences when they evolve, and a list of possible new zombies they can evolve into.  50% of zombies will change to their first upgrade within evolution scaling factor * half_life days, but each zombie type has a separate evolution timer.  When a monster is created and it can upgrade, it flips a coin to see if it will upgrade within the first cycle.  If it does, it uses a linear random number generator to pick a day within that cycle and records that day.  If not, it flips another coin to see if it will upgrade in the second cycle and repeats the process.  After 5 coin flips, the monster gives up and will never upgrade.  When a monster is loaded onto a map, it checks if the current day is greater than its upgrade day, and if it is, it upgrades (and becomes a newly created monster than repeats the process of checking if it can upgrade).
 
 If you're playing at the default evolution rate of 4, half of the skeletons will become skeletal brutes within 60 days, but it's a linear chance within that range.  So of a population of 100 skeletons on day 1, you'd expect to see maybe 1 skeletal brute, but you could get 0 or 3. But zombies and tough zombies have a half-life of 14, and would get 50% evolution within 56 days, and zombie firemen don't evolve at all.
 
 As a further example of how monster evolution works, say there are 4 types of monsters: squires, knights, lords, and paladins.  (These are hypothetical monsters for this example and don't exist in game.)  Squires upgrade into knights on a 28 day halflife, and knights involve lords on a 42 day halflife or paladins on a 42 day halflife with a 14 day spacer.  This is the population density of the various types over time:
-```
-Day    squires      knights      lords        paladins
-0      100.0%       0.0%         0.0%         0.0%
-14     75.45%       24.55%       0.0%         0.0%
-28     50.85%       49.15%       0.0%         0.0%
-42     37.82%       62.18%       0.0%         0.0%
-56     24.67%       73.78%       1.55%        0.0%
-70     18.59%       74.22%       6.95%        0.24%
-84     12.74%       70.43%       15.88%       0.95%
-98     9.45%        61.81%       26.83%       1.91%
-112    6.28%        52.62%       37.68%       3.42%
-126    4.66%        42.78%       47.92%       4.64%
-140    3.09%        34.79%       56.25%       5.87%
-154    3.09%        26.96%       63.06%       6.89%
-168    3.09%        20.33%       68.9%        7.68%
-182    3.09%        14.82%       73.64%       8.45%
-196    3.09%        10.92%       77.07%       8.92%
-210    3.09%        7.87%        79.7%        9.34%
-224    3.09%        5.92%        81.34%       9.65%
-238    3.09%        4.78%        82.29%       9.84%
-252    3.09%        3.92%        82.98%       10.01%
-266    3.09%        3.44%        83.42%       10.05%
-280    3.09%        3.14%        83.67%       10.1%
-```
+
+|Day  |  squires   |   knights  |    lords    |    paladins |
+| --- | :---: | :---: | :---: | :---: |
+|0   |   100.0%  |     0.0%     |    0.0%     |    0.0% |
+|14  |   75.45%  |     24.55%   |    0.0%     |    0.0% |
+|28  |   50.85%  |     49.15%   |    0.0%     |    0.0% |
+|42  |   37.82%  |     62.18%   |    0.0%     |    0.0% |
+|56  |   24.67%  |     73.78%   |    1.55%    |    0.0% |
+|70  |   18.59%  |     74.22%   |    6.95%    |    0.24% |
+|84  |   12.74%  |     70.43%   |    15.88%   |    0.95% |
+|98  |   9.45%   |     61.81%   |    26.83%   |    1.91% |
+|112 |   6.28%   |     52.62%   |    37.68%   |    3.42% |
+|126 |   4.66%   |     42.78%   |    47.92%   |    4.64% |
+|140 |   3.09%   |     34.79%   |    56.25%   |    5.87% | 
+|154 |   3.09%   |     26.96%   |    63.06%   |    6.89% |
+|168 |   3.09%   |     20.33%   |    68.9%    |    7.68% |
+|182 |   3.09%   |     14.82%   |    73.64%   |    8.45% |
+|196 |   3.09%   |     10.92%   |    77.07%   |    8.92% |
+|210 |   3.09%   |     7.87%    |    79.7%    |    9.34% |
+|224 |   3.09%   |     5.92%    |    81.34%   |    9.65% |
+|238 |   3.09%   |     4.78%    |    82.29%   |    9.84% |
+|252 |   3.09%   |     3.92%    |    82.98%   |    10.01% |
+|266 |   3.09%   |     3.44%    |    83.42%   |    10.05% |
+|280 |   3.09%   |     3.14%    |    83.67%   |    10.1% |
+ 
 This assumes no deaths, of course.
 
 As an example of how evolution works in the game, these are the monsters I saw after spawning on a new world with default evolution (4), advancing time by 200 days, and then teleporting into a random city block:
@@ -274,9 +277,9 @@ As an example of how evolution works in the game, these are the monsters I saw a
 
 # Buildings #
 ### Powered Buildings ###
-*Question*": Why doesn't CDDA have powered buildings like Bright Nights does?
+**Question**": Why doesn't CDDA have powered buildings like Bright Nights does?
 
-*Answers*
+**Answers**
 
 It's trivially easy to set up a situation where the power source for a building isn't in the reality bubble, but something that depends on that power source is.  See the diagram below:
 ```
@@ -297,9 +300,9 @@ Vehicles, unlike buildings, are entirely loaded into the reality bubble when any
 
 # Vehicles #
 ### Fuel Consumption ###
-*Question*: How does vehicle fuel consumption work?  What does "drain" mean and what units is it measured in?
+**Question**: How does vehicle fuel consumption work?  What does "drain" mean and what units is it measured in?
 
-*Answers*
+**Answers**
 
 All vehicle power values are measured in Watts.  For Americans, a Watt is about 1/750th of a HP, so a motorcycle alternator with a drain of 740 W consumes 1 HP of motive power from the engine it is mounted on.
 
@@ -312,37 +315,37 @@ Determining the amount of motive power an engine requires to do some action is t
 Alternators consume a fixed power: 750 W for motorcycle alternators, 1,500 W for car alternators, and 2,250 W for truck alternators.  Divide total alternator power by engine power to get engine load, as above, which can't be below 1% of the engine load - so running a motorcycle alternator on a 150,000 W 4-cylinder engine is inefficient.  Otherwise, you can put all 3 normal alternators on a 0.4L lawnmower engine and those plus a 7.5 kW generator on a large 1-cylinder engine.
 
 ### Vehicle collisions ###
-*Question*: How do vehicles take damage in collision?  How should I design a vehicle to minimize damage in collisions?
+**Question**: How do vehicles take damage in collision?  How should I design a vehicle to minimize damage in collisions?
 
-*Answers*
+**Answers**
 
-When a vehicle collides with something, damage occurs at the vehicle square where the collision happens.  The damage is proportional to speed and mass of the colliding objects, and armor protects normally.  Any non-armor parts on the colliding square may get damaged.
+When a vehicle collides with something, damage occurs at the vehicle square where the collision happens.  The damage is proportional to speed and mass of the colliding objects, and armor protects normally.  Any non-armor parts on the colliding square may get damaged, starting with the frame part.  Each part's damage resistance reduces the damage, which is then applied to the part's durability (HP) and if the part is reduced to 0 durability, the remaining damage continues on to other another part at the same location.
 
-The damage is then converted to "shock damage", which can affect every other square of the vehicle.  Shock damage is divided by the distance in squares from the collision square to the relevant vehicle square.  Most armor does not protect against shock damage, but shock absorbers do, but only for the vehicle square with the shock absorber (not including the frame itself).  Shock damage that continue past a shock absorber is not reduced for the later tiles: shock absorbers protect only the vehicle square they are mounted on, and no other vehicle squares.
+The original damage is then converted to "shock damage", which can affect every other square of the vehicle.  Shock damage is divided by the distance in squares from the collision square to the relevant vehicle square.  Most armor does not protect against shock damage, but shock absorbers do, but only for the vehicle square with the shock absorber (not including the frame itself).  Shock damage is applied equally to every part on a square, reduced for that part by the part's damage resistance.  Shock damage that continues past a shock absorber is not reduced for the later tiles: shock absorbers protect only the vehicle square they are mounted on, and no other vehicle squares.
 
 In testing, a shock absorber completely prevented damage to fragile components 1 square away from an impact at a low speed (20 mph) and didn't reduce the damage enough at a moderate speed (40 mph).  So they help, but you still need to collide carefully.
 
 Some vehicle parts such as rams, spikes, and shredders do extra damage to the thing the vehicle collides with if they're at the point of impact, and ram plates count as armor during the initial collision, though not for shock damage.  Ram plates are easier to install than armor plating of the same type and are slightly tougher, so they're a good idea if you plan to slam into things a lot.  However, repeated high speed collisions are going to damage your vehicle, no matter how tough it is.  Lower speed collisions help reduce the damage.
 
 ### Flight training and building aircraft ###
-*Question*: Since my survivor can build an armored vehicle from scrap metal and learn to hack military computers in a few months, why can't my survivor learn to fly a helicopter without any instruction or build a new helicopter from scrap metal?
+**Question**: Since my survivor can build an armored vehicle from scrap metal and learn to hack military computers in a few months, why can't my survivor learn to fly a helicopter without any instruction or build a new helicopter from scrap metal?
 
-*Answers* (from mlangsdorf, the current vehicles maintainer)
+**Answers** (by mlangsdorf, the current vehicles maintainer)
 1. The fact that you can do [other unrealistic things in the game does not influence my decision or Kevin's decision to not let do the unrealistic thing](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Frequently-Made-Suggestions#Failed_Rationalizations) of self-teaching yourself to fly without crashing or building an aircraft without extensive flight testing (and crashing).
 2. I totally support the idea that you should be able to build your own aircraft, if you're willing to take the high risk of a structural or mechanical design flaw, miscalculated balance, improper part installation, or any of the other myriad things that cause test aircraft to crash when they're being test flown.
 3. I have not written and do not plan to write the code to support test flights.  But hey, if this is something you want to do and you know how to program, give me a shout and I'll be happy to mentor you.
 4. I firmly believe that self-teaching yourself how to fly by playing 100+ hours of MSFS 8 on a private pilot's computer rig is a completely inadequate way of preparing for a private pilot's license.  However, after the Cataclysm, it's probably your best option and it at least gives you a fair chance of not crashing the first time you encounter a power-on airflow stall.
 5. I have not written and do not plan to write the code to support learning via playing MSFS.  But hey, if this is something you want to do and you know how to program, give me a shout and I'll be happy to mentor you.
 6. Military flight simulators are 1000x times as complex as MSFS8 and require significantly more infrastructure and power.  They are not a feasible solution for your learning-to-fly-after-the-Cataclysm needs to so please stop mentioning.
-7. If you really don't like my ideas, you're welcome to convince Kevin that you'd be a better vehicle maintainer than I am.  But failing that, these are my general requirements for a general solution.
+7. If you really don't like my ideas, you're welcome to convince Kevin that you'd be a better vehicle maintainer than I am and then you can decide how flying vehicle design and repair should work.  But failing that, these are my general requirements for a general solution.
 
 I tried to get a private pilot's license as a teenager, and I'm familiar with the requirements and challenges of flying a small plane.  My brother was also a Power and Airframes licensed helicopter mechanic for 20 years, and *would not shut up about it*, so I know a little about the mechanic side of maintaining helicopters.  Finally, as part of researching the topic of untrained experimenters building aircraft, I've read up on the experiences of the early aircraft pioneers like the Wright brothers, Sikorsky, Voight, etc.  They all crashed, a lot, often for extremely surprising reasons, while learning to fly and learning to design and build their own aircraft.
 
 ### Alternators and Foot Pedals ###
-*Question*: I was reading a guide and it said my avatar could put a truck alternator, a car alternator, and a motorbike alternator on a stationary bike and pedal while crafting and generate plenty of electrical power for my base.  But I tried that and my avatar can't do that at all!  What's going on?
+**Question**: I was reading a guide and it said my avatar could put a truck alternator, a car alternator, and a motorbike alternator on a stationary bike and pedal while crafting and generate plenty of electrical power for my base.  But I tried that and my avatar can't do that at all!  What's going on?
 
-*Answers*
-* On current (0.E+) experimentals, alternators draw 75 W, 746 W, 1492 W, 2238 W, or 10444 W, with draw increasing in size from bicycle alternator to 7.5 kW generator.
+**Answers** (by mlangsdorf, the current vehicles maintainer)
+* On current (0.E+) experimentals and in 0.F or later stable versions, alternators draw 75 W, 746 W, 1492 W, 2238 W, or 10444 W, with draw increasing in size from bicycle alternator to 7.5 kW generator.
 * Foot pedals provide 360 W + 60 W per point of strength over 8.
 
 So if you're less than ST 15 and using anything other than a bicycle alternator, you're not going to be able to move the pedals against the resistance of the alternator.  (You need ST 39+ to crank a motorcycle alternator without need to worry about immediately passing out from the effort, but that's a separate concern.)
