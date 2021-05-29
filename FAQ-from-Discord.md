@@ -15,6 +15,33 @@ Those mods promptly left and formed a new fan/chat oriented discord somewhat mor
 The new head mod for the old discord server is a notorious troll in the roguelike community, and because of that pretty much everyone immediately cut ties with the server. That server has steadily gone downhill under the moderation ideal of, "say anything that won't get our server dissolved by the discord admins, as long as a mod doesn't dislike what you have to say".
 
 # Launchers, mod packs, and optional content #
+### The (3rd-party) Launcher
+*Question*: What's with the 'CDDA Game Launcher' not working?
+
+*Answers*
+
+Some people, playing on Windows, use a launcher called the 'CDDA Game Launcher' to update CDDA and mods and to start this game.  This launcher is not maintained by the CleverRaven team (the senior developers for CDDA and authors of this FAQ) and is generally not used by them.  So there's not much that the senior developers can say about it.
+
+If you're using the 'CDDA Game Launcher' and it's generating errors (which it often does), your best recourse is report the bugs and request technical assistance at https://github.com/remyroy/CDDA-Game-Launcher/issues.
+
+*Question*: What's with my anti-virus program saying that the 'CDDA Game Launcher' is a virus or trojan?
+
+*Answers*
+
+Some Windows anti-virus programs will incorrectly report the launcher as a virus or trojan.  As far as the senior developers can tell, those reports are completely incorrect and it's safe to run the launcher.
+
+*Question*: I used the launcher to update my mods, but now I'm getting errors when I run the game and people are telling me it's because my mods aren't up to date.  What gives?
+
+*Answers*
+
+You really should complain at https://github.com/remyroy/CDDA-Game-Launcher/issues.  I don't use the launcher.  But as I understand it, the launcher keeps a cache of 3rd-party mods that is irregularly updated at best.  When you update your 3rd-party mods with the launcher, it grabs the updates from that cache, even if the mod's author has updated it more recently.
+
+*Question*: So if the launcher isn't well supported, how can I update my game without using it?
+
+*Answers*
+
+To manually update your game while preserving saves and settings, download and install the latest experimental version, then copy your saves and settings folders to the new directory.  If you have mods installed, also copy (without overwriting) your mods folder.
+
 ### Mods and Mod Packs ###
 *Question*: Is there any mod you recommend from Kenan's mod-pack?
 
@@ -142,9 +169,15 @@ Gun colors
 * Red = the gun doesn't have a filled external magazine at hand, but there is a compatible empty magazine in your avatar's inventory
 * Gray = the gun has no compatible ammo or magazine in your inventory
 
+Magazine colors
+* green = there is a compatible gun and compatible ammo in your avatar's inventory
+* red = there is a compatible gun but no matching ammo, or compatible ammo but no matching gun, in your avatar's inventory
+* gray = no compatible gun or ammo is in your avatar's inventory
 
-
-
+Ammunition colors
+* green = there is a compatible gun in your avatar's inventory
+* red = there is a compatible magazine, but no matching gun, in your avatar's inventory
+* gray = no compatible gun or magazine is in your avatar's inventory
 
 # Maps and the Reality Bubble #
 ### Map Terms ###
@@ -164,6 +197,18 @@ Gun colors
 1. At any time, the CDDA game engine only loads and simulates the overmap terrain tile that your avatar is currently at, as well as two additional overmap terrain tiles in every direction for a 5x5 square of overmap terrain tiles or 120 map squares.  This is the "reality bubble".  Things outside the reality bubble generally don't exist and can't move or interact with the game.  As your avatar moves around the local map, overamp terrain tiles are unloaded from the reality bubble and saved behind you, and new overmap terrain tiles are loaded or created into the reality bubble.
 2. The size of the reality bubble is fixed when CDDA is created.  If you can [compile the game yourself](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/COMPILING/COMPILING.md), you can change the [MAPSIZE constant](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/src/game_constants.h#L32) to get a larger reality bubble.  The current size of the reality bubble was chosen because there is a huge amount of data associated with the reality bubble and the size of that data increases with the square of MAPSIZE.  CDDA intentionally supports some fairly old and low memory systems, but if you have a new and fast computer with a lot of memory, you can try increasing that number.  This is not well tested.
 3. A few things are simulated outside of reality bubble, such as horde movement.  Many things, including vehicle power production and drain, food rot, plant growth, and animal reproduction, are "caught up" for elapsed time when loaded into the reality bubble.
+4. Long term, there is a plan to increase the size of the reality bubble for everyone.  Unfortunately, this is a complicated technical question that is going to require the attention of many senior developers working together over an extended period.
+
+### Z-levels ###
+*Question*: What's a z-level?  Why did the option to disable z-levels get removed?
+
+*Answers*
+
+The reality bubble is divided into vertical levels called z-levels.  Each z-level is the floor of a building (roughly 14 ft or 4 m tall).  There are 21 z-levels in the reality bubble, 11 above ground (including the ground level or z-level 0) and 10 below ground.  The many z-levels contribute to the large size of the memory associated with reality bubble.
+
+In versions 0.E and earlier, it was possible to disable z-levels.  With z-levels disabled, the reality bubble only included the z-level the avatar was currently at - things on different levels ceased to exist.  It was literally possible to escape zombies by running up or down a set of stairs.  Disabling z-levels was a popular option for players on low performance computers, since the computer might have to only simulate a few monsters and NPCs on the current z-level instead of many more spread across 21 z-levels.  This option was removed for the 0.F release.
+
+A new feature for 0.F is ground vehicle ramps, which allow ground vehicles to move from one z-level to another by driving up or down a ramp.  The design of ground vehicle ramps requires that z-levels be enabled, and does or is going to enable other gameplay changes like boats that can pass under ramps, vehicles with 2 z-levels such as double-decker busses, and elevated terrain such as hills.  Extensive performance tuning was done by expert developers before the release of 0.F, and in general 0.F should perform faster with z-levels enabled than 0.E does without z-levels.
 
 ### Zombie Hordes ###
 *Question*: What is the wandering hordes setting and how does it work?  What happened to the "wander spawns" setting?
