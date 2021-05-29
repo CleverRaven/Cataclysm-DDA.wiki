@@ -2,11 +2,11 @@ This is a page of frequently asked questions (FAQs) from the Discord Development
 
 # Management and co ordination of the CDDA project #
 ### Discord Servers ###
-*Question*: What's with all the CDDA themed Discord servers?  Which ones are official and how do they differ?
+**Question**: What's with all the CDDA themed Discord servers?  Which ones are official and how do they differ?
 
-*Answers* (by Kevin Granade, project lead)
+**Answers** (by Kevin Granade, project lead)
 
-The first "CDDA discord" was not afiliated with the project in any way, and was only tenuously CDDA oriented, it was more of a random social club type chat server that happened to have some CDDA themed channels.  Over time it became steadily less friendly to the project, culminating in a bizarre incident where one of the mods screwed with the role settings for the CDDA developers for no apparent reason.  At that point we made the "Cataclysm: Dark Days Ahead" development server and development talk moved there.
+The first "CDDA discord" was not affiliated with the project in any way, and was only tenuously CDDA oriented, it was more of a random social club type chat server that happened to have some CDDA themed channels.  Over time it became steadily less friendly to the project, culminating in a bizarre incident where one of the mods screwed with the role settings for the CDDA developers for no apparent reason.  At that point we made the "Cataclysm: Dark Days Ahead" development server and development talk moved there.
 
 A bit later there was a bizarre incident where an apparently random member was muted on the server for being a jerk, then appealed to the server owner (who was almost completely absent from the server), who bizarrely made the random guy the new head mod and removed the moderation powers of most of the existing mods.
 
@@ -16,17 +16,17 @@ The new head mod for the old discord server is a notorious troll in the roguelik
 
 # Launchers, mod packs, and optional content #
 ### The (3rd-party) Launcher
-*Question*: What's with the 'CDDA Game Launcher' not working?
+**Question**: What's with the 'CDDA Game Launcher' not working?
 
-*Answers*
+**Answers**
 
 Some people, playing on Windows, use a launcher called the 'CDDA Game Launcher' to update CDDA and mods and to start this game.  This launcher is not maintained by the CleverRaven team (the senior developers for CDDA and authors of this FAQ) and is generally not used by them.  So there's not much that the senior developers can say about it.
 
 If you're using the 'CDDA Game Launcher' and it's generating errors (which it often does), your best recourse is report the bugs and request technical assistance at https://github.com/remyroy/CDDA-Game-Launcher/issues.
 
-*Question*: What's with my anti-virus program saying that the 'CDDA Game Launcher' is a virus or trojan?
+**Question**: What's with my anti-virus program saying that the 'CDDA Game Launcher' is a virus or trojan?
 
-*Answers*
+**Answers**
 
 Some Windows anti-virus programs will incorrectly report the launcher as a virus or trojan.  As far as the senior developers can tell, those reports are completely incorrect and it's safe to run the launcher.
 
@@ -43,18 +43,18 @@ You really should complain at https://github.com/remyroy/CDDA-Game-Launcher/issu
 To manually update your game while preserving saves and settings, download and install the latest experimental version, then copy your saves and settings folders to the new directory.  If you have mods installed, also copy (without overwriting) your mods folder.
 
 ### Mods and Mod Packs ###
-*Question*: Is there any mod you recommend from Kenan's mod-pack?
+**Question**: Is there any mod you recommend from Kenan's mod-pack?
 
-*Answers* (by Uplifted Mom Bun and Crow)
+**Answers** (by Uplifted Mom Bun and Crow)
 
 The popular ‘modpacks’ in CDDA have issues.  Their original purpose of having many 3rd party mods hosted in the same place, to be easily accessed and archived, and to be at least partially maintained to the point they can at least load was a great idea!  Having stuff preserved is always good, and the above reasoning is sound.  But issues arose:
 1. ‘Modpack’ itself is misleading.  They are repositories of mods you can pick from, but the way they’re advertised encourages visitors to enable everything and mod their game to death.  That's fine if that’s what they want to do, but ‘to death’ is not an exaggeration here and encouraging people to mod the game to instability isn’t great practice.  Some mods are flatly incompatible with another mod, and putting both of them in a modpack and implying that they should both be loaded at the same time only causes problems.
 2. The ‘maintenance’ provided is minimal, just to the point they don’t cause boot errors on load.  This is fine since you can’t expect one person to keep that many things up to date, but as systems change it falls apart.  E.g. Kenan’s pack advertises having an ‘up to date’ version of Blaze Mod.  But the ttuff in that one that isn’t in the new, in-repo, Blaze Industries version of the mod was cut for a reason — primarily stability, but also for using hacky workarounds, or trying to implement stuff that doesn’t even work.  Several mods are like this and have received no updates outside of band-aids for the launch errors.  Attached to this, the packs ‘save’ a lot of old mods without any curation.  Again, you can appreciate them saving things for legacy’s sake but those mods don’t work.  Some of these mods are old versions of packaged mods, or obsolete Locations mods that have since been merged with core.  Using a lot of these mods actively damages your game, by overwriting the clean core content with it’s buggier or incomplete older versions.  For instance, the old Boats mod was merged in the game before 0.D released, and the design and implementation of vehicle engines has changed dramatically since 0.D.  Using the old Boats mod with the old version of oars creates canoes that cannot move because their engine power is much too low.
 3. The repositories are fine, from a data perspective.  But recommending new players to blindly jump into them as Modpacks ends up diluting, damaging, and generally worsening the New Player Experience of CDDA.
 
-*Question*: Why are some mods included with the game and others not?  Why are there more mods that just add vanilla content?  Which should I use?
+**Question**: Why are some mods included with the game and others not?  Why are there more mods that just add vanilla content?  Which should I use?
 
-*Answers* (from Maddremor)
+**Answers** (from Maddremor)
 
 The thing with mods in CDDA that differs from most other (commercial) games is that there is no clear distinction between the developers and the community.  If a modder were to make a good piece of content, there is no reason to not just include it into the base game.  That's why there aren't really any mod that adds more vanilla style content.
 
@@ -69,9 +69,9 @@ This does not mean that you should never mod your game, but that you should know
 
 # Your character #
 ### Avatar ###
-*Question*: Why does this FAQ use "your avatar" to refer to my player character/toon/survivor?
+**Question**: Why does this FAQ use "your avatar" to refer to my player character/toon/survivor?
 
-*Answers*
+**Answers**
 
 CDDA (and the gaming industry generally) doesn't have a great set of terms for the in game entity representing the person playing the game.  The CDDA code base was really bad about this, with a `Character` class representing all human/mutant things in the game, a `player` class that was supposed to be the in game entity representing the person playing the game but in practice was just an enhanced `Character`, and an `NPC` class that was an enhanced `player` for game entities controlled by the computer's AI.  This confusion of classes and terms meant it was possible to say things like "the player can't control `player` here because the keyboard is locked" and that was bad.
 
@@ -84,26 +84,24 @@ There is an ongoing effort to redefine the terms and classes:
 ### Time and Ticks ###
 *Question*: How do ticks work? What does it mean to have 123 speed and a weapon with an attack cost of 167 ticks?  How does this interact with monsters?
 
-*Answers*
+**Answers**
 
 You get +100 (or whatever your speed is, but the default is 100) ticks at the start of each game turn (1 second).  When you perform an action, you lose ticks equal to the move cost of the action. when your move costs are below 0, your turn stops and monsters and NPCs can act.  You get a turn again when your net ticks is positive.  I don't believe you can gain more than 100 ticks, so waiting does not let you perform actions faster.
 
 So if you're using a murdersaw with 180 move cost, and fighting a zombie that attacks at 100 moves per attack and has speed 70, it looks something like:
 
-```
-Turn  Your Ticks      Monster Ticks   Activity
-      Start   End     Start   End
-1     100     -80     70      -30     You swing; zombie swings
-2     20      -160    40      -60     You swing; zombie swings
-3     -60     -60     10      -90     Zombie swings
-4     40      -140    -20     -20     You swing
-5     -40     -40     50      -50     Zombie swings
-6     60      -120    20      -80     You swing; zombie swings
-7     -20      -20    -10     -10     None
-8     80       -100   60      -40     You swing; zombie swings
-9     0        0      30      -70     Zombie swings
-10    100      -80    0        0      You swing
-```
+| Turn | Your Ticks Start | End | Monster Ticks Start | End | Activity |
+| --- | :---: | :---: | :---: | :---: | --- |
+|1   | 100   |  -80  |  70   |  -30  |  You swing; zombie swings |
+|2   | 20    | -160  | 40    | -60   |  You swing; zombie swings |
+|3   | -60   | -60   | 10    | -90   |  Zombie swings |
+|4   | 40    | -140  | -20   | -20   |  You swing |
+|5   | -40   | -40   | 50    | -50   |  Zombie swings | 
+|6   | 60    | -120  | 20    | -80   |  You swing; zombie swings |
+|7   | -20   |  -20  | -10   | -10   |  None |
+|8   | 80    |  -100 | 60    | -40   |  You swing; zombie swings | 
+|9   | 0     |  0    | 30    | -70   | Zombie swings  | 
+|10  | 100   |  -80  |  0    |   0   |   You swing |
 
 So the zombie gets a few more strikes than you do over 10 seconds.
 
