@@ -137,6 +137,12 @@ Book recipe colors:
 
 *Answers* (by XygenSS_)
 
+Gun colors
+* Green = the gun has available loose ammo, or a filled external magazine, in your avatar's inventory
+* Red = the gun doesn't have a filled external magazine at hand, but there is a compatible empty magazine in your avatar's inventory
+* Gray = the gun has no compatible ammo or magazine in your inventory
+
+
 
 
 
