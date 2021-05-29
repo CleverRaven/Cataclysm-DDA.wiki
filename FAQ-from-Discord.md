@@ -202,7 +202,7 @@ Ammunition colors
 ### Z-levels ###
 **Question**: What's a z-level?  Why did the option to disable z-levels get removed?
 
-***Answers**
+**Answers**
 
 The reality bubble is divided into vertical levels called z-levels.  Each z-level is the floor of a building (roughly 14 ft or 4 m tall).  There are 21 z-levels in the reality bubble, 11 above ground (including the ground level or z-level 0) and 10 below ground.  The many z-levels contribute to the large size of the memory associated with reality bubble.
 
