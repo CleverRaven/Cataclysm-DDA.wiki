@@ -86,7 +86,7 @@ There is an ongoing effort to redefine the terms and classes:
 
 **Answers**
 
-You get +100 (or whatever your speed is, but the default is 100) ticks at the start of each game turn (1 second).  When you perform an action, you lose ticks equal to the move cost of the action. when your move costs are below 0, your turn stops and monsters and NPCs can act.  You get a turn again when your net ticks is positive.  I don't believe you can gain more than 100 ticks, so waiting does not let you perform actions faster.
+You get +100 (or whatever your speed is, but the default is 100) ticks at the start of each game turn (1 second).  When you perform an action, you lose ticks equal to the move cost of the action.  When your available ticks are 0 or less, your turn stops and monsters and NPCs can act.  You get a turn again when your available ticks are positive, which may not be for several seconds if you perform an action costing several hundred ticks.  I don't believe you can ever have more than your initial speed in ticks, so waiting on one turn does not let you build up a reserve of ticks so you can act twice as fast on a future turn.  Also, waiting sets your available ticks to 0 and you refresh to your initial ticks on the next turn.
 
 So if you're using a murdersaw with 180 move cost, and fighting a zombie that attacks at 100 moves per attack and has speed 70, it looks something like:
 
