@@ -76,10 +76,16 @@ Broad categories are “This is already implemented”, “Someone is working on
 
 ;Craftable Automatic Weapons: mostly no
 :We limit crafting for the most part (exception, see cars) to things a single survivor with limited tools can create, and every reasonable plan for automatic action guns I’ve seen has required rather extensive tooling that’s not available to the survivor (metal folding/rolling machines, presses, drill presses).
-:The absolute closest thing to an automatic weapon I’ve been able to come up with that would be reasonable to craft is an old-school Gatling gun, and a motor for same to up the rounds per minute.
+:The absolute closest thing to an automatic weapon I’ve been able to come up with that would be reasonable to craft is an old-school Gatling gun, and a motor for same to up the rounds per second.
 :At some point in the future we might build up tooling to the point where automatic weapons manufacture becomes feasible, at that point we can revisit this.
 :For further discussion on the subject, see https://github.com/CleverRaven/Cataclysm-DDA/issues/10787
 ::Addendum, the Luty-pattern SMG, which should be craftable in dda: https://github.com/CleverRaven/Cataclysm-DDA/issues/22688
+
+;Crafting Smokeless powder and primers: yes but needs work
+:Crafting basic smokeless powder is mostly a long, finicky, and tedious process with a mild risk of the powder prematurely detonating.  Having the avatar craft is tricky, because it's something like 2 weeks of tedious tasks that take about an hour/day but can't be done faster, followed by a few hours of grinding nitroglycerin-soaked cotton into powder without exploding.  The current CDDA crafting system can neither handle the repeated soaking/washing cycle, nor the risk of catastrophic failure when grinding.  Upgrading the crafting system to handle those things would be possible, but no one is currently volunteering to do the work.
+:As at alternate solution, faction camps have a mechanism to send an NPC off on a long and risky task, and have them either die or come back after the task is completed.  NPCs don't get bored doing tedious crafting tasks, and crafting recipes can be marked as NPC only.  Someone could write a gunpowder mill faction camp expansion and the associated recipes, and there's a good chance that it would be accepted into the game.
+:Crafting primers is a different set of challenges.  Primers are mildly unstable primary explosives and the risk of catastrophic explosive failure is a lot higher (and the explosions are worse).  Obviously, people historically made primers by hand, but sensible people prefer that only trained chemists do the work.  If someone wants to add a system for catastrophic explosive failures on crafting, a recipe for crafting primers might be accepted.  Alternately, skilled/proficient NPCs could craft gunpowder using the gunpowder mill faction camp expansion.
+:People have suggested various field expedients for making smokeless powder and primers.  Their research is interesting (and sometimes terrifying) but until there is either a system in place for extremely negative consequences on crafting failures or a system for skilled NPCs to craft this stuff, the field expedients are not going to be accepted, either.
 
 ;Disassemble guns into components for repair or reassembly into new guns: mod only
 :This is not an issue with how things could or should work and more of an issue with extremely poor return on investment.
