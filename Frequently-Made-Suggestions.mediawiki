@@ -55,6 +55,9 @@ Broad categories are “This is already implemented”, “Someone is working on
 :Savescumming is not a normal part of the game, and there is no intention of ever adding features that facilitate it, like auto-backup of saves, tracking multiple saves, or the like.
 
 === Player abilities ===
+;Dying and coming back as an NPC from your faction: Yes, with caveats
+:I’m 100% fine having a game mode available where this happens.  However, at least in the current state of development, it’s way too easy to accumulate NPC followers and end up becoming effectively immortal.  Thus trivializes a lot of aspects of the game and encouraging even more reckless behavior so things would need to be done to make it more difficult to acquire NPC followers, or at least NPC followers that you could switch to when you died.
+
 ;Psychic powers: mod only
 :Not happening, it simply doesn’t fit the theme of the game.
 :However, we’d be happy to have support for it in the code so that a mod can have psychic powers.
