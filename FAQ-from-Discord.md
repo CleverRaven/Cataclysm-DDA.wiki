@@ -1,5 +1,7 @@
 This is a page of frequently asked questions (FAQs) from the Discord Development server and their answers.  Most of the questions are focused on player concerns, but the answers often involve either developer insight into the logic of the game, or the development history as to why a certain feature is the way it is.
 
+See also the [Frequently Made Suggestions](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Frequently-Made-Suggestions), which have some overlap with these questions.
+
 # Management and co ordination of the CDDA project #
 ### Discord Servers ###
 **Question**: What's with all the CDDA themed Discord servers?  Which ones are official and how do they differ?
