@@ -105,21 +105,6 @@ So if you're using a murdersaw with 180 move cost, and fighting a zombie that at
 
 So the zombie gets a few more strikes than you do over 10 seconds.
 
-### Bows and Arrows ###
-**Question**: Why do bows and arrows suck so much?  Everyone knows a bow can propel an arrow through steel plate and kill a buffalo!
-
-**Answers**
-1. Historically, CDDA has based ranged weapon damage on the square root of energy in Joules.  This is fine and gives us an acceptable curve with pistols clustering nicely around 20-25 damage, a jump to low caliber rifles around 40-50 and then some clustering as power goes up, and finally topping out at .50 BMG and other big rounds.
-2. After the last 4 arrow reworks that failed for various reasons, Kevin got pissed and decided to whip them into something resembling shape.  The senior devs did some research, looked up draw weights and delivered energy for a bunch of bows, checked hunting regulations to see the expectations for what an arrow fired from a hunting bow could be reasonably expected to kill, and such.
-3. Arrows sucked because a high end bow is delivering maybe 200 J and that meant a base damage of 14.
-4. Someone presented a well-researched and argued paper that said that arrows do damage out of proportion with their delivered energy, for various reasons dealing with how they are moderate energy, high momentum attacks compared to bullets being high energy, low momentum attacks.  The senior devs reflected on this paper and concluded that the pure energy model worked okay for bullets but poorly for arrows.
-5. Kevin did some more research and concluded (basically correctly AFAICT) that arrows cause serious injury by two methods: incapacitation after penetrating a vital organ and blood loss.  An arrow needs to penetrate reasonably deep to hit vital organs, and arrows don't penetrate deep enough against things that are well armored or really big or whatever.  Arrows can still cause blood loss on a shallow wound.
-6. After some experimentation, Kevin came up with the current low damage, high critical hit models which matched his expectations from his research.  You can kill a feral hog with an arrow, but you either need to get a precise shot to the vitals or wait for it to bleed out.
-
-Now at this point, something like half the player community doesn't like the arrow solution that Kevin came up with. 
-But telling the rest of the senior devs isn't helpful.  You need to review Kevin's research and convince him that things need to changed.  Otherwise, "[Kevin] will take great pleasure in only ever changing minor issues around the periphery of those complaints."  (that's a direct quote from a DM discussing this FAQ answer.)
-
-Furthermore, the senior developers have talked to people who are obsessives on the subject of historical armor and done some research.  Actual English war bows with 150+ lb draw weights and 150+ Joules of delivered energy couldn't reliably pierce military grade chain mail armor, much less actual steel plate.  A hobbyist bow made from random pieces of unseasoned wood and drawn out to maybe 80 lbs is going to do worse.  The way that arrows completely fail in the presence of even mild amounts of armor is intentional.  It may be possible to convince the developers that they're wrong about this, but it's going to be difficult and require a lot of research and reliable sources.
 
 ### Mutations ###
 **Question**: My mutant has wings.  Why can't he fly?
@@ -142,6 +127,44 @@ The new code limit for CBM power storage is influenced by a few things:
 4. 2.2 kJ is a reasonable approximation of the power you could store if you did stick reasonably efficient batteries just about everywhere in your body
 
 # Items #
+### Bows and Arrows ###
+**Question**: Why do bows and arrows suck so much?  Everyone knows a bow can propel an arrow through steel plate and kill a buffalo!
+
+**Answers**
+1. Historically, CDDA has based ranged weapon damage on the square root of energy in Joules.  This is fine and gives us an acceptable curve with pistols clustering nicely around 20-25 damage, a jump to low caliber rifles around 40-50 and then some clustering as power goes up, and finally topping out at .50 BMG and other big rounds.
+2. After the last 4 arrow reworks that failed for various reasons, Kevin got pissed and decided to whip them into something resembling shape.  The senior devs did some research, looked up draw weights and delivered energy for a bunch of bows, checked hunting regulations to see the expectations for what an arrow fired from a hunting bow could be reasonably expected to kill, and such.
+3. Arrows sucked because a high end bow is delivering maybe 200 J and that meant a base damage of 14.
+4. Someone presented a well-researched and argued paper that said that arrows do damage out of proportion with their delivered energy, for various reasons dealing with how they are moderate energy, high momentum attacks compared to bullets being high energy, low momentum attacks.  The senior devs reflected on this paper and concluded that the pure energy model worked okay for bullets but poorly for arrows.
+5. Kevin did some more research and concluded (basically correctly AFAICT) that arrows cause serious injury by two methods: incapacitation after penetrating a vital organ and blood loss.  An arrow needs to penetrate reasonably deep to hit vital organs, and arrows don't penetrate deep enough against things that are well armored or really big or whatever.  Arrows can still cause blood loss on a shallow wound.
+6. After some experimentation, Kevin came up with the current low damage, high critical hit models which matched his expectations from his research.  You can kill a feral hog with an arrow, but you either need to get a precise shot to the vitals or wait for it to bleed out.
+
+Now at this point, something like half the player community doesn't like the arrow solution that Kevin came up with. 
+But telling the rest of the senior devs isn't helpful.  You need to review Kevin's research and convince him that things need to changed.  Otherwise, "[Kevin] will take great pleasure in only ever changing minor issues around the periphery of those complaints."  (that's a direct quote from a DM discussing this FAQ answer.)
+
+Furthermore, the senior developers have talked to people who are obsessives on the subject of historical armor and done some research.  Actual English war bows with 150+ lb draw weights and 150+ Joules of delivered energy couldn't reliably pierce military grade chain mail armor, much less actual steel plate.  A hobbyist bow made from random pieces of unseasoned wood and drawn out to maybe 80 lbs is going to do worse.  The way that arrows completely fail in the presence of even mild amounts of armor is intentional.  It may be possible to convince the developers that they're wrong about this, but it's going to be difficult and require a lot of research and reliable sources.
+
+**Question**: Why does it take so much strength to use the good bows?  Historical English archers could not have been Olympic bodybuilders!
+
+**Answers**
+
+The [*Mary Rose*](https://en.wikipedia.org/wiki/Mary_Rose) was an English warship that sunk in 1545 and salvaged in the 1980s.  Preserved English warbows were recovered from the wreck, and the average draw strength of those bows was upwards of 150 lbs.  So yes, historical English archers could more or less curl 75 lbs with each arm.
+
+Long term, Kevin would be willing to add some archery proficiencies that would lower the strength requirements of bows slightly.  But it historically took a decade or more of strength training for someone to be able to use an English warbow, so high end bow strength requirements are going to move from "Olympic weighlifter" to "Olympic athlete with a lot of training."
+
+**Question**: Why does the compound greatbow do less damage than the modern compound hunting bow?  The greatbow has a strength requirement of 15, the hunting bow only requires 11!
+
+**Answers**
+
+The amount of energy a bow delivers to an arrow depends on a lot of factors, but the two most important ones are the strength of the bow and the efficiency of the bow design.  The efficiency depends a lot on the materials the bow is made from.  The compound hunting bow is made from modern fiberglass, which is a wonder material compared to any natural wood, and can bend farther with thinner limbs than a wooden bow, which means it has really good efficiency.  Meanwhile the compound greatbow is made of random pieces of wood, and the limbs are much heavier than the hunting bow's limbs, and more of the bow's stored energy is spent just moving those limbs instead of being efficiently passed to the arrow.
+
+If your avatar could make a compound greatbow out of fiberglass using modern engineering and manufacturing, it'd be a portable cannon.  But the compound greatbow is made out of wood in a shack in the middle of swamp, and it's just not that impressive.
+
+**Question**: Why do crossbows suck so much?  They should be putting bolts through steel plate, and they're outperformed by modern hunting bows!
+
+**Answers**
+
+See the previous answer for a general discussion of efficiency.  As it turns out, steel crossbows built to medieval designs are really inefficient: those steel limbs take a huge amount of energy to move, and the actual energy delivered to the bolt is really low.  Modern compound crossbows are pretty good.  Also, [someone could submit a PR](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-contributors) for a better designed steel crossbow item and fabrication recipe, and that crossbow would be more efficient and firing bolts with higher damage.
+
 ### Books ###
 **Question**: What do the book colors mean?
 
