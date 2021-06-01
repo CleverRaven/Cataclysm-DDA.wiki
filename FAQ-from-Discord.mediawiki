@@ -11,6 +11,8 @@ See also the [[Frequently Made Suggestions|https://github.com/CleverRaven/Catacl
 :Those mods promptly left and formed a new fan/chat oriented discord somewhat more centered on dda, the "Cataclysm: Dark Days Ahead Community" server.
 :The new head mod for the old discord server is a notorious troll in the roguelike community, and because of that pretty much everyone immediately cut ties with the server. That server has steadily gone downhill under the moderation ideal of, "say anything that won't get our server dissolved by the discord admins, as long as a mod doesn't dislike what you have to say".
 
+:'''Too long, didn't read''': The "Cataclysm: Dark Days Ahead" development server is directly managed by Kevin Granade and trusted senior developers and is the official server for CDDA development.  Gameplay discussion is allowed but there's no general social community and the moderators discourage non-development social channels.  The "Cataclysm: Dark Days Ahead Community" server is managed by some of the same moderators as the development server and various senior developers spend time there.  It is CDDA focused, but has social channels if you just want to meet people.  Any other CDDA themed servers aren't associated with the CleverRaven team and a few of them are pretty toxic, but each person is going to need to make their own decisions about which servers they want to be on.
+
 = Launchers, mod packs, and optional content =
 === The (3rd-party) Launcher ===
 ;Question: What's with the 'CDDA Game Launcher' not working?
