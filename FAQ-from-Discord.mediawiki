@@ -28,6 +28,11 @@ See also the [[Frequently Made Suggestions|https://github.com/CleverRaven/Catacl
 ;Question: So if the launcher isn't well supported, how can I update my game without using it?
 :To manually update your game while preserving saves and settings, download and install the latest experimental version, then copy your saves and settings folders to the new directory.  If you have mods installed, also copy (without overwriting) your mods folder.
 
+;What happened to the Undead People Tileset?
+:Several tilesets (of which MSX++UndeadPeopleEdition was a notable example, and previously the default tileset of C:DDA) contained an unknown number of assets verified as originating with sources whose licenses did not allow their reuse in this context. Further, given a lot of the other tiles had unclear provenance, it couldn't be certain that there weren't other illegitimately acquired assets in those tilesets. Accordingly, in order to keep the project legal and legitimate, those tilesets were removed.
+:Additionally the maintainer of "dead people/undead people" tileset, SomeDeadGuy, was prone to loud, drunken, angry outbursts and generally was uncooperative with the dev team in attempts to work with him on getting the tileset into an acceptable state. This culminated in him demanding he be banned from all C:DDA team controlled resources, and he was. This occurred well after the tileset's removal, and is not in any way connected with the tileset's ongoing absence (although it does make the situation unlikely to change).
+:Some of the precursor tilesets to MSX++UndeadPeopleEdition have been cleansed of all known bad tiles, and have active maintainers who have committed to cleaning them up if any other tiles are discovered to have legal issues.  As such, those tilesets (currently ChibiUltica and MshockXotto+) are being distributed by the project again.
+
 === Mods and Mod Packs ===
 ;Question: Is there any mod you recommend from Kenan's mod-pack?
 :''(by Uplifted Mom Bun and Crow)''
