@@ -306,3 +306,30 @@ See also the [[Frequently Made Suggestions|https://github.com/CleverRaven/Catacl
 * Foot pedals provide 360 W + 60 W per point of strength over 8.
 :So if you're less than ST 15 and using anything other than a bicycle alternator, you're not going to be able to move the pedals against the resistance of the alternator.  (You need ST 39+ to crank a motorcycle alternator without need to worry about immediately passing out from the effort, but that's a separate concern.)
 :If you're playing on 0.E, I think it's still possible to use foot pedals to power a car alternator, but since humans obviously don't produce 2 HP on bicycle pedals, I went and fixed that for 0.F.
+
+=== Engine size and maximum load ===
+;Question: What's the maximum amount of vehicle weight I can move with the engine in my vehicle?
+:''(by mlangsdorf, the current vehicles maintainer)''
+:Vehicle speed and acceleration is governed by a complicated set of equations, and though there's a simple answer to the question, there's not a good answer.
+:For a vehicle to move, it more or less needs to have an acceleration of 4 mph/s on pavement from a speed of 0 mph.  As a rule of thumb, an engine can do that to a maximum weight (in lbs) of the engine's power (in Watts), or half that for people who prefer kilograms.  This is the maximum weight the vehicle can move, but the top speed might only be 10 or 15 mph with an equally low safe speed.  So you probably want to put in a larger engine, but determining how large an engine depends on your desired speed and acceleration, the aerodynamic profile of your vehicle, and the number and types of the wheels.
+:At any rate, here's the maximum weight that various engines and motors can move:
+{|
+! Engine Type !! Engine Power !! Max Weight (lbs) !! Max Weight (kgs)
+|-
+| Foot Pedals || 360 || 360 || 163
+|-
+| Tiny Electric Motor || 800 || 800 || 370
+|-
+| Small 1 cylinder engine || 3,730 || 3,730 || 1,700
+|-
+| Small Electric Motor || 7,040 || 7,040 || 3,200
+|-
+| Electric Motor || 36,000 || 36,000 || 16,300
+|-
+| Inline 4 cylinder engine || 93,250 || 93,250 || 42,300
+|-
+| Large Electric Motor || 150,000 || 150,000 || 68,000
+|-
+| v8 engine || 2,424,250 || 2,424,250 || 1,100,000
+|}
+:The table makes it clear that even tiny motors and engines can potentially move ridiculous loads (16 tons for the basic electric motor!)  But moving a vehicle at a reasonable clip requires a larger motor or engine than the minimum.
