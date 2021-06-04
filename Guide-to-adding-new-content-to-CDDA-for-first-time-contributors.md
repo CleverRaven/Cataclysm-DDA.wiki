@@ -63,7 +63,7 @@ JSON has 5 types of things in it:
 So the sample bit of JSON above is a list with a single object in it.  that object has several keys, some of which have string values, others have number values, and one has a list value and that list is made up of string values.
 
 ##### About file locations
-All files locations referenced in these guides in the game's folder.  So if your game is in `C:\Users\bob\Cataclysm\`, then `data/json/items/gun/50.json` is at `C:\Users\bob\Catacylsm\data\json\items\gun\50.jso`n.  They use the Linux style to separate folders so if you're on Windows, you'll need to convert the guide's `"/"` to Windows-style `"\"`.
+All files locations referenced in these guides in the game's folder.  So if your game is in `C:\Users\bob\Cataclysm\`, then `data/json/items/gun/50.json` is at `C:\Users\bob\Catacylsm\data\json\items\gun\50.json`.  They use the Linux style to separate folders so if you're on Windows, you'll need to convert the guide's `"/"` to Windows-style `"\"`.
 
 Also, although the game stores certain JSON objects in certain files or folders, it's the content of the objects that matter, not the location.  Even though 7.62mm rifles are normally defined in `data/json/items/gun/762.json`, you can define one in `data/json/skills.json` and it will still work.
 
@@ -118,7 +118,7 @@ I may have made the process of submitting a PR sound difficult, but the CDDA com
 linting is a programmer's term for checking a program for syntax and format errors.  Basically, in order to make it easier to review JSON changes to C:DDA, the developers require that all JSON submissions conform to a specific standard format, and then provide a tool (the linter) so that you can easily reformat your submissions to that standard format.
 
 After you've tested your changes and are happy with them, you need to run them the linter to get all the tabs and spaces in correct places.  There are two ways to do this:
-1.  if you're modestly familiar with compilers and have a command line, you can run `make style-json` in the CDDA root directory of your local repo and that will lint all the JSON files.
+1.  If you're modestly familiar with compilers and have a command line, you can run make style-json in the CDDA root directory of your local repo and that will lint all the JSON files, more information about the formatting tool and it's usage can be found in [JSON_STYLE.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON_STYLE.md#formatting-tool).
 2.  Otherwise, you can copy the text of any JSON files you changed, one at a time, into the [web linter](http://dev.narc.ro/cataclysm/format.html), hit the lint button, and copy the changed text back into the file.  Then commit and submit the file after it has been linted.
 
 As a trivial example, this is working JSON
