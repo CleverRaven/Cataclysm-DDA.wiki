@@ -307,7 +307,7 @@ See also the [[Frequently Made Suggestions|https://github.com/CleverRaven/Catacl
 :So if you're less than ST 15 and using anything other than a bicycle alternator, you're not going to be able to move the pedals against the resistance of the alternator.  (You need ST 39+ to crank a motorcycle alternator without need to worry about immediately passing out from the effort, but that's a separate concern.)
 :If you're playing on 0.E, I think it's still possible to use foot pedals to power a car alternator, but since humans obviously don't produce 2 HP on bicycle pedals, I went and fixed that for 0.F.
 
-=== Engine size and maximum load ===
+=== Vehicle Design Formula ===
 ;Question: What's the maximum amount of vehicle weight I can move with the engine in my vehicle?
 :''(by mlangsdorf, the current vehicles maintainer)''
 :Vehicle speed and acceleration is governed by a complicated set of equations, and though there's a simple answer to the question, there's not a good answer.
@@ -333,3 +333,29 @@ See also the [[Frequently Made Suggestions|https://github.com/CleverRaven/Catacl
 | v8 engine || 2,424,250 || 2,424,250 || 1,100,000
 |}
 :The table makes it clear that even tiny motors and engines can potentially move ridiculous loads (16 tons for the basic electric motor!)  But moving a vehicle at a reasonable clip requires a larger motor or engine than the minimum.
+
+;Question: What's the maximum amount of vehicle weight a boat hull can float?  Is there any difference in how much the different types of hulls can float?
+:''(by mlangsdorf, the current vehicles maintainer)''
+:Boat hulls don't have an flotation rating.  Instead, the percentage of the vehicle's squares that have a boat hull is the vehicle's coverage, which is roughly a measure of how much of a boat the vehicle is, and influences the height of the vehicle's water tight sides.  The vehicle's mass displaces a volume of water, and if the height of that displacement (the vehicle's draft) is less than the height of the water tight sides, the vehicle floats.  If not, the water pours in over the sides and the vehicle is destroyed if enters deep water.
+:Because of that, there's no difference in how much the different hulls can float.  The different hulls have different durability and ease of repair.  However, because some hulls are lighter than others, the overall vehicle weighs less and displaces less, and that can have a minor effect on draft.  This is more pronouncement for small, light vehicles like canoes.
+:To a very rough approximation, a vehicle can float if it weighs less than 500 lbs * width in tiles * height in tiles * coverage - somewhat more for vehicles with close to 100% coverage, and about half that for vehicles with around 10% coverage.
+:Here's a table of some common areas (width in tiles * height in tiles), coverage percentages, and the maximum weight in pounds to have the vehicle float:
+{|
+!Area/Coverage	!!100%	!!80%	!!60%	!!40%	!!20%	!!10% !! Sample vehicle
+|-
+|3	||2,400	||1680	||1,080	||600	||240	||105 || Bicycle
+|-
+|6	||4,800	||3360	||2,160	||1,200	||480	||210 || Golf Cart
+|-
+|8	||6,400	||4480	||2,880	||1,600	||640	||280 || Large Golf Cart
+|-
+|16	||12,800	||8,960	||5,760	||3,200	||1,280	||560 || Beetle
+|-
+|20	||16,000	||11,200	||7,200	||4,000	||1,600	||700 || Sedan
+|-
+|30	||24,000	||16,800	||10,800	||6,000	||2,400	||1,050 || SUV
+|-
+|40	||32,000	||22,400	||14,400	||8,000	||3,200	||1,400 || Security Van
+|-
+|132	||105,600||73,920	||47,520	||26,400	||10,560	||4,620	|| Huge Tank																		|}
+:On the reasons that tanks don't tend to float very well in CDDA is that are huge and heavy, but treads compete with boat hulls in the under slot and therefore tanks usually have low coverage.  At 60% coverage, many tank designs will barely float.
