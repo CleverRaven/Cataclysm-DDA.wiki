@@ -13,6 +13,13 @@ See also the [[Frequently Made Suggestions|https://github.com/CleverRaven/Catacl
 
 :'''Too long, didn't read''': The "Cataclysm: Dark Days Ahead" development server is directly managed by Kevin Granade and trusted senior developers and is the official server for CDDA development.  Gameplay discussion is allowed but there's no general social community and the moderators discourage non-development social channels.  The "Cataclysm: Dark Days Ahead Community" server is managed by some of the same moderators as the development server and various senior developers spend time there.  It is CDDA focused, but has social channels if you just want to meet people.  Any other CDDA themed servers aren't associated with the CleverRaven team and a few of them are pretty toxic, but each person is going to need to make their own decisions about which servers they want to be on.
 
+=== Game focus and direction ===
+;Question: Why don't you focus more on fun rather than realism?
+:''(by I-am-erk, lore lead)''
+:First, this is a false conflict. Realism and fun are not opposites. Requiring you to take HP damage to boil water would be less realistic, and also less fun. Having NPCs that make good tactical choices on their own would be more realistic, and more fun.
+:Second, realism is not the focus of this game. The focus of this game is to make something that ''feels like it could happen''. The word for that is verisimilitude. A lot of the time, realism and verisimilitude are the same, but not always. We're happy to sacrifice detail to improve gameplay (see FMS entry on pooping) but we will usually accept contributions that improve verisimilitude. A key factor to consider is that we do not  want do this at the expense of increasing micromanagement.
+:Finally, remember that your experience is not everyone's. Contributors consistently design and create complex and intricate simulations of survival elements ''because they want to play that''. They get merged to the project ''because the devs like them''. You, personally, disagreeing with this decision does not mean that fun was sacrificed, because all the people programming and merging these systems feel that it is more fun with them in the game.
+
 = Launchers, mod packs, and optional content =
 === The (3rd-party) Launcher ===
 ;Question: What's with the 'CDDA Game Launcher' not working?
