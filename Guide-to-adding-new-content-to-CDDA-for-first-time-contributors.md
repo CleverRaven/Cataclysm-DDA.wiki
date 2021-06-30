@@ -16,6 +16,7 @@ If you're the kind of person who prefers videos to text, contributor TheMurderUn
 * new [starting profession!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Professions)
 * new [martial art!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Martial-Arts)
 * new [sprite!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Sprite)
+* an item or monster that was [almost the same as an existing item or monster (copy-from and abstracts)](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-contributor-Guide-abstracts)
 * a [different version of an existing item or monster (copy-from and modifying existing things)](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-contributor-Guide-copy-from)
 * new [anything else!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Miscellaneous)
 
