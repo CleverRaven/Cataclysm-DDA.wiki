@@ -16,6 +16,7 @@ If you're the kind of person who prefers videos to text, contributor TheMurderUn
 * new [starting profession!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Professions)
 * new [martial art!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Martial-Arts)
 * new [sprite!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Sprite)
+* a [different version of an existing item or monster (copy-from and modifying existing things)[https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-contributor-Guide-copy-from]
 * new [anything else!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Miscellaneous)
 
 All of these can be added to the game by editing text files, because they're data files and most of CDDA's data is stored in a text file format called JSON.
