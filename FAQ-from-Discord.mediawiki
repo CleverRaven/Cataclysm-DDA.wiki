@@ -236,7 +236,7 @@ See also the [[Frequently Made Suggestions|https://github.com/CleverRaven/Catacl
 :As a further example of how monster evolution works, say there are 4 types of monsters: squires, knights, lords, and paladins.  (These are hypothetical monsters for this example and don't exist in game.)  Squires upgrade into knights on a 28 day halflife, and knights involve lords on a 42 day halflife or paladins on a 42 day halflife with a 14 day spacer.  This is the population density of the various types over time:
 
 {|
-|Day  ||  squires   ||   knights  ||    lords    ||    paladins |
+|Day  ||  squires   ||   knights  ||    lords    ||    paladins 
 |-
 |0   ||   100.0%  ||     0.0%     ||    0.0%     ||    0.0% 
 |-
