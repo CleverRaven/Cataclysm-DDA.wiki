@@ -390,6 +390,6 @@ See also the [[Frequently Made Suggestions|https://github.com/CleverRaven/Catacl
 |-
 |40	||32,000	||22,400	||14,400	||8,000	||3,200	||1,400 || Security Van
 |-
-|132	||105,600 || 73,920	|| 47,520	|| 26,400	|| 10,560	|| 4,620	
-| Huge Tank																		|}
+|132	||105,600 || 73,920	|| 47,520	|| 26,400	|| 10,560	|| 4,620	|| Huge Tank
+|-																		|}
 :On the reasons that tanks don't tend to float very well in CDDA is that are huge and heavy, but treads compete with boat hulls in the under slot and therefore tanks usually have low coverage.  At 60% coverage, many tank designs will barely float.
