@@ -137,6 +137,20 @@ See also the [[Frequently Made Suggestions|https://github.com/CleverRaven/Catacl
 :You're going to be at least somewhat dependent on other people if you want to access the whole game.  That's by design.  Whether it's the Exodii or Yrax installing cybernetics in you, or Hub-01 helping you steal their tech and figure it out, cybernetics aren't something appropriate to try to do on your own.
 :Yes, we are aware of exceptional surgeons in dire circumstances that have simple surgeries on themselves.  It's still not feasible to install a biochip in the middle of your spine.  Nor can you rely on automated robotic surgeons to do the work - every person's nervous system is subtly different, and if you're trusting an unattended automated robotic surgeon to cut into your neck, you may find that you installed a CBM at the price of being able to move your arms.
 
+=== Combat Options ===
+;Question: Can we select what point to target on an enemy with an attack like with VATS in Fallout?
+:The intended pace of combat in Cataclysm is very fast, because the game throws relatively large numbers of enemies at the player on a routine basis, as such micromanaging every attack, either at range or in melee is a non-starter.
+:We do have some plans for varying attack tactics related to setting a combat "goal" such as "takedown" vs "cripple" vs "damage", but this is something that would be infrequently adjusted based on the overall situation rather than requiring a decision with every attack.
+
+;Question: Can we select what martial arts techniques to trigger while fighting?
+:As outlined above, the pace of combat, especially in melee, is not amenable to micromanaging each attack.
+:Additionally, the design and balance of martial art styles is based on this random selection, and selecting the ideal technique each turn skews this balance, meaning we cannot consider technique selection as an optional feature either.  Enabling it optionally would make micromanagement the optimal choice, therefore not optional at all.
+
+;Question: Can we curate what techniques are available to our character, either within a single style, or by mixing styles together?
+:While this partially addresses the micromanagement issues, this kind of feature has two major problems.
+:One is that the styles are designed and balanced as a unit, and like the above issue with selecting techniques to trigger manually, would require the styles to be overhauled and every technique to be balanced against every other technique, which is intractable.
+:The more problematic issue is that this would eliminate the tradeoffs between styles and result in "one true style" that is superior.
+
 = Items =
 === Bows and Arrows ===
 ;Question: Why do bows and arrows suck so much?  Everyone knows a bow can propel an arrow through steel plate and kill a buffalo!
