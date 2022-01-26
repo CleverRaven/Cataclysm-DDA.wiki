@@ -16,7 +16,7 @@ See also the [[Frequently Made Suggestions|https://github.com/CleverRaven/Catacl
 ;On the development discord server, what are the differences between contributor, collaborator, dev team, moderator, merger, and Kevin?
 :''(by mlangsdorf, the current vehicles maintainer)''
 * A contributor is anyone who has contributed by successful submitting a change that got merged, and then who asked for the contributor.
-* A collaborator has contributed enough and been a voice for reason and sanity on the developmnet server that the senior dev team wants to acknowledge them as someone who should be paid a little more attention when they're discussing other people's contributions and technical issues
+* A collaborator has contributed enough and been a voice for reason and sanity on the development server that the senior dev team wants to acknowledge them as someone who should be paid a little more attention when they're discussing other people's contributions and technical issues
 * A member of the dev team is someone who has has collaborated frequently and well enough to have significant sway over the direction of the project
 * A moderator is a member of the dev team who has decided to help wrangle the herd of cats that chats on the development server.
 * A merger is member of the dev team with keys to the car.  They can add (merge) new contributions into the CleverRaven git repository, making the contribution officially part of CDDA.
