@@ -99,9 +99,10 @@ Broad categories are “This is already implemented”, “Someone is working on
 :People frequently suggest that we add a system where melee weapons can have mods attached to them like guns can. There are two problems with this. First no one has seen a sensical suggestion of what these mods would be outside of fantasy type things. Second, the mod system for guns is TERRIBLE and shouldn't be duplicated. Someone would have to come up with something much better before it would get added.
 :The damage melee weapons cause is a complex combination of dynamic leverage as they are swung, weight distribution, and the interaction of the striking surface(s) with the target, and that doesn’t even get into the complexities of maneuvering past a targets defenses without opening your own guard.
 
-;Recover liquids from the ground: No interest/wouldn’t work well
+;Recover liquids from the ground: Partially implemented
 :This keeps being suggested, but it’s just not reasonable to recover spilled liquids from the ground and then get any kind of use out of them, since in general they’d be so adulterated by whatever would get mixed in with them that they wouldn’t be fit for any purpose.
 :Recovering specific liquids with specific properties might be acceptable, if there is some ultra-valuable liquid that gets spilled and had some special method of recovery and filtering.
+:Spilled liquids are recoverable only if they are spilled on terrain with specific flag, like bathtubs.
 
 ;Dual-wielding weapons: Not practical
 :"dual wielding" as in holding a pistol in each hand and firing both simultaneously is NOT going to be effective.  It will hopefully be added, but when it does it will be ludicrously ineffective because of penalties. :The rationale for why this is so have been well-outlined already at https://discourse.cataclysmdda.org/t/dual-wield/1268 and there's no need or desire for further discussion. This will probably be represented in a very high rate of accumulation of recoil if you try to do this, most likely paired with an accuracy penalty.
@@ -131,9 +132,10 @@ Broad categories are “This is already implemented”, “Someone is working on
 ;Bring back ICBM launch: Mod only
 :There used to be a partially implemented feature where you could break into an ICBM silo and hack the computer systems, then launch a missile at some target on the overmap. The results were incredibly underwhelming and didn't remotely represent the damage a many-kt warhead would cause, and was a frequent source of bugs, so it was removed.
 :It's not a valid idea to bring it back for a number of reasons.  One, the very large scale map destruction it would require would be a lot of work to implement, for incredibly low tangible benefit. Two, the feasibility of a survivor breaking into a nuclear silo and successfully launching a missile is negligible, the most likely situation is that the silo would have been put into some kind of lockdown or even destroyed once the staff deemed it infeasible to continue standing by, rendering a launch literally impossible, but even if that didn't happen, navigating the security mechanisms and failsafes the launch system would be expected to have is so difficult as to be effectively impossible. Three, the impact of an ICBM launch is the wrong scale for the game, if the desired feature is "destroy an area 150m across from a distance", which is what the previous feature amounted to, there are numerous options for achieving that without the ludicrous and impossible overkill embodied in a nuclear strike.  For example, an artillery or even mortar barrage has the capability of leveling a 100m or even larger area, and is a million times more feasible to acquire than a nuclear launch.
+:Code for ICBM launch is restored (with several bugfixes) and used in No Hope mod which is shipped with the game.
 
 ;Add a lance charge for massive damage bonuses: yes, but not the way most people imagine it.
-:The general understanding of how lances work is badly warped by depections of jousting tournaments in books and movies, dungeons and dragons and video games. 
+:The general understanding of how lances work is badly warped by depictions of jousting tournaments in books and movies, dungeons and dragons and video games. 
 :A successful lance charge is always going to result in the rider no longer holding a working lance, just think about the mechanics of it.
 :You're moving very quickly toward your target, as you approach you hit them with the lance and run them through, then you keep moving forward. At this point, either the lance breaks off, the rider drops the lance, or the rider is pulled off their mount by their grip on the lance.
 :Absolute best case, you're looking at expending one lance per attack, and retrieving your lances after the fight.
@@ -142,7 +144,7 @@ Broad categories are “This is already implemented”, “Someone is working on
 :Mechanically, this would replace the strength stat of the attacker with a calculation based on attacker body weight times vehicle speed, with a stability check to avoid being knocked off of the vehicle or having the entire vehicle knocked over.
 
 ;Use a warhorse for lance attacks: mod only.
-:This brings us to the topic of warhorses, which for all practical purposes do not exist in the dark days ahead scenario.  There might be a handful of people training warhorses on the planet, but they're so rare as to essentially not exist, and the chances of any trained warhorses surviving the cataclysm are miniscule.
+:This brings us to the topic of warhorses, which for all practical purposes do not exist in the dark days ahead scenario.  There might be a handful of people training warhorses on the planet, but they're so rare as to essentially not exist, and the chances of any trained warhorses surviving the cataclysm are minuscule.
 :Mods of course are free to have warhorses or other warbeasts as they wish.
 
 ;Use a lance on a bicycle or motorcycle.
