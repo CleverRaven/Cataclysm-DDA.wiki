@@ -99,7 +99,7 @@ Engines look (more or less, the in game engines use a lot of copy-from to simpli
     "epower": 0,
     "power": 55950,
     "energy_consumption": 150000,
-    "flags": [ "ENGINE", "TOOL_WRENCH", "E_COMBUSTION", "E_ALTERNATOR", "E_HIGHER_SKILL", "E_HEATER" ],
+    "flags": [ "ENGINE", "E_COMBUSTION", "E_ALTERNATOR", "E_HIGHER_SKILL", "E_HEATER" ],
     "description": "A closed cycle, external combustion steam engine.  Burns coal or charcoal from a bunker in the vehicle to produce steam."
   },
 ```
