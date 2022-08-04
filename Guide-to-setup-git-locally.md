@@ -86,7 +86,7 @@ If you do `git branch --all` you should now see this:
   remotes/upstream/master
 ```
 
-## Viola!
+## Voila!
 
 So now you are well set up. Your fork is clean and you have a master locally that you can keep up to date with the games main repo:
 
