@@ -3,11 +3,11 @@ This guide is meant to provide a quick, accessible overview of how to add specif
 If you're the kind of person who prefers videos to text, contributor TheMurderUnicorn has a [short series of videos on contributing](https://youtu.be/ONemWvBQE7c).
 
 # Hey, what if CDDA had a
-* new way to craft an item (a [recipe!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide---Recipes))
+* new way to craft an item (a [recipe](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide---Recipes))!
 * new [item!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Items)
 * new [location!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Locations)
 * better [NPC dialogue!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Dialogue)
-* new [NPC](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-NPCs)
+* new [NPC](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-NPCs)!
 * new [mission or quest!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Missions)
 * new [monster!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Monsters)
 * new [morale effect!](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-Effects)
@@ -37,7 +37,7 @@ You can also use conventional text search tools to find things in the JSON direc
 
 ### JSON Overview
 CDDA's data files are stored in `data/json` inside the game's folder.  Each JSON file has content that looks something like this:
-```
+```json
 [
   {
     "id": "sig_40",
@@ -124,11 +124,11 @@ After you've tested your changes and are happy with them, you need to run them t
 2.  Otherwise, you can copy the text of any JSON files you changed, one at a time, into the [web linter](http://dev.narc.ro/cataclysm/format.html), hit the lint button, and copy the changed text back into the file.  Then commit and submit the file after it has been linted.
 
 As a trivial example, this is working JSON
-```
+```json
 [ { "test": "example" } ]
 ```
 but it isn't formatted correctly, and after running it through the linter, it looks like this:
-```
+```json
 [
   {
     "test": "example"
