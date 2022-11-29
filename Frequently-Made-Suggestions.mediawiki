@@ -217,8 +217,8 @@ This covers several sub-suggestions that do or do not work for various reasons.
 ;We should be able to make airplanes/autogyros/hot air balloons/blimps/submarines: Yes
 :All of these have been suggested.  All of them would be possible if someone wrote a bunch of code to enable them.  
 
-;Vehicles should be able to span multiple z-levels: planned for 0.G
-:Vehicles can already span multiple z-levels in the experimentals leading to 0.F, with a ground vehicle moving along a ramp from z0 to z+1 being an example.  What they can't do is have two vehicle frames with the same (x,y) co-ordinates but different z co-ordinates.  This will hopefully get fixed for 0.G (it's a huge amount of work inside the vehicle code), and people will be able to build double-decker bus deathmobiles.
+;Vehicles should be able to span multiple z-levels: Yes
+:Vehicles can already span multiple z-levels, with a ground vehicle moving along a ramp from z0 to z+1 being an example.  What they can't do is have two vehicle frames with the same (x,y) co-ordinates but different z co-ordinates.  This will hopefully get fixed (it's a huge amount of work inside the vehicle code), and people will be able to build double-decker bus deathmobiles.
 
 === Gun Behavior ===
 ;Hit multiple targets with a shotgun: Kind of yes, but really no.
