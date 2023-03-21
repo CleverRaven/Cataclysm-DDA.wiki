@@ -18,7 +18,7 @@ Broad categories are “This is already implemented”, “Someone is working on
 
 ;Steam, other app stores: not opposed, but we aren’t doing it or endorsing it either.
 :Regarding Steam, this [https://store.steampowered.com/app/2330750/Cataclysm_Dark_Days_Ahead/ Steam Store] respects the project license.
-The game is also available from the [https://play.google.com/store/apps/details?id=com.cleverraven.cataclysmdda Play Store] for Android.
+:The game is also available from the [https://play.google.com/store/apps/details?id=com.cleverraven.cataclysmdda Play Store] for Android.
 :In general, it’s just a ton of work for not that much benefit from the project’s point of view. If someone wants to integrate with some packaging system, they can feel free to PR it, but we're not generally going to be pursuing app store inclusion as a project priority.
 
 ;You should add a: Yes, in general, if someone is willing to do the work
