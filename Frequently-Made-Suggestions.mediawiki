@@ -16,9 +16,10 @@ Broad categories are “This is already implemented”, “Someone is working on
 
 :Places where votes and popular support are important are which parts of the game are in most need of bugfixes or new features, sometimes a dev (Kevin included) finds themselves between projects and is just looking for something to improve, that’s when making it clear what needs improvement the most can make things happen.
 
-;Steam Greenlight, other app stores: not opposed, but we aren’t doing it or endorsing it either.
-:Many of the core developers, Kevin included, are actively hostile to Steam, mostly due to their encouragement of DRM.
-:Even with that aside, it’s just a ton of work for not that much benefit from the project’s point of view. If someone wants to integrate with some packaging system, even whatever Steam uses, they can feel free to PR it, but we're not aware of any devs being interested in anything except packaging the game for linux repositories.
+;Steam, other app stores: not opposed, but we aren’t doing it or endorsing it either.
+Regarding Steam, this [https://store.steampowered.com/app/2330750/Cataclysm_Dark_Days_Ahead/ Steam Store] respects the project license.
+The game is also available from the [https://play.google.com/store/apps/details?id=com.cleverraven.cataclysmdda Play Store] for Android.
+:In general, it’s just a ton of work for not that much benefit from the project’s point of view. If someone wants to integrate with some packaging system, they can feel free to PR it, but we're not generally going to be pursuing app store inclusion as a project priority.
 
 ;You should add a: Yes, in general, if someone is willing to do the work
 :This game is open-source, welcomes contributors, and is highly customizable.  Aside from certain items on the list below, most suggestions for additions are going to get approved, either in the vanilla game, or in a mod.  The tricky part is finding a contributor to add the item.
