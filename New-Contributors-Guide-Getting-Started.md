@@ -13,10 +13,6 @@ Alternatively, if you are using the console git command, you can checkout the [G
 
 Technically, you can just edit the files in your game's data/json folder, but if you do that while in a git repo, then git will automatically keep track of your changes.
 
-http://cddawiki.chezzo.com/cdda_wiki/index.php?title=Contributing has the same information as the "guide to set up git locally" in the middle. You can 100% ignore all the stuff about compiling, but it's the same process to share JSON and code changes, so set up a github account.
-
-This is mostly about the mod manager app, but it gives the basics of setting up a new mod: http://cddawiki.chezzo.com/cdda_wiki/index.php?title=Mod_manager
-
 There's a fair bit of documentation in the game already: https://github.com/CleverRaven/Cataclysm-DDA/tree/master/doc
 
 Start with the modding guide: https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/MODDING.md
