@@ -101,7 +101,7 @@ So you have seen an [issue with the "Good First Issue" tag](https://github.com/C
  - `git pull upstream master` (Downloads changes in the main repo and merges it into your local master).
  - `git checkout -b <branch-name>` (with `<branch-name>` being replaced with something describing your change, short and with letters and `-`, for example `git checkout -b feature-flight`)
  - Edit files and have fun.
- - Compile and test. Look at [how to compile](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/COMPILING.md) for help on that.
+ - Compile and test. Look at [how to compile](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/COMPILING/COMPILING.md) for help on that.
  - `git add -p` (asks you for each change it discovers in your local files if it should be included)
  - `git commit -m "<a description of this changeset>"` (Make the commit message describe the issue)
  - `git push origin <branch-name>` (Pushes your commits to Github, to your fork. replace `<branch-name>` of course.)
