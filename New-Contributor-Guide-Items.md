@@ -8,7 +8,7 @@ Items are stored in [data/json/items/](https://github.com/CleverRaven/Cataclysm-
 * vehicle parts go in [vehicle/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/items/vehicle/) but are a separate, complicated topic.
 * clothing and armor go in [armor.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/items/armor.json) for the most part.
 
-items have a lot of different fields in their objects, so I'm just going to highlight the most important ones.  For everything else, read [doc/JSON_INFO.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON_INFO.md) and [doc/JSON_FLAGS.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON_FLAGS.md)
+items have a lot of different fields in their objects, so I'm just going to highlight the most important ones.  For everything else, read [doc/JSON/JSON_INFO.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON/JSON_INFO.md) and [doc/JSON/JSON_FLAGS.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON/JSON_FLAGS.md)
 
 ```
   {
@@ -45,7 +45,7 @@ items have a lot of different fields in their objects, so I'm just going to high
 #### Spawning items
 Adding an item's definition just defines the item.  It doesn't make it show up in the game.  To do that, you'll need to add the item to one or more item_groups.
 
-Item_groups mostly live in [data/json/itemgroups/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/itemgroups/) and [data/json/item_groups.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/item_groups.json).  There's an entire doc on item groups that explains it very well: [doc/ITEM_SPAWN.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/ITEM_SPAWN.md)
+Item_groups mostly live in [data/json/itemgroups/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/itemgroups/) and [data/json/item_groups.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/item_groups.json).  There's an entire doc on item groups that explains it very well: [doc/JSON/ITEM_SPAWN.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON/ITEM_SPAWN.md)
 Some locations have their own item groups that are defined in the location's definition in [data/json/mapgen/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/mapgen/), so you may need to add stuff there, too.
 
 #### Don't forget the recipes

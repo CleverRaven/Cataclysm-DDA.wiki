@@ -17,10 +17,10 @@ There's a fair bit of documentation in the game already: https://github.com/Clev
 
 Start with the modding guide: https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/MODDING.md
 
-then the general JSON format guide: https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON_INFO.md
+then the general JSON format guide: https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON/JSON_INFO.md
 
 Before you contribute, make sure you read the JSON style guide and the manual of style for descriptive text:
-https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON_STYLE.md
+https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON/JSON_STYLE.md
 https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/MANUAL_OF_STYLE.md
 
 ## Now what?

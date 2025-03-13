@@ -7,7 +7,7 @@ So first off, this is not a guide to learning programming in general or C++ prog
 ### Contributing with C++
 Assuming you know how to program a little, and have some vague understanding of C++, you can contribute to CDDA.  You'll need to set up a [github account](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributors-Guide-Getting-Started) and you should know some [git basics](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributors-Guide-Git-Overview) if you don't already.
 
-There is a guide to [compiling](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/COMPILING/COMPILING.md) that is fairly decent.  Beyond that, the process is [basically the same](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-contributors):
+There is a guide to [compiling](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/c++/COMPILING.md) that is fairly decent.  Beyond that, the process is [basically the same](https://github.com/CleverRaven/Cataclysm-DDA/wiki/Guide-to-adding-new-content-to-CDDA-for-first-time-contributors):
 
 1.  Fork and clone repo and checkout a working branch.
 2.  Write code.

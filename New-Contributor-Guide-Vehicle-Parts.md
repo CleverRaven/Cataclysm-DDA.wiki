@@ -4,7 +4,7 @@ New vehicle parts can be added in JSON.  Most interactions between vehicle parts
 
 Vehicle parts are stored in [data/json/vehicle_parts.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/vehicle_parts.json) and [data/json/vehicleparts/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/vehicleparts/) .  Please try to put new things in the appropriate file inside of data/json/vehicleparts/ instead of the generic file at data/json/vehicle_parts.json.
 Vehicle parts are mostly documented in the general JSON document at 
-[doc/JSON_INFO.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON_INFO.md).
+[doc/JSON/JSON_INFO.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON/JSON_INFO.md).
 
 A vehicle part JSON looks like this:
 ```
@@ -35,7 +35,7 @@ Some key bits:
 * `"type"` must be "vehicle_part"
 * `"id"` must be unique among all vehicle parts, but a vehicle_part and an item can share the same `"id"`.
 * `"item"` is the part that is required to install the vehicle_part.  Vehicle parts inherit their weight and storage capacity from their item.
-* `"flags"` are special keywords that tell the vehicle code how to interact with an item.  They are generally documented in [doc/JSON_FLAGS.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON_FLAGS.md).
+* `"flags"` are special keywords that tell the vehicle code how to interact with an item.  They are generally documented in [doc/JSON/JSON_FLAGS.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON/JSON_FLAGS.md).
 * `"location"` controls where the vehicle part can be installed.  No vehicle can have two items in the same location of the same tile, unless the location is "ANYWHERE".  Valid locations include:
 * * "under" - wheels and things under the chassis
 * * "structure" - the frame of the vehicle

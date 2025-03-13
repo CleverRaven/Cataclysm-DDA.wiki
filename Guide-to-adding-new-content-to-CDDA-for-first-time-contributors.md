@@ -103,7 +103,7 @@ It is more work up front to get a mod included in CleverRaven.  You have to deal
 The process for getting your new content merged goes like this:
 
 1. Fork and clone the repo, develop your new content, test it.
-2. Use the [web linter](http://dev.narc.ro/cataclysm/format.html) to make sure your JSON content matches CDDA's [JSON style](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON_STYLE.md).  See below for more on linting.
+2. Use the [web linter](http://dev.narc.ro/cataclysm/format.html) to make sure your JSON content matches CDDA's [JSON style](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON/JSON_STYLE.md).  See below for more on linting.
 3. Commit your changes and push them to your repo.
 4. Go to https://github.com/CleverRaven/Cataclysm-DDA/pulls and open a new pull request.  **Read the instructions in the pull request** and format your summary line correctly.
 5. Wait an hour or so, and then review your pull request.  If there's a line toward the bottom that says "Some checks were not successful" then the automatic tests failed **_and your new content will not be added until the tests pass_**.  There's 3 lines below that, for "continuous-integration/travis-ci/pr", "continuous-integration/appveyor/pr", and "gorgon-ghprb" and all 3 have a "Details" link next to them.  Find the tests that is failing, click on the "Details" link, and read **_every single word and link_** on that page until you find out why your test is failing.  Then fix it and push a new set of changes.
@@ -120,7 +120,7 @@ I may have made the process of submitting a PR sound difficult, but the CDDA com
 linting is a programmer's term for checking a program for syntax and format errors.  Basically, in order to make it easier to review JSON changes to C:DDA, the developers require that all JSON submissions conform to a specific standard format, and then provide a tool (the linter) so that you can easily reformat your submissions to that standard format.
 
 After you've tested your changes and are happy with them, you need to run them the linter to get all the tabs and spaces in correct places.  There are two ways to do this:
-1.  If you're modestly familiar with compilers and have a command line, you can run make style-json in the CDDA root directory of your local repo and that will lint all the JSON files, more information about the formatting tool and it's usage can be found in [JSON_STYLE.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON_STYLE.md#formatting-tool).
+1.  If you're modestly familiar with compilers and have a command line, you can run make style-json in the CDDA root directory of your local repo and that will lint all the JSON files, more information about the formatting tool and it's usage can be found in [JSON_STYLE.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON/JSON_STYLE.md#formatting-tool).
 2.  Otherwise, you can copy the text of any JSON files you changed, one at a time, into the [web linter](http://dev.narc.ro/cataclysm/format.html), hit the lint button, and copy the changed text back into the file.  Then commit and submit the file after it has been linted.
 
 As a trivial example, this is working JSON

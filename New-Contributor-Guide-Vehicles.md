@@ -2,7 +2,7 @@
 
 New vehicles can also be added in JSON.  This is relatively straightforward, but nevertheless tricky to get correct.
 
-Vehicles are stored in the files in [data/json/vehicles/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/vehicles/).  The JSON is mostly documented at [doc/VEHICLES_JSON.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/VEHICLES_JSON.md) so this is just highlights.
+Vehicles are stored in the files in [data/json/vehicles/](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/vehicles/).  The JSON is mostly documented at [doc/JSON/VEHICLES_JSON.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON/VEHICLES_JSON.md) so this is just highlights.
 
 The JSON looks like this:
 ```

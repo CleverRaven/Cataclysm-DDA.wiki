@@ -30,7 +30,7 @@ JSON is easier to learn and work with than C++. I recommend googling each for mo
 
 ### Martial Art Properties
 I will not go into detail describing these but this information can be found in:
-* [doc/MARTIALART_JSON.md](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/doc/MARTIALART_JSON.md)
+* [doc/JSON/MARTIALART_JSON.md](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/doc/JSON/MARTIALART_JSON.md)
 
 ### Important JSON files
 * [data/json/martialarts.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/martialarts.json) - Contains all "real world" martial arts. Both styles and buffs are found here.

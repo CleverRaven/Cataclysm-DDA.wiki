@@ -2,7 +2,7 @@
 
 [NPCs](https://github.com/CleverRaven/Cataclysm-DDA/wiki/New-Contributor-Guide-NPCs) can give the player missions.  Mission structure is fairly complicated and some parts of it aren't in JSON yet, but you can add simple fetch quests and monster kill quests in JSON.
 
-Mission data is stored in [data/json/npcs/missiondef.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/npcs/missiondef.json).  There's a lot of documentation at [doc/MISSION_JSON.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/MISSIONS_JSON.md) but I'm going to expand on it.  Each mission looks like this:
+Mission data is stored in [data/json/npcs/missiondef.json](https://github.com/CleverRaven/Cataclysm-DDA/tree/master/data/json/npcs/missiondef.json).  There's a lot of documentation at [doc/JSON/MISSION_JSON.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON/MISSIONS_JSON.md) but I'm going to expand on it.  Each mission looks like this:
 ```
   {
     "id": "MISSION_FREE_MERCHANTS_EVAC_1",
@@ -58,7 +58,7 @@ Relevant bits:
 * `"start"` is an optional field that specifies changes that occur when the mission is accepted by the player. 
  It can be either
 * * an optional reference to a hardcoded, C++ function.  "start" is optional, and existing start functions often don't have anything to do with the mission - for instance, almost all the remaining Tacoma Commune/Refugee Ranch start functions involve building up the ranch, and the mission is still valid even if they didn't run.
-* * an object containing information on a target overmap special and target terrain.  See the doc for details.  This can now include an `"update_mapgen"` object or array, which is a special type of mapgen JSON that updates existing maps.  See [doc/MAPGEN.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/MAPGEN.md) for more details.
+* * an object containing information on a target overmap special and target terrain.  See the doc for details.  This can now include an `"update_mapgen"` object or array, which is a special type of mapgen JSON that updates existing maps.  See [doc/JSON/MAPGEN.md](https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/JSON/MAPGEN.md) for more details.
 * `"end"` is an optional field like `"start"` that triggers when the mission is completed succesfully.  See above.
 * `"fail"` is an optional field like `"start"` that triggers if the mission fails.  See above.
 * `"origins"` is a list of types of NPCs that can generate the mission.
